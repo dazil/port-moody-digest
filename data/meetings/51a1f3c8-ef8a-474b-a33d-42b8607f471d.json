@@ -137,5 +137,90 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T18:17:01+00:00",
+  "input_hash": "f0adfd536920859a",
+  "items": {
+   "1": {
+    "evidence": [
+     "You can register as a Zoom Video Webinar participant at this link.",
+     "100 Newport Drive, Port Moody."
+    ],
+    "headline": "Meeting opens in person at City Hall and online by Zoom",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting is called to order. People can watch in person in the Brovold Room on the third floor of City Hall or register to join online as a Zoom webinar participant."
+   },
+   "12": {
+    "evidence": [
+     "Introductions: Chair",
+     "Presentation: Legislative Services Coordinator"
+    ],
+    "headline": "Member introductions and orientation presentation",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Chair will lead introductions. The Legislative Services Coordinator will give an orientation presentation."
+   },
+   "13": {
+    "evidence": [
+     "Presentation: Senior Sustainability and Energy Team Lead",
+     "Climate Action Committee Work Plan 2026.pdf"
+    ],
+    "headline": "Committee to hear its draft climate action work plan for 2026",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Senior Sustainability and Energy Team Lead will present the committee's draft work plan for 2026, which is attached to the agenda. The agenda does not describe what the plan contains."
+   },
+   "2": {
+    "evidence": [
+     "The City of Port Moody carries out our business on the ancestral and unceded homelands of the"
+    ],
+    "headline": "Territorial land acknowledgement",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting includes a statement recognizing that the City does its business on the ancestral and unceded homelands of several First Nations, and expressing appreciation for the opportunity to work on this territory."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the January 26, 2026, Climate Action Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The committee is asked to adopt the agenda for its January 26, 2026 meeting as circulated. This is a routine step that confirms the list of items the meeting will cover."
+   },
+   "6": {
+    "evidence": [
+     "THAT the minutes of the Climate Action Committee meeting held on November 25, 2025, be adopted.",
+     "Climate Action Committee - Minutes - 2025 11 24 - DRAFT.pdf"
+    ],
+    "headline": "Committee asked to adopt minutes from its previous meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The committee is asked to adopt the minutes of its meeting held on November 25, 2025. Adopting minutes confirms them as the official record of that meeting. The attached draft minutes file is titled with the date 2025 11 24."
+   },
+   "8": {
+    "evidence": [
+     "2026 Committee Orientation.pdf"
+    ],
+    "headline": "New business includes a 2026 committee orientation document",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Under new business, the agenda attaches a document titled \"2026 Committee Orientation.\" The agenda gives no details of what it contains."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "This is a meeting of the City's Climate Action Committee, an advisory committee, not City Council. For residents, the main item is a presentation of the committee's 2026 Draft Work Plan by the City's Senior Sustainability and Energy Team Lead. The rest of the agenda is an orientation for 2026 and routine procedural business.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": null
 }

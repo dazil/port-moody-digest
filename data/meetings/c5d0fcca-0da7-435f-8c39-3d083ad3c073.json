@@ -172,5 +172,105 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T18:17:01+00:00",
+  "input_hash": "ce6078704634f5f1",
+  "items": {
+   "1": {
+    "evidence": [
+     "You can view this meeting in the Brovold Room, City Hall, Third Floor,",
+     "100 Newport Drive, Port Moody."
+    ],
+    "headline": "Meeting opens; watch online or attend at City Hall",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is the formal start of the meeting. The public can join as a Zoom webinar participant or attend in person in the Brovold Room on the third floor of City Hall, 100 Newport Drive."
+   },
+   "13": {
+    "evidence": [
+     "Terms of Reference: Legislative Services Coordinator",
+     "THAT the Economic Development and Tourism Committee 2026 Work Plan be endorsed, as presented at the January 7, 2026, Economic Development and Tourism Committee meeting."
+    ],
+    "headline": "Committee orientation and endorsement of its 2026 Work Plan",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Legislative Services Coordinator will present an orientation on the Committee's terms of reference, which are the rules for its role. The Committee is also asked to endorse, or formally support, its 2026 Work Plan as presented at this meeting."
+   },
+   "14": {
+    "evidence": [
+     "Presentation to be presented on-table",
+     "Attached document (title only): Selected Pages from Draft 2050 OCP.pdf"
+    ],
+    "headline": "Staff overview of 2026 work plan and key development policies",
+    "importance": "medium",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: community",
+     "name not in source: official"
+    ],
+    "summary": "The Manager of Economic Development will present the draft 2026 Work Plan and a summary of key development policies. The presentation will be handed out at the meeting rather than published in advance. Reference material includes the Council Strategic Plan, the Economic Development Master Plan, the Industrial Land Strategy, the Tourism Strategic Plan, and selected pages from the draft 2050 Official Community Plan."
+   },
+   "15": {
+    "evidence": [
+     "Memo: to be presented on-table"
+    ],
+    "headline": "Recap of the 2025 Spike Awards",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Manager of Economic Development will present a memo recapping the 2025 Spike Awards. The memo will be handed out at the meeting and was not published with the agenda."
+   },
+   "16": {
+    "evidence": [
+     "THAT the Economic Development and Tourism Committee (EDTC) appoint ________ to the Land Use Committee, as a EDTC Representative, for the 2026 term."
+    ],
+    "headline": "Committee to choose its representative on the Land Use Committee",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to appoint one of its members to represent it on the City's Land Use Committee for the 2026 term. The agenda leaves the person's name blank, to be filled in at the meeting."
+   },
+   "2": {
+    "evidence": [
+     "extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Territorial land acknowledgement",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting includes a statement recognizing that the City does its work on the ancestral and unceded homelands of several First Nations, including the Kwikwetlem, Tsleil-Waututh, Musqueam, Squamish, Katzie, Kwantlen, Qayqayt and Sto:lo Peoples."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the January 7, 2026, Economic Development and Tourism Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt the agenda for its January 7, 2026 meeting as circulated. This is a routine step that confirms the list of items it will discuss."
+   },
+   "6": {
+    "evidence": [
+     "THAT the minutes of the Economic Development and Tourism Committee meeting held on November 5, 2025, be adopted."
+    ],
+    "headline": "Committee asked to adopt minutes of November 5, 2025 meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt the minutes of its November 5, 2025 meeting. Adopting minutes confirms them as the official record of that meeting."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "This is a meeting of the City's Economic Development and Tourism Committee, an advisory committee, not a meeting of Council itself. The items most likely to interest residents are the Committee's draft 2026 Work Plan, which it is asked to endorse (formally support), and a staff overview of key development policies, including selected pages from the draft 2050 Official Community Plan. The Committee is also asked to choose a representative to sit on the City's Land Use Committee for 2026.",
+  "overview_ok": false,
+  "overview_rejected_for": [
+   "name not in source: community",
+   "name not in source: official"
+  ],
+  "prompt_version": "2"
+ },
  "video_file": null
 }

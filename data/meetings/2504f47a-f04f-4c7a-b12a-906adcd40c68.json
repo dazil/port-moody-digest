@@ -151,5 +151,80 @@
    "video_start": 10268
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T18:17:01+00:00",
+  "input_hash": "da3f9bcf3dcceb88",
+  "items": {
+   "1": {
+    "evidence": [
+     "view the meeting in the Parkview Room, 2nd Floor, City Hall, 100 Newport Drive, Port Moody"
+    ],
+    "headline": "Finance Committee meeting opens; livestream and in-person viewing available",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is the formal start of the meeting. Residents can watch the livestream, join the webinar, or watch in person in the Parkview Room at City Hall."
+   },
+   "10": {
+    "evidence": [
+     "be referred to the Council Standing Committee meeting of January 20, 2026, for ratification."
+    ],
+    "headline": "Committee's recommendations to be sent to Council for ratification",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is a procedural step. The Committee is asked to send the recommendations from this meeting to the Council Standing Committee meeting of January 20, 2026. That committee would ratify them, meaning formally confirm them."
+   },
+   "12": {
+    "evidence": [
+     "AND THAT the Provisional 2026-2030 Five-Year Financial Plan be approved;",
+     "AND THAT staff be directed to bring forward the 2026-2030 Five-Year Financial Plan Bylaw and corresponding 2026 Tax Rate Bylaw to Council for consideration in April 2026."
+    ],
+    "headline": "Committee considers approving provisional five-year budget and 2026 capital plan",
+    "importance": "high",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Staff in the Financial Services Division ask the Committee to receive their budget report, to make amendments to the Five-Year Financial Plan if it wishes, and to approve the Provisional 2026-2030 Five-Year Financial Plan and the 2026 Capital Plan. Staff would then be directed to bring the Financial Plan Bylaw and the 2026 Tax Rate Bylaw, which sets property tax rates, to Council in April 2026. The attachments include options for 2026 budget reductions and scenarios for funding the capital asset reserve, the savings set aside to maintain and replace City infrastructure."
+   },
+   "13": {
+    "evidence": [
+     "Port Moody Police Board 2026-2030 Financial Plan",
+     "be received for information."
+    ],
+    "headline": "Police Board's 2026-2030 financial plan presented to Finance Committee",
+    "importance": "medium",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: finance"
+    ],
+    "summary": "The Committee is asked to receive a January 6, 2026 report from the Port Moody Police Board on its 2026-2030 Financial Plan. \"Received for information\" means the Committee takes note of the report without making a decision on it."
+   },
+   "3": {
+    "evidence": [
+     "THAT the agenda of the January 20, 2026, Finance Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is a routine step. The Committee is asked to adopt, meaning formally accept, the agenda for the January 20, 2026 meeting as circulated."
+   },
+   "5": {
+    "evidence": [
+     "THAT the minutes of the Finance Committee meeting of December 2, 2025, be adopted."
+    ],
+    "headline": "Committee asked to adopt minutes from December 2, 2025 meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt the minutes, which means accepting them as the official record of its December 2, 2025 meeting."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "The main item for residents is the budget discussion. The Finance Committee is asked to approve a provisional 2026-2030 Five-Year Financial Plan and the 2026 Capital Plan, and to direct staff to bring the Financial Plan Bylaw and the 2026 Tax Rate Bylaw to Council in April 2026. The Committee will also receive the Port Moody Police Board's own 2026-2030 Financial Plan for information.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": "Encoder_CSC_2026-01-20-08-52.mp4"
 }

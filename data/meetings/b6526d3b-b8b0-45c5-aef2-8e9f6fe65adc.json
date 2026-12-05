@@ -139,5 +139,80 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T18:17:01+00:00",
+  "input_hash": "5c861d53cfcc1b5a",
+  "items": {
+   "1": {
+    "evidence": [
+     "You can view this meeting in the Parkview Room, City Hall, Second Floor,",
+     "You can register as a Zoom Video Webinar participant at this link."
+    ],
+    "headline": "IDEA Committee meeting opens, with online and in-person viewing",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting opens. Residents can watch online by registering as a Zoom Video Webinar participant or in person in the Parkview Room on the second floor of City Hall at 100 Newport Drive."
+   },
+   "12": {
+    "evidence": [
+     "Presentation: Legislative Services Coordinator",
+     "2026 Committee Orientation.pdf"
+    ],
+    "headline": "Committee members to get a 2026 orientation presentation",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Legislative Services Coordinator is scheduled to give committee members an orientation presentation for 2026. The agenda includes only the title of the attached document, not what it covers."
+   },
+   "13": {
+    "evidence": [
+     "THAT the Inclusion, Diversity, Equity, and Accessibility Committee 2026 Work Plan be endorsed, as presented at the January 12, 2026, Inclusion, Diversity, Equity, and Accessibility Committee Meeting."
+    ],
+    "headline": "Committee asked to endorse its draft 2026 Work Plan",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Manager of Strategic Initiatives is presenting the committee's draft 2026 Work Plan, which sets out what the committee plans to work on this year. The committee is asked to endorse the plan, meaning to formally support it as presented. The agenda does not describe what the plan contains."
+   },
+   "2": {
+    "evidence": [
+     "extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Meeting begins by acknowledging First Nations' ancestral lands",
+    "importance": "low",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: nations'"
+    ],
+    "summary": "The meeting begins with a statement recognizing that the City does its business on the ancestral and unceded homelands of several First Nations Peoples, including the Kwikwetlem, Tsleil-Waututh, Musqueam, Squamish, Katzie, Kwantlen, Qayqayt and Sto:lo."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the January 12, 2026, Inclusion, Diversity, Equity, and Accessibility (IDEA) Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting's agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "A routine step. The committee is asked to adopt the agenda for its January 12, 2026 meeting as circulated, which means accepting the list of items it will cover."
+   },
+   "6": {
+    "evidence": [
+     "THAT the minutes of the Inclusion, Diversity, Equity, and Accessibility (IDEA) Committee meeting held on November 10, 2025, be adopted."
+    ],
+    "headline": "Committee asked to adopt minutes from its November 2025 meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The committee is asked to adopt the minutes of its November 10, 2025 meeting. Adopting them makes them the official record of that meeting. A draft of the minutes is attached."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "This is a short agenda for the City's Inclusion, Diversity, Equity, and Accessibility (IDEA) Committee, an advisory committee rather than Council itself. The item most likely to interest residents is the committee's draft 2026 Work Plan, which the committee is asked to endorse and which sets out what it plans to work on this year. The rest of the agenda covers an orientation presentation and routine procedural business.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": null
 }

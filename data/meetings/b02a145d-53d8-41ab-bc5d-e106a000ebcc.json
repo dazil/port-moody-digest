@@ -122,5 +122,100 @@
    "video_start": 10938
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T18:17:01+00:00",
+  "input_hash": "3063c56f540e179f",
+  "items": {
+   "1": {
+    "evidence": [
+     "view the meeting in the Parkview Room, 2nd Floor, City Hall, 100 Newport Drive, Port Moody."
+    ],
+    "headline": "Meeting opens; watch online or attend at City Hall",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is the formal start of the meeting. Residents can watch the livestream, join the webinar, or attend in person in the Parkview Room, 2nd Floor, City Hall, 100 Newport Drive, Port Moody."
+   },
+   "11": {
+    "evidence": [
+     "THAT the recommendations approved at the City Initiatives and Planning Committee and Finance Committee of January 20, 2026, be ratified."
+    ],
+    "headline": "Council asked to ratify committee recommendations from January 20",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to ratify, meaning formally confirm, the recommendations from the City Initiatives and Planning Committee and the Finance Committee meetings of January 20, 2026. This item does not list what those recommendations are."
+   },
+   "2": {
+    "evidence": [
+     "extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Territorial land acknowledgement",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting opens with a statement that the City does its business on the ancestral and unceded homelands of several First Nations Peoples. The statement also thanks them for the opportunity to work on this territory."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the January 20, 2026, Council Standing Committee meeting be adopted as circulated."
+    ],
+    "headline": "Council asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt the agenda for the January 20, 2026 meeting as circulated. Adopting the agenda is a routine step that sets the order of business."
+   },
+   "5": {
+    "evidence": [
+     "Members of the public wishing to address Council during the Public Input period will be allowed two minutes to speak.",
+     "THAT Written Public Input submissions provided in the on-table package dated January 20, 2026, be received for information."
+    ],
+    "headline": "Residents can speak to Council or send written comments",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Members of the public can speak to Council for two minutes each, and written submissions are handed to Council at the meeting. Council is asked to receive the written submissions from the January 20, 2026 package for information, which means formally accepting them for the record without acting on them."
+   },
+   "7": {
+    "evidence": [
+     "THAT the minutes of the Council Standing Committee meeting of"
+    ],
+    "headline": "Council asked to adopt minutes from December 2, 2025 meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt the minutes of the December 2, 2025 Council Standing Committee meeting, which means accepting them as the official record of that meeting."
+   },
+   "8": {
+    "evidence": [
+     "Port Moody Police Board 2026-2030 Financial Plan",
+     "Budget Deliberations – Provisional 2026-2030 Five-Year Financial Plan Approval"
+    ],
+    "headline": "Meeting breaks for Finance Committee: police budget and five-year plan",
+    "importance": "medium",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: provisional'"
+    ],
+    "summary": "The meeting is scheduled to pause so the Finance Committee can meet. That committee's new business is listed as the Port Moody Police Board 2026-2030 Financial Plan and budget discussions titled \"Provisional 2026-2030 Five-Year Financial Plan Approval\". 'Provisional' means a draft plan that is not yet final. The details are in the Finance Committee's own agenda, not in this item."
+   },
+   "9": {
+    "evidence": [
+     "The Council Standing Committee meeting will reconvene following the Finance Committee meeting to consider the remainder of the agenda."
+    ],
+    "headline": "Meeting resumes after the Finance Committee",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Council Standing Committee meeting is scheduled to resume after the Finance Committee meeting to deal with the rest of its agenda."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "The main item for residents at this January 20, 2026 Council Standing Committee meeting is a break for a Finance Committee meeting. That meeting covers the Port Moody Police Board's 2026-2030 Financial Plan and budget discussions on the provisional (not yet final) 2026-2030 Five-Year Financial Plan, which shapes City spending and what residents pay. The full details are in that committee's separate agenda. When the Standing Committee meeting resumes, Council is asked to ratify (formally confirm) recommendations from the City Initiatives and Planning Committee and the Finance Committee. The rest of the agenda is routine.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": "Encoder_CSC_2026-01-20-08-52.mp4"
 }

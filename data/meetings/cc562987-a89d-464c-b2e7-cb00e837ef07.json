@@ -117,5 +117,81 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T18:17:01+00:00",
+  "input_hash": "671062b95f1f75f0",
+  "items": {
+   "1": {
+    "evidence": [
+     "This meeting is open to the public for in-person attendance in Council Chambers at"
+    ],
+    "headline": "Public hearing opens; residents can attend in person or online",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This item opens the meeting. The agenda says the public can attend in person in Council Chambers at 100 Newport Drive, and the meeting is also available by livestream and webinar."
+   },
+   "2": {
+    "evidence": [
+     "extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Council acknowledges the First Nations whose territory Port Moody is on",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is a statement recognizing that the City does its business on the ancestral and unceded homelands of the Kwikwetlem, Tsleil-Waututh, Musqueam, Squamish, Katzie, Kwantlen, Qayqayt and Sto:lo Peoples."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the February 3, 2026, Public Hearing be adopted as circulated."
+    ],
+    "headline": "Council asked to adopt the hearing's agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is a routine step. Council is asked to adopt the agenda, which means accepting the list of business for the February 3, 2026 Public Hearing as circulated."
+   },
+   "5": {
+    "evidence": [
+     "Public Hearing regarding Bylaw No. 3522 (item 4.2)",
+     "Receipt of Verbal Public Input Submissions (in-person and online)"
+    ],
+    "headline": "Public hearing on the City's new Official Community Plan bylaw",
+    "importance": "high",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This item sets out the order of business for the public hearing on Official Community Plan Bylaw, 2026, No. 3522. It includes a statement of procedure from the Chair, a staff presentation, written public input, and spoken input from people attending in person or online. The hearing then closes."
+   },
+   "7": {
+    "evidence": [
+     "Attachment 1 - Table 1 - Draft Official Community Plan Changes - Between Second Reading and Public Hearing.pdf",
+     "THAT the memo dated February 3, 2026, from the Community Development Department – Policy Planning Division regarding Official Community Plan Bylaw, 2026, No. 3522 – Public Hearing be received for information."
+    ],
+    "headline": "Staff memo on changes to the draft Official Community Plan",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to receive for information (formally accept, without taking any action) a February 3, 2026 memo from the Policy Planning Division about Bylaw No. 3522. The attachments include a table of draft plan changes made between second reading and the public hearing, selected comments from First Nations, neighbouring municipalities and stakeholders, and feedback received after a 30-day referral."
+   },
+   "8": {
+    "evidence": [
+     "THAT City of Port Moody Official Community Plan Bylaw, 2026, No. 3522 be referred to the Special Council meeting of February 3, 2026, for consideration.",
+     "THAT Written Public Input submissions provided in the Public Hearing agenda package and the on-table package be received for information."
+    ],
+    "headline": "Official Community Plan bylaw could go to same-day Special Council meeting",
+    "importance": "high",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to receive for information the written public input in the agenda package and the on-table package. It is also asked to refer Bylaw No. 3522, a bylaw to adopt an Official Community Plan for the City, to the Special Council meeting of February 3, 2026, for consideration. Referring the bylaw sends it on to that meeting."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "This February 3, 2026 public hearing is about one bylaw: Official Community Plan Bylaw, 2026, No. 3522, a bylaw to adopt an Official Community Plan for the City of Port Moody. The main items are the hearing itself, where Council is to take written and spoken comments from the public, and a recommendation to refer the bylaw to a Special Council meeting the same day for consideration. A staff memo lists draft changes to the plan made since second reading (an earlier approval step) and comments from First Nations, neighbouring municipalities and stakeholders.",
+  "overview_ok": false,
+  "overview_rejected_for": [
+   "outcome word not in source: approv"
+  ],
+  "prompt_version": "2"
+ },
  "video_file": "Encoder_PH_2026-02-03-09-55.mp4"
 }

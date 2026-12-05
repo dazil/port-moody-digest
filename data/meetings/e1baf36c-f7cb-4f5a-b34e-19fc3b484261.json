@@ -1,4 +1,95 @@
 {
+ "decisions": {
+  "generated_at": "2026-12-05T18:17:01+00:00",
+  "input_hash": "e65b64f74d7ee2c3",
+  "items": {
+   "29": {
+    "decision": "Council received a presentation from BC Hydro representatives about the project to decommission and dismantle the Burrard Inlet Thermal Plant. Decommissioning means taking the plant out of service.",
+    "evidence": [
+     "Council received a presentation from BC Hydro representatives about the project."
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "32": {
+    "decision": "Council received a summary of what the City heard in the first round of public consultation on redeveloping the Kyle Centre. The summary sets out key themes about how space could be used in the proposed new community centre, plaza and park.",
+    "evidence": [
+     "Council received a summary of what we heard from Round 1 of public engagement.",
+     "The summary includes some key themes that emerged through the engagement process around space usage and considerations in the proposed new community centre, plaza, and park space."
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "33": {
+    "decision": "Council authorized the City to issue the development permit for Beedie Living's main site in the Moody Centre TOD area. A development permit is the City's approval for how a project will be designed and built on a site.",
+    "evidence": [
+     "Council authorized the issuance of the development permit for Beedie Living's main site in the Moody Centre TOD area."
+    ],
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv"
+    ]
+   },
+   "34": {
+    "decision": "Council approved this year's work plans for three civic advisory committees: the Arts, Culture, and Heritage Committee; the Economic Development and Tourism Committee; and the Inclusion, Diversity, Equity, and Accessibility (IDEA) Committee.",
+    "evidence": [
+     "Council approved this year's work plans from the following civic committees.",
+     "Inclusion, Diversity, Equity, and Accessibility (IDEA) Committee"
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "38": {
+    "decision": "Council directed staff to change the City's development agreement for the Woodland Park (Portwood) project. People will be able to move into the later phases once the underground part of Phase 3 is largely finished, instead of waiting until Phase 3 is fully finished and occupied. The change is meant to help the project get financing and keep housing and community amenities on track.",
+    "evidence": [
+     "The amendment allows for occupancy of the later phases once the underground portion of Phase 3 is largely complete, rather than waiting until Phase 3 is fully completed and occupied.",
+     "This change is intended to support project financing and help ensure the continued delivery of housing and community amenities."
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "39": {
+    "decision": "Council gave first reading to Bylaw No. 3525. It would rezone one lot (change what can be built there) to allow a high-density project mixing homes and other uses in the Moody Centre Transit Oriented Development (TOD) area. First reading is an early step in the bylaw process, not final approval. Council also said what changes it wants considered before second reading, the next step.",
+    "evidence": [
+     "Council gave first reading of a rezoning bylaw for one lot to allow for the development of a high-density mixed-use project in the Moody Centre Transit Oriented Development (TOD) area",
+     "provided direction on requested changes to be considered prior to second reading"
+    ],
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv"
+    ]
+   },
+   "40": {
+    "decision": "Council gave its responses to requests for support from groups that had presented to Council earlier: PoMoArts (Art Out Side 2025), the Golden Spike Days Festival Society, the CloseUp International Film Festival and Celebrate BC. The City's summary does not say what those responses were.",
+    "evidence": [
+     "Council provided delegation responses on requests for support from PoMoArts",
+     "Golden Spike Days Festival Society; CloseUp International Film Festival; and Celebrate BC."
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "6": {
+    "decision": "In the regular \"Art at Council\" feature, Councillor Knowles showed some of this year's designs from the StreetArts Banner Program. Thirty colourful banners designed by community members are on display on Port Moody streets, and this year's theme is the Burrard Inlet and the creatures, real or mythical, that live in its waters.",
+    "evidence": [
+     "Thirty colourful banners are displayed on the streets of Port Moody as part of the program.",
+     "Community members submitted imaginative and playful designs inspired by the creatures"
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "7": {
+    "decision": "Council heard a presentation from Eagle Mountain Middle School students, who asked Council to help promote Real Acts of Caring (RAC) Week, Feb 8-14, 2026. The week encourages people to do something kind for someone else without expecting anything back, and this year's theme is Community Connectedness.",
+    "evidence": [
+     "Council heard from Eagle Mountain Middle School students who requested that Council help promote RAC Week.",
+     "This year, their theme is Community Connectedness."
+    ],
+    "ok": true,
+    "rejected_for": []
+   }
+  },
+  "model": "claude-opus-5-5",
+  "prompt_version": "2"
+ },
  "highlights": {
   "29": {
    "title": "Presentation: BC Hydro Burrard Inlet Thermal Plant Decommissioning and Dismantling Project"
@@ -661,5 +752,309 @@
    "video_start": 11723
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T18:17:01+00:00",
+  "input_hash": "a6c70ffdc20a1bdd",
+  "items": {
+   "1": {
+    "evidence": [
+     "100 Newport Drive, Port Moody."
+    ],
+    "headline": "Meeting opens, with in-person and online options",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is the formal start of the meeting. The public can watch the livestream, join by webinar, or attend in person in Council Chambers at 100 Newport Drive, Port Moody."
+   },
+   "10": {
+    "evidence": [
+     "THAT the minutes of the following meetings be adopted:"
+    ],
+    "headline": "Council to adopt minutes from January 13 meetings",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt the minutes of the Special Council (to Close) meeting and the Regular Council meeting, both held January 13, 2026. Adopting minutes confirms them as the official record of those meetings."
+   },
+   "11": {
+    "evidence": [
+     "Council may adopt in one motion all recommendations appearing on the Consent Agenda",
+     "Regular Council Consent Agenda be approved:"
+    ],
+    "headline": "Eight routine items grouped for one vote",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The consent agenda groups items 7.1 to 7.8 so Council can approve all their recommendations in a single motion. Any member can ask before the vote to pull an item out for separate debate. The group includes the freedom of information bylaw, the 2326 Clarke Street temporary use permit, the Kyle Centre engagement summary, the Beedie Living development permit, three committee work plans and the development cost charge payment policy."
+   },
+   "2": {
+    "evidence": [
+     "extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Territorial land acknowledgement",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting includes the City's acknowledgement that it carries out its business on the ancestral and unceded homelands of several First Nations, including the kʷikʷəƛ̓əm (Kwikwetlem), səlilwətaɬ (Tsleil-Waututh) and Musqueam Peoples."
+   },
+   "23": {
+    "evidence": [
+     "Economic Development and Tourism Committee - Minutes - 2025 11 05 - SIGNED.pdf"
+    ],
+    "headline": "Minutes from three committees and boards",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The agenda includes minutes from the Economic Development and Tourism Committee (November 5, 2025), the Arts, Culture, and Heritage Committee (November 13, 2025) and the Library Board (November 24, 2025)."
+   },
+   "24": {
+    "evidence": [
+     "Eating Disorders Awareness Week (EDAW)"
+    ],
+    "headline": "Purple lighting added for Eating Disorders Awareness Week",
+    "importance": "low",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: hall"
+    ],
+    "summary": "The agenda reports that a request to light City Hall in purple on February 2, 2026, for Eating Disorders Awareness Week was added to the City's lighting schedule."
+   },
+   "26": {
+    "evidence": [
+     "THAT Council approve the Purchase and Sale Agreement between Beedie Living and the City of Port Moody",
+     "AND THAT this resolution be publicly released."
+    ],
+    "headline": "Closed-meeting decision released: Beedie Living land sale agreement",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The agenda makes public a resolution from the January 13, 2026 closed Council meeting about a Purchase and Sale Agreement for land between Beedie Living and the City in the Moody Centre transit-oriented development area. The resolution authorizes the City Manager and Chief Financial Officer to sign the agreement and related documents and to make minor amendments that do not materially change it."
+   },
+   "27": {
+    "evidence": [
+     "Please go to the Council Meetings page for information on how to participate."
+    ],
+    "headline": "Second public input period",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The agenda includes a second public input period, with a reminder about expected conduct. Information on how to take part is on the City's Council Meetings page."
+   },
+   "29": {
+    "evidence": [
+     "THAT the presentation regarding BC Hydro Burrard Thermal Plant Decommissioning and Dismantling Project be received for information",
+     "Materials will be provided on table."
+    ],
+    "headline": "BC Hydro presents on dismantling the Burrard Thermal Plant",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "BC Hydro representatives are scheduled to present on the project to decommission (shut down) and dismantle the Burrard Thermal Plant. Their materials will be handed out at the meeting. Council is asked to receive the presentation for information and thank the presenters. Receiving something for information means taking note of it without making a decision."
+   },
+   "30": {
+    "evidence": [
+     "a bylaw to designate the Head of the City for the purposes of administering and to set fees for fulfilling requests for records",
+     "be now adopted"
+    ],
+    "headline": "Final step for updated freedom of information bylaw",
+    "importance": "medium",
+    "ok": false,
+    "rejected_for": [
+     "quote too short to verify: 'be now adopted'"
+    ],
+    "summary": "Council is asked to adopt Bylaw No. 3534. Adoption is the final step that makes a bylaw law. The bylaw names the City official responsible for handling freedom of information requests and sets the fees for providing requested records. The Legislative Services Division describes the changes as housekeeping updates."
+   },
+   "31": {
+    "evidence": [
+     "be authorized for issuance for a second and final three-year term, expiring on January 27, 2029"
+    ],
+    "headline": "Final three-year extension proposed for 2326 Clarke Street temporary permit",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to authorize issuing Temporary Use Permit TUP00020 for 2326 Clarke Street (Axford Real Estate) for a second and final three-year term, expiring January 27, 2029. A temporary use permit allows a use on a property for a limited time. The original permit was issued on January 10, 2023."
+   },
+   "32": {
+    "evidence": [
+     "regarding Kyle Centre Redevelopment Round 1 Public Engagement Summary be received for information."
+    ],
+    "headline": "Results of first public engagement on Kyle Centre redevelopment",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to receive for information a staff report summarizing the first round of public engagement on redeveloping Kyle Centre. A \"What We Heard\" summary is attached."
+   },
+   "33": {
+    "evidence": [
+     "THAT Development Permit No. DP000076 be authorized for issuance"
+    ],
+    "headline": "Development permit proposed for Beedie Living site (CD94)",
+    "importance": "high",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to authorize issuing Development Permit No. DP000076, an overarching development permit for Beedie Living in the CD94 zone. A development permit sets requirements for how a project is built. Council is also asked to authorize the Mayor and Corporate Officer to sign the related legal documents."
+   },
+   "34": {
+    "evidence": [
+     "THAT the 2026 Arts, Culture, and Heritage Committee Work Plan be approved"
+    ],
+    "headline": "2026 work plan for Arts, Culture, and Heritage Committee",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to approve the 2026 work plan for the Arts, Culture, and Heritage Committee. The work plan sets out what the committee will work on this year."
+   },
+   "35": {
+    "evidence": [
+     "THAT the 2026 Economic Development and Tourism Committee Work Plan be approved"
+    ],
+    "headline": "2026 work plan for Economic Development and Tourism Committee",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to approve the 2026 work plan for the Economic Development and Tourism Committee, which sets out the committee's work for the year."
+   },
+   "36": {
+    "evidence": [
+     "THAT the 2026 Inclusion, Diversity, Equity, and Accessibility (IDEA) Committee Work Plan be approved"
+    ],
+    "headline": "2026 work plan for the inclusion and accessibility committee",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to approve the 2026 work plan for the Inclusion, Diversity, Equity, and Accessibility (IDEA) Committee, which sets out the committee's work for the year."
+   },
+   "37": {
+    "evidence": [
+     "Timing of Development Cost Charge Payments for In-Stream Development Applications be endorsed"
+    ],
+    "headline": "Policy on when developers pay development cost charges",
+    "importance": "medium",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: dccs"
+    ],
+    "summary": "Council is asked to endorse a new corporate policy (08-3150-2026-01) on when development cost charges (DCCs) are due for development applications that are already in progress (\"in-stream\"). DCCs are charges the City collects on new development. The text given does not describe what the policy says."
+   },
+   "38": {
+    "evidence": [
+     "as the revised construction milestone to replace the existing Phase 3 Occupancy-based restriction for the Portwood (Woodland Park) Development",
+     "registered as a Section 219 Covenant under the Land Title Act."
+    ],
+    "headline": "Council to choose new construction milestone for Portwood development",
+    "importance": "high",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to choose between two milestones to replace an occupancy-based restriction on Phase 3 of the Portwood (Woodland Park) development by Edgar Development. Option 1 is substantial completion of the below-grade (underground) structure. Option 2 is completion of the roof system and a weather-tight building. Council is also asked to authorize amending the development agreement, which is registered on the land title as a legal covenant (a binding condition attached to the property), and to authorize the Mayor and City Clerk to sign the documents."
+   },
+   "39": {
+    "evidence": [
+     "from General Commercial (C3) to Comprehensive Development Zone 99 (CD99) to allow for the development of a high-density mixed-use project.",
+     "including the details of public amenity contributions and timing."
+    ],
+    "headline": "Anthem rezoning for high-density mixed-use project in Moody Centre",
+    "importance": "high",
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv",
+     "outcome word not in source: adopt"
+    ],
+    "summary": "Council is asked to give first, second and third readings to Bylaw No. 3525. Readings are the early approval steps before a bylaw can be adopted. The bylaw would rezone land at 2914-2934 St. Johns Street, 85-87 Williams Street and 2911-2925 Spring Street from General Commercial (C3) to a new zone, CD99, to allow a high-density mixed-use project. Council is also asked to endorse a draft term sheet that will form the basis of a development agreement setting out the applicant's obligations, including public amenity contributions and their timing."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the Regular Council meeting of January 27, 2026, be adopted as circulated."
+    ],
+    "headline": "Council to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt the agenda for this meeting as circulated. This is a routine procedural step that sets the meeting's order of business."
+   },
+   "40": {
+    "evidence": [
+     "Council direction is requested.",
+     "Attachment 2 - Memo considered at the Nov 18, 2025, FC meeting - PoMoArts Art Out Side.pdf"
+    ],
+    "headline": "Staff respond to PoMoArts request on Art Out Side 2025",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "A staff memo responds to an earlier delegation request from PoMoArts about Art Out Side 2025, and Council direction is requested. The text given does not describe the request or what staff recommend."
+   },
+   "41": {
+    "evidence": [
+     "Council direction is requested.",
+     "Attachment 1 - Delegation request received at the Nov 12, 2025, RC meeting - Golden Spike Days Society.pdf"
+    ],
+    "headline": "Staff respond to Golden Spike Days Festival Society request",
+    "importance": "medium",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: regular"
+    ],
+    "summary": "A staff memo responds to a delegation request that the Golden Spike Days Festival Society made at the November 12, 2025 Regular Council meeting, and Council direction is requested. The text given does not describe the request."
+   },
+   "42": {
+    "evidence": [
+     "Council direction is requested.",
+     "Attachment 3 - Corporate Policy - 05-1850-05 - Fee Waivers.pdf"
+    ],
+    "headline": "Staff respond to CloseUp International Film Festival request",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "A staff memo responds to a delegation request from the CloseUp International Film Festival made at the January 13, 2026 meeting, and Council direction is requested. The attachments include the festival's 2026 budget and the City's fee waiver policy. The text given does not describe what was requested."
+   },
+   "43": {
+    "evidence": [
+     "Council direction is requested.",
+     "Attachment 2 - Port Moody Celebrate BC Budget January 2026.pdf"
+    ],
+    "headline": "Staff respond to Celebrate BC request",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "A staff memo responds to a delegation request from Celebrate BC made at the January 13, 2026 meeting, and Council direction is requested. A Port Moody Celebrate BC budget from January 2026 is attached. The text given does not describe the request."
+   },
+   "6": {
+    "evidence": [
+     "Verbal Report: Councillor Kyla Knowles, Chair, Arts, Culture, and Heritage Committee"
+    ],
+    "headline": "Art at Council verbal report",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Councillor Kyla Knowles, Chair of the Arts, Culture, and Heritage Committee, is scheduled to give a verbal report for the Art at Council segment."
+   },
+   "7": {
+    "evidence": [
+     "Presentation: Eagle Mountain Middle School Students",
+     "February 10, 2026, to promote Real Acts of Caring (RAC) Week 2026 (February 8-14)."
+    ],
+    "headline": "Students ask for purple City Hall lighting for Real Acts of Caring Week",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Eagle Mountain Middle School students are scheduled to present about Real Acts of Caring (RAC) Week, February 8-14, 2026. A school counsellor made the delegation request. Council is asked to consider the request right away and to light City Hall in purple on February 10, 2026, to promote the week."
+   },
+   "8": {
+    "evidence": [
+     "Members of the public wishing to address Council during the Public Input period will be allowed two minutes to speak.",
+     "THAT Written Public Input submissions provided in the on-table package dated January 27, 2026, be received for information."
+    ],
+    "headline": "Public input period, with spoken and written comments",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Members of the public can address Council for two minutes each. Council is also asked to receive for information the written public input submissions in the package handed out at the meeting, dated January 27, 2026."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "The items most likely to matter to residents at this January 27, 2026 Regular Council meeting are a proposed rezoning for a high-density mixed-use project by Anthem in the Moody Centre transit-oriented development area, a choice about construction timing in the Portwood (Woodland Park) development agreement, and a development permit for Beedie Living. Council is also asked to receive the first round of public feedback on the Kyle Centre redevelopment, and to endorse a policy on when development cost charges are paid for development applications already in progress.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": "Council_2026-01-27-09-59.mp4"
 }

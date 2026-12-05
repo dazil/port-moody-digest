@@ -1,4 +1,94 @@
 {
+ "decisions": {
+  "generated_at": "2026-12-05T18:17:01+00:00",
+  "input_hash": "b7c581310d71faad",
+  "items": {
+   "16": {
+    "decision": "Council approved a motion from Councillor Amy Lubik and Mayor Meghan Lahti to send a letter to three provincial ministers in support of the BC Rent Bank. The letter will ask the Province to commit to renewing multi-year funding for the Rent Bank before its agreement ends in Spring 2026, and to fund it at levels that match current demand, which includes a 47% increase in requests for support.",
+    "evidence": [
+     "Support for BC Rent Bank – Motion Served by Councillor Amy Lubik and Mayor Meghan Lahti – Council approved a motion",
+     "funding levels meeting current demand, including a 47% increase in requests for"
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "30": {
+    "decision": "Council adopted (gave final approval to) the amended Sign Bylaw, Election and Political Signs Bylaw, and the General Local Government Election Bylaw. The City describes these as election updates.",
+    "evidence": [
+     "Council adopted the amended Sign Bylaw, Election and Political Signs Bylaw, and the General Local Government Election Bylaw in relation to election updates."
+    ],
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv"
+    ]
+   },
+   "31": {
+    "decision": "Council adopted an update to the City's Works and Services Bylaw. The update adds servicing requirements for Small-Scale Multi-Unit Housing (SSMUH), meaning infrastructure such as utilities that new small multi-unit housing must provide. It also raises the size of renovation that is exempt from those requirements, and sets out why Council might consider including single family infill in future updates.",
+    "evidence": [
+     "to include servicing requirements for Small-Scale Multi-Unit Housing (SSMUH), raise the renovation exemption threshold",
+     "outline the rationale for Council to consider including single family infill in future Bylaw updates"
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "35": {
+    "decision": "Council endorsed the plan for consulting the public on a Dog Management Strategy. Phase 1 is planned to launch in spring 2026 and Phase 2 in early 2027. When finished, the strategy will set citywide rules for managing dogs in parks, trails and public spaces, and will guide decisions on amenities, enforcement and education.",
+    "evidence": [
+     "Council endorsed the public engagement approach for the Dog Management Strategy, with Phase 1 planned to launch in spring 2026 and Phase 2 in early 2027.",
+     "a clear, citywide framework for managing dogs in parks, trails, and public spaces"
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "37": {
+    "decision": "Mayor Lahti was authorized to sign a letter of support for Youth Climate Corps BC (YCCBC). The group wants to become the organization that delivers the national Youth Climate Corps program.",
+    "evidence": [
+     "Mayor Lahti was authorized to sign a letter of support for Youth Climate Corps BC (YCCBC)",
+     "seeking to become the delivery organization for the national Youth Climate Corps program"
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "38": {
+    "decision": "Council adopted \"Inlet Park Community Fieldhouse\" as the name for the building that will be built in Phase 3 of the Inlet Park Redevelopment Project. Mayor Lahti recognized the Rotary Club of Port Moody's financial contribution, and Council heard from Rotary members who attended.",
+    "evidence": [
+     "Council adopted Inlet Park Community Fieldhouse as the new name for the building that will be constructed for Phase 3 of the Inlet Park Redevelopment Project.",
+     "Mayor Lahti recognized the Rotary Club of Port Moody's financial contribution"
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "39": {
+    "decision": "Council received information about a possible temporary basketball court at the Old Firehall Site. It directed staff to go ahead with building the court, and to report back on progress and on upcoming efforts to promote and improve the use of neighbourhood parks.",
+    "evidence": [
+     "Staff were directed to proceed with construction of a new temporary basketball court at the Old Firehall Site",
+     "report back on progress and upcoming initiatives on neighbourhood park use promotion and enhancement"
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "6": {
+    "decision": "As part of Art at Council, a local illustrator, writer and educator showed Council a pen and ink drawing called The Organismal and Mental Mysteries. The piece questions inherited imbalances between humans and nature, masculine and feminine, and progress and care.",
+    "evidence": [
+     "shared a pen and ink drawing titled The Organismal and Mental Mysteries",
+     "This work questions the inherited imbalances between humans and nature, masculine and feminine, progress and care."
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "7": {
+    "decision": "Council heard a presentation from the CloseUp International Film Festival. The festival screens short experimental, documentary, fiction and animated films from Canada and around the world in Port Moody, and supports emerging international, Canadian, Indigenous and student filmmakers.",
+    "evidence": [
+     "Council heard from the CloseUp International Film Festival.",
+     "screening short experimental, documentary, fiction, and animated films from Canada and around the world"
+    ],
+    "ok": true,
+    "rejected_for": []
+   }
+  },
+  "model": "claude-opus-5-5",
+  "prompt_version": "2"
+ },
  "highlights": {
   "16": {
    "title": "Support for BC Rent Bank – Motion Served by Councillor Amy Lubik and Mayor Meghan Lahti"
@@ -577,5 +667,280 @@
    "video_start": 8270
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T18:17:01+00:00",
+  "input_hash": "c99209d9cd7e8e57",
+  "items": {
+   "1": {
+    "evidence": [
+     "This meeting is open to the public for in-person attendance in Council Chambers at"
+    ],
+    "headline": "Meeting opens; public can attend in person or online",
+    "importance": "low",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: regular"
+    ],
+    "summary": "This is the start of the Regular Council meeting. The public can attend in person in Council Chambers at 100 Newport Drive, Port Moody, or watch the livestream or join the webinar online."
+   },
+   "10": {
+    "evidence": [
+     "THAT the minutes of the following meetings be adopted:"
+    ],
+    "headline": "Council to adopt minutes of three earlier meetings",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt the minutes (the official record) of the Special Council (to Close) meetings of November 26, 2025 and December 2, 2025, and of the Regular Council meeting of December 9, 2025."
+   },
+   "11": {
+    "evidence": [
+     "THAT the recommendations contained in the following items on the January 13, 2026, Regular Council Consent Agenda be approved:"
+    ],
+    "headline": "Seven items grouped for a single vote",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Consent Agenda bundles seven items (7.1 to 7.7) so Council can deal with them all in one motion. Any member can pull an item out for separate debate before the vote. The bundle includes election bylaws, the dog management engagement plan, and the FCM membership renewal."
+   },
+   "16": {
+    "evidence": [
+     "commitment to renewal of multi-year funding for BC Rent Bank before the end of its agreement in Spring 2026;",
+     "in the City of Port Moody alone the Rent Bank system has prevented 64 people from facing eviction, including 28 children"
+    ],
+    "headline": "Motion urges Province to keep funding BC Rent Bank",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Councillor Amy Lubik and Mayor Meghan Lahti have put forward a motion asking the City to write to three provincial ministers. The letter would call for multi-year funding for BC Rent Bank to be renewed before its agreement ends in Spring 2026, at levels that meet current demand. Council's options are to receive the motion for information, refer it to staff for a response, or refer it to the City Manager."
+   },
+   "2": {
+    "evidence": [
+     "extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Territorial land acknowledgement",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting opens by recognizing that the City works on the ancestral and unceded homelands of several First Nations, including the kʷikʷəƛ̓əm (Kwikwetlem) and səlilwətaɬ (Tsleil-Waututh) Peoples."
+   },
+   "23": {
+    "evidence": [
+     "Library Board – October 16, 2025"
+    ],
+    "headline": "Library Board minutes from October 16, 2025",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The agenda includes the minutes of the Library Board's October 16, 2025 meeting."
+   },
+   "25": {
+    "evidence": [
+     "Metro Vancouver Board in Brief, dated November 28, 2025"
+    ],
+    "headline": "Metro Vancouver Board summary for November 28, 2025",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The agenda includes Metro Vancouver's \"Board in Brief\" summary dated November 28, 2025."
+   },
+   "26": {
+    "evidence": [
+     "Letter dated November 28, 2025, to Premier Eby re Repeal of Small-Scale Multi-Unit Housing, Housing Target Orders, and Transit-Oriented Areas Legislation",
+     "Letter dated December 3, 2025, to Kevin Quinn, CEO of TransLink re OMR Funding, Public Washrooms at Transit Stations, and St. Johns Street Redesign Update"
+    ],
+    "headline": "Council letters to the Province, TransLink and Bondi Beach mayor",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The agenda lists four letters Council sent. They went to the Premier about repealing provincial housing laws, to TransLink about OMR funding, public washrooms at transit stations and the St. Johns Street redesign, to Minister Christine Boyle about Bill M216, and to Mayor Will Nemesh about the Bondi Beach antisemitic attack."
+   },
+   "27": {
+    "evidence": [
+     "Please go to the Council Meetings page for information on how to participate."
+    ],
+    "headline": "Second public input period",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Members of the public have a second chance to address Council. The City's Council Meetings page explains how to take part."
+   },
+   "29": {
+    "evidence": [
+     "THAT the delegation be received for information and the delegates thanked for their presentation.",
+     "THAT the delegation request be considered immediately."
+    ],
+    "headline": "Celebrate BC to present a request to Council",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "A delegation from Celebrate BC will present a request. Council can receive the presentation for information, put the request on a later agenda, or consider it right away. The agenda does not describe what the request is."
+   },
+   "30": {
+    "evidence": [
+     "THAT City of Port Moody Election and Political Signs Bylaw, 2025, No. 3514 be now adopted"
+    ],
+    "headline": "Final approval of election and political sign bylaws",
+    "importance": "medium",
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv"
+    ],
+    "summary": "Council is asked to adopt three bylaws: a new Election and Political Signs Bylaw (No. 3514), an amendment to the Sign Bylaw (No. 3521), and an amendment to the General Local Government Election Bylaw (No. 3528). Adoption is the final step that makes a bylaw take effect."
+   },
+   "31": {
+    "evidence": [
+     "Amendment Bylaw No. 3, 2025, No. 3527 be now adopted"
+    ],
+    "headline": "Final approval of Works and Services Bylaw update",
+    "importance": "low",
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv"
+    ],
+    "summary": "Council is asked to adopt Bylaw No. 3527, which amends the City's Works and Services Bylaw. Adoption is the final step that makes a bylaw take effect. The agenda does not describe what the changes are."
+   },
+   "32": {
+    "evidence": [
+     "AND THAT City of Port Moody Freedom of Information and Protection of Privacy Bylaw, 2026, No. 3534, be read a first, second, and third time."
+    ],
+    "headline": "Housekeeping updates to the City's freedom of information bylaw",
+    "importance": "low",
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv",
+     "outcome word not in source: adopt"
+    ],
+    "summary": "Council is asked to receive a memo on housekeeping updates to the City's Freedom of Information and Protection of Privacy Bylaw and give first, second, and third reading to a new bylaw, No. 3534. Readings are early approval steps; a bylaw still has to be adopted later before it takes effect."
+   },
+   "33": {
+    "evidence": [
+     "THAT Metro Vancouver be notified that the City of Port Moody has no objections to the proposed amendments in Metro Vancouver Regional District Regional Growth Strategy Amendment Bylaw No. 1429, 2025"
+    ],
+    "headline": "No objection proposed to regional land-use change for Surrey property",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Metro Vancouver has notified the City of a proposed change to the regional growth strategy for 6480 - 152 Street in Surrey. Council is asked to tell Metro Vancouver that Port Moody has no objections to Amendment Bylaw No. 1429, 2025."
+   },
+   "34": {
+    "evidence": [
+     "THAT the encroachment agreement between the City of Port Moody and the property owners of 631 Ioco Road be executed"
+    ],
+    "headline": "Encroachment agreement for 631 Ioco Road",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to have an encroachment agreement signed (\"executed\") between the City and the property owners of 631 Ioco Road. A map of the encroachment area is attached to the report, but the agenda does not describe the encroachment itself."
+   },
+   "35": {
+    "evidence": [
+     "THAT the public engagement approach for the Dog Management Strategy be endorsed"
+    ],
+    "headline": "Plan for public input on a Dog Management Strategy",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to endorse, meaning formally support, the Parks Division's plan for how it will consult the public on a Dog Management Strategy. The agenda does not describe the plan's details."
+   },
+   "36": {
+    "evidence": [
+     "remit the 2026 Annual FCM dues of $8,824.10"
+    ],
+    "headline": "Renewing Federation of Canadian Municipalities membership for $8,824.10",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to renew the City's membership in the Federation of Canadian Municipalities (FCM) and pay the 2026 annual dues of $8,824.10."
+   },
+   "37": {
+    "evidence": [
+     "THAT the Mayor be authorized to sign the Letter of Support as presented in the memo dated January 13, 2026, from the Executive Assistant to Mayor and Council."
+    ],
+    "headline": "Youth Climate Corps asks for City letter of support",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council has two options: receive the requested letter of support for information only, or authorize the Mayor to sign the draft letter of support for the Youth Climate Corps."
+   },
+   "38": {
+    "evidence": [
+     "THAT staff be directed to adopt Inlet Park Community Fieldhouse as the new building name"
+    ],
+    "headline": "New name proposed: Inlet Park Community Fieldhouse",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "In a project update on the Inlet Park fieldhouse, staff recommend that Council direct them to use \"Inlet Park Community Fieldhouse\" as the new building's name."
+   },
+   "39": {
+    "evidence": [
+     "THAT staff be directed to proceed with construction of a new temporary basketball court at the Old Firehall Site in Port Moody"
+    ],
+    "headline": "Temporary basketball court proposed at Old Firehall Site",
+    "importance": "high",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to direct staff to go ahead with building a new temporary basketball court at the Old Firehall Site. A layout overview is attached to the report."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the Regular Council meeting of January 13, 2026, be adopted as circulated."
+    ],
+    "headline": "Council to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt the January 13, 2026 agenda as circulated. This is a routine step that confirms the order of business."
+   },
+   "40": {
+    "evidence": [
+     "Council direction is requested."
+    ],
+    "headline": "Staff response to Mossom Creek Hatchery delegation request",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Staff have written a memo responding to a request made by BIMES-Mossom Creek Hatchery and Education Centre at the November 25, 2025 meeting, and Council is asked to give direction. The agenda does not describe the request or what staff suggest."
+   },
+   "6": {
+    "evidence": [
+     "Verbal Report: Councillor Kyla Knowles, Chair, Arts, Culture, and Heritage Committee"
+    ],
+    "headline": "Art at Council presentation",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Councillor Kyla Knowles, Chair of the Arts, Culture, and Heritage Committee, is scheduled to give a spoken report for the Art at Council segment."
+   },
+   "7": {
+    "evidence": [
+     "THAT the delegation request be placed on a subsequent Council agenda for consideration.",
+     "THAT the delegation request be considered immediately."
+    ],
+    "headline": "CloseUp International Film Festival to present a request to Council",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "A delegation (a group or person presenting to Council) from the CloseUp International Film Festival will present a request. Council has three options: receive the presentation for information, put the request on a later agenda, or consider it right away. The agenda does not describe what the request is."
+   },
+   "8": {
+    "evidence": [
+     "Members of the public wishing to address Council during the Public Input period will be allowed two minutes to speak.",
+     "THAT Written Public Input submissions provided in the on-table package dated January 13, 2026, be received for information."
+    ],
+    "headline": "Public input: residents can speak or write to Council",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Members of the public can speak to Council for two minutes each or send written comments. Council is asked to receive the written submissions in the on-table package for information, which means formally noting them without taking action."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "At its January 13, 2026 meeting, Council's agenda includes a new temporary basketball court at the Old Firehall Site and the plan for asking the public about a Dog Management Strategy. Council will also consider final approval of new election and political sign rules, and a motion asking the Province to renew funding for BC Rent Bank. Other items include a new name for the Inlet Park fieldhouse, a request for a letter supporting the Youth Climate Corps, and several routine bylaw updates.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": "Council_2026-01-13-09-54.mp4"
 }
