@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% from "_macros.html" import item_list, meeting_list %}
+{% block main %}
+{% if alerts %}
+<section class="alerts" aria-label="Weather alerts">
+  <h2>Weather alerts in effect</h2>
+  {{ item_list(alerts) }}
+</section>
+{% endif %}
+
+<section>
+  <h2><a href="meetings/index.html">Upcoming council and committee meetings</a></h2>
+  {% if upcoming %}
+  {{ meeting_list(upcoming) }}
+  {% else %}
+  <p class="empty">No upcoming meetings are posted.</p>
+  {% endif %}
+  {% if meeting_source %}
+  <p class="note">Source: <a href="{{ meeting_source.homepage }}">{{ meeting_source.name }}</a>.
+     Links go to the City's own agendas and video.</p>
+  {% endif %}
+</section>
+
+{% for sec in sections %}
+<section>
+  <h2><a href="{{ sec.id }}/index.html">{{ sec.title }}</a></h2>
+  <p class="note">{{ sec.note }}</p>
+  {% if sec.entries %}
+  {{ item_list(sec.entries[:per_section]) }}
+  {% if sec.entries|length > per_section %}
+  <p class="more"><a href="{{ sec.id }}/index.html">All {{ sec.title|lower }} ({{ sec.entries|length }})</a></p>
+  {% endif %}
+  {% else %}
+  <p class="empty">Nothing yet.</p>
+  {% endif %}
+</section>
+{% endfor %}
+{% endblock %}

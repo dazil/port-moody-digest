@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% from "_macros.html" import item_list %}
+{% block title %}{{ section.title }} · {{ site.name }}{% endblock %}
+{% block main %}
+<h1>{{ section.title }}</h1>
+<p class="note">{{ section.note }}</p>
+{% if section.entries %}
+{{ item_list(section.entries[:limit]) }}
+{% if section.entries|length > limit %}
+<p class="note">Showing the latest {{ limit }} of {{ section.entries|length }}.</p>
+{% endif %}
+{% else %}
+<p class="empty">Nothing yet.</p>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="{{ site.language }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}{{ site.name }}{% endblock %}</title>
+<meta name="description" content="{{ site.tagline }}">
+<link rel="stylesheet" href="{{ root }}static/style.css">
+<link rel="alternate" type="application/rss+xml" title="{{ site.name }}" href="{{ root }}feed.xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap">
+    <a class="brand" href="{{ root }}index.html">{{ site.name }}</a>
+    <p class="tagline">{{ site.tagline }}</p>
+    <nav aria-label="Sections">
+      <a href="{{ root }}meetings/index.html">Council meetings</a>
+      {% for sec in sections %}
+      <a href="{{ root }}{{ sec.id }}/index.html">{{ sec.title }}</a>
+      {% endfor %}
+      <a href="{{ root }}sources/index.html">Sources &amp; credits</a>
+      <a href="{{ root }}about/index.html">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+{% block main %}{% endblock %}
+</main>
+<footer class="wrap">
+  <p>Every headline belongs to its publisher and links to the original. Nothing here is rewritten.
+     <a href="{{ root }}sources/index.html">All sources are credited</a>.</p>
+  <p>Updated {{ now|day }} at {{ now|time }} ·
+     <a href="{{ root }}about/index.html">How this works, corrections and removal requests</a> ·
+     <a href="{{ root }}feed.xml">RSS</a>{% if site.repo_url %} ·
+     <a href="{{ site.repo_url }}">Source code (MIT)</a>{% endif %}</p>
+</footer>
+</body>
+</html>

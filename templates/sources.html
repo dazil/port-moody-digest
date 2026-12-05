@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}Sources and credits · {{ site.name }}{% endblock %}
+{% block main %}
+<h1>Sources and credits</h1>
+<p>Everything on this site comes from the sources below. Each item links to its original and names its
+publisher, and its author when the publisher gives one. Sources we have chosen not to include, or are
+waiting on permission for, are listed too, so you can see what is missing and why.</p>
+
+<h2>Included</h2>
+<ul class="sources">
+{% for s in sources if s.enabled %}
+  <li>
+    <a class="headline" href="{{ s.homepage }}" rel="noopener">{{ s.name }}</a>
+    <span class="credit">
+      {% if s.type == "escribe" %}{{ meeting_count }} meetings{% else %}{{ counts.get(s.id, 0) }} items{% endif %}
+      {% if status.get(s.id) %} · <strong class="warn">currently unreachable</strong>{% endif %}
+    </span>
+    <span class="terms">{{ s.terms }}</span>
+  </li>
+{% endfor %}
+</ul>
+
+<h2>Not included</h2>
+<ul class="sources">
+{% for s in sources if not s.enabled %}
+  <li>
+    <a class="headline" href="{{ s.homepage }}" rel="noopener">{{ s.name }}</a>
+    <span class="credit">{% if s.permission == "pending" %}awaiting permission{% else %}terms under review{% endif %}</span>
+    <span class="terms">{{ s.terms }}</span>
+  </li>
+{% endfor %}
+</ul>
+{% endblock %}

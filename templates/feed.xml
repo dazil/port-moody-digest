@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>{{ site.name }}</title>
+<link>{{ site.base_url or "/" }}</link>
+<description>{{ site.tagline }}</description>
+<language>{{ site.language }}</language>
+<lastBuildDate>{{ now|rfc822 }}</lastBuildDate>
+{% for i in feed_items %}
+<item>
+<title>{{ i.title }} ({{ i.source_name }})</title>
+<link>{{ i.url }}</link>
+<guid isPermaLink="true">{{ i.url }}</guid>
+<pubDate>{{ i.dt|rfc822 }}</pubDate>
+{% if i.author %}<author>{{ i.author }}</author>
+{% endif %}
+<source url="{{ by_id[i.source].url }}">{{ i.source_name }}</source>
+</item>
+{% endfor %}
+</channel>
+</rss>

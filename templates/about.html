@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block title %}About · {{ site.name }}{% endblock %}
+{% block main %}
+<h1>About {{ site.name }}</h1>
+
+<p>{{ site.name }} is a free, open-source digest for {{ site.municipality }}, {{ site.region }}. It gathers
+public notices, council meeting schedules and headlines from local reporting in one place, and credits
+every source. It is not a newsroom and does not do original reporting.</p>
+
+<h2>How it works</h2>
+<ul>
+  <li>A program checks each source on the <a href="{{ root }}sources/index.html">sources page</a> on a
+      schedule and records new headlines, with the publisher, author, date and link.</li>
+  <li>Headlines are shown exactly as published. Articles are not copied, rewritten or summarized, and
+      no images are taken. To read a story, follow the link to the publisher.</li>
+  <li>Regional outlets are filtered by keyword, so an item appears only if its headline or feed
+      description mentions {{ site.municipality }} or a local place name. Keyword matching makes mistakes
+      in both directions.</li>
+  <li>The crawler identifies itself, obeys each site's robots.txt and crawl delays, and does not go
+      around paywalls or bot checks.</li>
+</ul>
+
+<h2>Use of AI</h2>
+<p>No text on this site is currently written by AI. Summaries of council documents are planned; when
+they arrive, each will be labelled as machine-generated and every sentence will cite the passage of the
+public record it is based on.</p>
+
+<h2>Corrections, removal and right of reply</h2>
+<p>If something here is wrong, links to the wrong place, or you are a publisher who wants your
+headlines removed, tell us and it will be fixed or removed promptly.
+{% if site.owner.contact_url %}<a href="{{ site.owner.contact_url }}">Contact and corrections</a>.{% endif %}</p>
+
+<h2>Who is responsible</h2>
+<p>{% if site.owner.name %}{{ site.name }} is run by {{ site.owner.name }}, a {{ site.municipality }} resident.{% else %}{{ site.name }} is run by a {{ site.municipality }} resident.{% endif %}
+It is independent of the City of {{ site.municipality }} and of every publisher it links to.</p>
+
+{% if site.repo_url %}
+<h2>Open source</h2>
+<p>The code and the full history of everything the site has shown are public at
+<a href="{{ site.repo_url }}">{{ site.repo_url }}</a> under the MIT licence. Other communities are welcome
+to run their own.</p>
+{% endif %}
+{% endblock %}

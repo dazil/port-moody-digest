@@ -1,0 +1,285 @@
+# Source registry. Every source the site draws on is declared here and
+# credited on the public /sources/ page, including ones that are switched off.
+#
+# Fields
+#   id          stable slug; also the data file name
+#   name        credit line shown to readers
+#   homepage    link used in the credit
+#   type        rss | escribe
+#   url         feed or portal address
+#   section     where items appear (see config/site.yml); "alerts" and "meetings" are special
+#   filter      all | keywords   (keywords = keep only items mentioning the municipality)
+#   mode        merge (default; keep history) | snapshot (replace on every run)
+#   enabled     false = never fetched
+#   permission  granted | not-required | pending | unreviewed
+#   terms       what the publisher says about reuse, and how we comply
+
+sources:
+  # ---- Official: City of Port Moody -------------------------------------
+  - id: city-news
+    name: City of Port Moody
+    homepage: https://www.portmoody.ca/
+    type: rss
+    url: https://www.portmoody.ca/news-notices-and-community-matters/rss/
+    section: city
+    filter: all
+    enabled: true
+    permission: pending
+    terms: >
+      Website content is copyright the City; reuse needs written consent.
+      We show the City's headline and link only. Permission to summarize is being requested.
+
+  - id: council-meetings
+    name: City of Port Moody – Council meeting portal (eSCRIBE)
+    homepage: https://pub-portmoody.escribemeetings.com/
+    type: escribe
+    url: https://pub-portmoody.escribemeetings.com/
+    section: meetings
+    enabled: true
+    permission: pending
+    terms: >
+      Meeting dates, names and links to the City's own agenda documents and video.
+      No documents are copied or re-hosted.
+
+  - id: police
+    name: Port Moody Police Department
+    homepage: https://www.portmoodypolice.com/
+    type: rss
+    url: https://www.portmoodypolice.com/news/rss/
+    section: police
+    filter: all
+    enabled: true
+    permission: not-required
+    terms: Headline and link only; never summarized automatically.
+
+  # ---- Alerts ------------------------------------------------------------
+  - id: weather-alerts
+    name: Environment and Climate Change Canada
+    homepage: https://weather.gc.ca/
+    type: rss
+    url: https://weather.gc.ca/rss/alerts/49.283_-122.829_e.xml
+    section: alerts
+    filter: all
+    mode: snapshot
+    exclude_titles: ["No alerts in effect", "No watches or warnings in effect"]
+    enabled: true
+    permission: not-required
+    terms: >
+      Contains information licensed under the Data Server End-use Licence of
+      Environment and Climate Change Canada.
+
+  # ---- Local and regional reporting (headline + byline + link only) ------
+  - id: tricities-dispatch
+    name: Tri-Cities Dispatch
+    homepage: https://tricitiesdispatch.com/
+    type: rss
+    url: https://tricitiesdispatch.com/category/port-moody/feed/
+    section: news
+    filter: all
+    enabled: false
+    permission: pending
+    terms: >
+      Terms of Use prohibit aggregating or deep linking without prior written
+      consent. Not included until the Dispatch agrees.
+
+  - id: freshet
+    name: Freshet News
+    homepage: https://www.freshetnews.ca/
+    type: rss
+    url: https://www.freshetnews.ca/?s=%22port+moody%22&feed=rss2
+    section: news
+    filter: keywords
+    enabled: true
+    permission: not-required
+    terms: >
+      robots.txt content signals allow search-style links and reject AI
+      training and AI summaries. We link with headline and byline; no AI is applied.
+
+  - id: cbc-bc
+    name: CBC News British Columbia
+    homepage: https://www.cbc.ca/news/canada/british-columbia
+    type: rss
+    url: https://www.cbc.ca/webfeed/rss/rss-canada-britishcolumbia
+    section: news
+    filter: keywords
+    enabled: false
+    permission: unreviewed
+    terms: CBC's site does not answer our crawler, so its feed is not read. Not included.
+
+  - id: global-bc
+    name: Global News BC
+    homepage: https://globalnews.ca/bc/
+    type: rss
+    url: https://globalnews.ca/bc/feed/
+    section: news
+    filter: keywords
+    enabled: true
+    permission: unreviewed
+    terms: Headline and link only. Full terms of use still to be reviewed before launch.
+
+  - id: citynews
+    name: CityNews Vancouver
+    homepage: https://vancouver.citynews.ca/
+    type: rss
+    url: https://vancouver.citynews.ca/?s=port+moody&feed=rss2
+    section: news
+    filter: keywords
+    enabled: true
+    permission: unreviewed
+    terms: Headline and link only; robots.txt crawl delay honoured. Full terms still to be reviewed.
+
+  - id: tyee
+    name: The Tyee
+    homepage: https://thetyee.ca/
+    type: rss
+    url: https://thetyee.ca/rss2.xml
+    section: news
+    filter: keywords
+    enabled: true
+    permission: unreviewed
+    terms: Headline and link only.
+
+  - id: biv
+    name: Business in Vancouver
+    homepage: https://www.biv.com/
+    type: rss
+    url: https://www.biv.com/rss
+    section: news
+    filter: keywords
+    enabled: true
+    permission: unreviewed
+    terms: Headline and link only.
+
+  - id: storeys
+    name: Storeys
+    homepage: https://storeys.com/
+    type: rss
+    url: https://storeys.com/feeds/feed.rss
+    section: news
+    filter: keywords
+    enabled: true
+    permission: unreviewed
+    terms: Headline and link only.
+
+  - id: via
+    name: Vancouver Is Awesome
+    homepage: https://www.vancouverisawesome.com/
+    type: rss
+    url: https://www.vancouverisawesome.com/rss/local-news
+    section: news
+    filter: keywords
+    enabled: true
+    permission: unreviewed
+    terms: Headline and link only.
+
+  - id: daily-hive
+    name: Daily Hive Vancouver
+    homepage: https://dailyhive.com/vancouver
+    type: rss
+    url: https://dailyhive.com/feed/vancouver
+    section: news
+    filter: keywords
+    enabled: false
+    permission: pending
+    terms: robots.txt prohibits scraping and data mining without permission. Not included.
+
+  - id: province
+    name: The Province (Postmedia)
+    homepage: https://theprovince.com/
+    type: rss
+    url: https://theprovince.com/feed
+    section: news
+    filter: keywords
+    enabled: false
+    permission: unreviewed
+    terms: Postmedia terms not yet reviewed. Not included.
+
+  - id: ctv-vancouver
+    name: CTV News Vancouver
+    homepage: https://www.ctvnews.ca/vancouver/
+    type: rss
+    url: https://www.ctvnews.ca/arc/outboundfeeds/rss/category/vancouver/?outputType=xml
+    section: news
+    filter: keywords
+    enabled: false
+    permission: unreviewed
+    terms: robots.txt disallows feed paths. Not included.
+
+  # ---- Community organizations -------------------------------------------
+  - id: mossom-creek
+    name: Mossom Creek Hatchery (Burrard Inlet Marine Enhancement Society)
+    homepage: https://mossomcreek.org/
+    type: rss
+    url: https://mossomcreek.org/feed/
+    section: community
+    filter: all
+    enabled: true
+    permission: not-required
+    terms: Headline and link only.
+
+  - id: pm-film-society
+    name: Port Moody Film Society
+    homepage: https://pmfilm.ca/
+    type: rss
+    url: https://pmfilm.ca/feed/
+    section: community
+    filter: all
+    enabled: true
+    permission: not-required
+    terms: Headline and link only.
+
+  - id: tricities-chamber
+    name: Tri-Cities Chamber of Commerce
+    homepage: https://www.tricitieschamber.com/
+    type: rss
+    url: https://www.tricitieschamber.com/feed/
+    section: community
+    filter: all
+    enabled: true
+    permission: not-required
+    terms: Headline and link only.
+
+  - id: tricities-pride
+    name: Tri-Cities Pride Society
+    homepage: https://tricitiespride.ca/
+    type: rss
+    url: https://tricitiespride.ca/feed/
+    section: community
+    filter: all
+    enabled: true
+    permission: not-required
+    terms: Headline and link only.
+
+  - id: burke-naturalists
+    name: Burke Mountain Naturalists
+    homepage: https://www.burkemountainnaturalists.ca/
+    type: rss
+    url: https://www.burkemountainnaturalists.ca/feed/
+    section: community
+    filter: all
+    enabled: true
+    permission: not-required
+    terms: Headline and link only.
+
+  - id: soroptimist
+    name: Soroptimist International of TriCities
+    homepage: https://soroptimisttricities.org/
+    type: rss
+    url: https://soroptimisttricities.org/feed/
+    section: community
+    filter: all
+    enabled: true
+    permission: not-required
+    terms: Headline and link only.
+
+  # ---- Province ----------------------------------------------------------
+  - id: bc-gov-news
+    name: Government of British Columbia – BC Gov News
+    homepage: https://news.gov.bc.ca/
+    type: rss
+    url: https://news.gov.bc.ca/feed
+    section: government
+    filter: keywords
+    enabled: true
+    permission: not-required
+    terms: Copyright Province of British Columbia. Headline and link only.

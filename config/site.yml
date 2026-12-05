@@ -1,0 +1,52 @@
+# City-specific configuration. To run this for another municipality, replace
+# this file and config/sources.yml; the code in digest/ is city-agnostic.
+
+name: Port Moody Digest
+tagline: A credited digest of public records and local reporting for Port Moody, BC
+municipality: Port Moody
+region: British Columbia
+timezone: America/Vancouver
+language: en-CA
+
+# Public address of the deployed site (no trailing slash). Used in the feed.
+base_url: ""
+
+# The named, accountable owner shown on the About page.
+owner:
+  name: ""            # TODO: set before launch
+  contact_url: ""     # TODO: corrections / right-of-reply channel (e.g. the repo's issue tracker)
+
+repo_url: ""          # TODO: public source repository
+
+bot:
+  # Identifies the crawler honestly to every site it visits.
+  user_agent: "PortMoodyDigestBot/0.1 (civic digest; headlines and links only)"
+  min_delay_seconds: 2
+
+# A regional item is kept only if its title or feed description mentions one of these.
+keywords:
+  - Port Moody
+  - PoMo
+  - Rocky Point
+  - Moody Centre
+  - Ioco
+  - Burrard Inlet
+  - Eagle Ridge Hospital
+  - Tri-Cities
+
+sections:
+  - id: news
+    title: Local reporting
+    note: Headlines link to the publisher. Nothing is rewritten or summarized.
+  - id: city
+    title: From City Hall
+    note: News and notices published by the City of Port Moody.
+  - id: police
+    title: Police releases
+    note: Links only. Releases describe allegations, not findings.
+  - id: community
+    title: Community
+    note: Posts from local organizations.
+  - id: government
+    title: Province and region
+    note: Releases that mention Port Moody.

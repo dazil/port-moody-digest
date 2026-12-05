@@ -1,0 +1,30 @@
+{% macro item_list(entries, show_day=true) %}
+<ul class="items">
+{% for i in entries %}
+  <li>
+    <a class="headline" href="{{ i.url }}" rel="noopener">{{ i.title }}</a>
+    <span class="credit">
+      <a href="{{ i.source_home }}" rel="noopener">{{ i.source_name }}</a>{% if i.author %} · {{ i.author }}{% endif %}
+      · <time datetime="{{ i.dt.isoformat() }}">{{ i.local|day }}</time>
+    </span>
+  </li>
+{% endfor %}
+</ul>
+{% endmacro %}
+
+{% macro meeting_list(meetings) %}
+<ul class="meetings">
+{% for m in meetings %}
+  <li>
+    <time datetime="{{ m.dt.isoformat() }}">{{ m.local|day }} · {{ m.local|time }}</time>
+    <a class="headline" href="{{ m.url }}" rel="noopener">{{ m.name }}</a>
+    {% if m.location %}<span class="credit">{{ m.location }}</span>{% endif %}
+    {% if m.documents %}
+    <span class="docs">
+      {% for d in m.documents %}<a href="{{ d.url }}" rel="noopener">{{ d.title }}</a>{% if not loop.last %} · {% endif %}{% endfor %}
+    </span>
+    {% endif %}
+  </li>
+{% endfor %}
+</ul>
+{% endmacro %}

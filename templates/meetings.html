@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% from "_macros.html" import meeting_list %}
+{% block title %}Council meetings · {{ site.name }}{% endblock %}
+{% block main %}
+<h1>Council and committee meetings</h1>
+{% if meeting_source %}
+<p class="note">Dates and document links come from
+  <a href="{{ meeting_source.homepage }}">{{ meeting_source.name }}</a>.
+  Agendas and video are the City's own and open on the City's site. This page does not yet summarize meetings.</p>
+{% endif %}
+<h2>Upcoming</h2>
+{% if upcoming %}{{ meeting_list(upcoming) }}{% else %}<p class="empty">No upcoming meetings are posted.</p>{% endif %}
+<h2>Recent</h2>
+{% if past %}{{ meeting_list(past) }}{% else %}<p class="empty">None recorded yet.</p>{% endif %}
+{% endblock %}
