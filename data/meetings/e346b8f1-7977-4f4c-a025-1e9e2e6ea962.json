@@ -116,5 +116,69 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T16:17:01+00:00",
+  "input_hash": "35e77ace44375ec6",
+  "items": {
+   "1": {
+    "evidence": [
+     "You can register as a Zoom Video Webinar participant at this link.",
+     "Brovold Room, City Hall, Third Floor"
+    ],
+    "headline": "Meeting opens, with options to watch online or attend at City Hall",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is the formal start of the meeting. Residents can register to watch as Zoom webinar participants or attend in person in the Brovold Room on the third floor of City Hall, 100 Newport Drive."
+   },
+   "13": {
+    "evidence": [
+     "Presentation: Sustainability and Energy Coordinator",
+     "Item 6.1 - Public EV Charging in Port Moody 2026.pdf"
+    ],
+    "headline": "Staff presentation on public electric vehicle charging in Port Moody",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The City's Sustainability and Energy Coordinator is scheduled to present on public EV charging in Port Moody. The agenda lists only the title of an attached document, so it gives no details about what the presentation covers."
+   },
+   "14": {
+    "evidence": [
+     "City Outreach on Heat and poor air quality Events.",
+     "Presentation to be distributed on-table."
+    ],
+    "headline": "Staff presentation on City outreach during heat and poor air quality",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Sustainability & Energy Coordinator is scheduled to present on how the City reaches out to the public during extreme heat and poor air quality events. The presentation was not included with the agenda and is to be handed out at the meeting."
+   },
+   "2": {
+    "evidence": [
+     "The City of Port Moody carries out our business on the ancestral and unceded homelands of the"
+    ],
+    "headline": "Acknowledgement of the First Nations whose lands the City is on",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting includes a standard statement recognizing that the City does its business on the ancestral and unceded homelands of several First Nations, including the Kwikwetlem, Tsleil-Waututh, Musqueam, Squamish, Katzie, Kwantlen, Qayqayt and Sto:lo Peoples."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the April 27, 2026 Climate Action Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt the agenda as circulated. This is a routine step that confirms the list of items it will cover."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "This is a Climate Action Committee meeting, an advisory committee rather than full Council. The two items residents are most likely to care about are staff presentations: one on public electric vehicle (EV) charging in Port Moody, and one on how the City reaches residents during extreme heat and poor air quality events. The rest of the agenda is routine procedure.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": null
 }

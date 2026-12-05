@@ -105,5 +105,67 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T16:17:01+00:00",
+  "input_hash": "443048a54519d707",
+  "items": {
+   "1": {
+    "evidence": [
+     "You can observe this meeting in person in the Brovold Room, City Hall, Third Floor, 100 Newport Drive, Port Moody."
+    ],
+    "headline": "Task force meeting opens at City Hall",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is the formal start of the meeting. The public can watch in person in the Brovold Room on the third floor of City Hall, 100 Newport Drive."
+   },
+   "2": {
+    "evidence": [
+     "extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Meeting begins with a territorial land acknowledgement",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting includes a statement recognizing that the City does its business on the ancestral and unceded homelands of several First Nations peoples, including the Kwikwetlem, Tsleil-Waututh, Musqueam, Squamish, Katzie, Kwantlen, Qayqayt and Sto:lo."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the Public and Social Media Communications Guidelines Task Force meeting of Tuesday, May 5, 2026, be adopted as circulated."
+    ],
+    "headline": "Task force asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The task force is asked to adopt the agenda for its Tuesday, May 5, 2026 meeting as circulated. This is a routine step that confirms the list of topics for the meeting."
+   },
+   "6": {
+    "evidence": [
+     "THAT the minutes of the Public and Social Media Communications Guidelines for Elected Officials and Candidates Task Force meeting of April 7, 2026, be adopted."
+    ],
+    "headline": "Task force asked to adopt minutes from April 7 meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The task force is asked to adopt the minutes of its April 7, 2026 meeting. Adopting minutes means accepting them as the official record of that earlier meeting. A draft of the minutes is attached."
+   },
+   "9": {
+    "evidence": [
+     "review the draft Guide",
+     "finalized draft Guide will be considered at the June 2 PSMCG Task Force meeting for referral to Council for consideration at the"
+    ],
+    "headline": "Draft guide on respectful conduct for Council members and candidates",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Deputy City Manager will give a spoken report on the first draft of a guide called \"Respectful Dialogue and Civic Discourse\", written for current Council members and people planning to run for Council. The task force is asked to review the draft, discuss each section, point out any missing topics and confirm the tone and intent. Staff will then revise the guide, and the plan is for the task force to consider the final draft at its June 2 meeting so it can be sent on to Council's Governance and Legislation Committee on June 2, 2026."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "This is a meeting of the Public and Social Media Communications Guidelines Task Force, not a full Council meeting. The main item is a first draft of \"Respectful Dialogue and Civic Discourse\", a guide for current Council members and people planning to run for Council. The Deputy City Manager will give a spoken update, and the task force is asked to review the draft and give feedback. Everything else on the agenda is routine.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": null
 }

@@ -122,5 +122,100 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T16:17:01+00:00",
+  "input_hash": "ffb4eb72f9d3a25f",
+  "items": {
+   "1": {
+    "evidence": [
+     "view the meeting in the Parkview Room, 2nd Floor, City Hall, 100 Newport Drive, Port Moody."
+    ],
+    "headline": "Meeting opens; residents can watch online or attend at City Hall",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is the formal start of the meeting. Residents can watch the livestream, join the webinar, or attend in person in the Parkview Room on the 2nd floor of City Hall, 100 Newport Drive."
+   },
+   "11": {
+    "evidence": [
+     "THAT the recommendations approved at the City Initiatives and Planning Committee, Finance Committee, Strategic Priorities Committee, and Governance and Legislation Committee meetings of May 19, 2026, be ratified."
+    ],
+    "headline": "Council asked to confirm the four committees' recommendations",
+    "importance": "medium",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: committees"
+    ],
+    "summary": "Council is asked to ratify, meaning formally confirm, the recommendations approved at the May 19, 2026 meetings of the City Initiatives and Planning, Finance, Strategic Priorities, and Governance and Legislation Committees."
+   },
+   "2": {
+    "evidence": [
+     "and extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Acknowledgement of the First Nations whose land the City is on",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting opens by acknowledging that the City does its business on the ancestral and unceded homelands of several First Nations, including the Kwikwetlem, Tsleil-Waututh, Musqueam, Squamish, Katzie, Kwantlen, Qayqayt and Sto:lo Peoples."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the May 19, 2026, Council Standing Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is a routine step. The committee is asked to adopt, meaning formally accept, the agenda for the May 19, 2026 meeting as it was circulated."
+   },
+   "5": {
+    "evidence": [
+     "Members of the public wishing to address Council during the Public Input period will be allowed two minutes to speak.",
+     "THAT Written Public Input submissions provided in the on-table package dated May 19, 2026, be received for information."
+    ],
+    "headline": "Public input: two-minute speaking slots and written submissions",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Members of the public can speak to Council for two minutes each, and the agenda reminds speakers of the conduct Council expects. Council is also asked to receive for information the written public input submissions in the on-table package dated May 19, 2026. Receiving them for information means accepting them for the record without taking any action on them."
+   },
+   "7": {
+    "evidence": [
+     "THAT the minutes of the Council Standing Committee meeting of April 21, 2026, be adopted."
+    ],
+    "headline": "Committee asked to adopt minutes from April 21, 2026 meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The committee is asked to adopt the minutes of its April 21, 2026 meeting, meaning to accept them as the official record of that meeting. A draft of the minutes is attached."
+   },
+   "8": {
+    "evidence": [
+     "Early Input – Rezoning (Townhouses) – 112 Moray Street (CityState)",
+     "2026 Allocation of Community Grants Program Funding"
+    ],
+    "headline": "Recess for four committees: townhouse rezoning, grants, childcare and more",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting pauses while four committees meet in turn, each with its own separate agenda. Topics listed include early input on a townhouse rezoning at 112 Moray Street (CityState), contract awards over $200,000 from April 1 to April 30, 2026, the 2026 community grants, an update on phase 2 of an onsite childcare facility, housekeeping updates to the Council Procedure Bylaw (the rules for how Council meetings run) along with a new Council motions policy, and a motion on proactive disclosure. This agenda gives only the titles, not the details."
+   },
+   "9": {
+    "evidence": [
+     "The Council Standing Committee meeting will reconvene following the Governance and Legislation Committee meeting to consider the remainder of the agenda."
+    ],
+    "headline": "Standing Committee meeting resumes after the four committees",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "After the Governance and Legislation Committee meeting finishes, the Council Standing Committee meeting resumes to deal with the rest of its agenda."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "This Council Standing Committee meeting is mostly procedural. Its main business happens in four separate committee meetings held during a recess. Those committees are listed as covering early input on a townhouse rezoning at 112 Moray Street, the 2026 community grants, contract awards over $200,000, an update on an onsite childcare facility, changes to Council's procedure rules, and a motion about proactive disclosure. At the end, Council is asked to ratify (formally confirm) the recommendations those committees approve.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": "Encoder_CSC_2026-05-19-08-00.mp4"
 }

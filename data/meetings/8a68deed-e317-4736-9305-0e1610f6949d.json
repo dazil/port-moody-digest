@@ -109,5 +109,72 @@
    "video_start": 3188
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T16:17:01+00:00",
+  "input_hash": "15ae8126e19df1d6",
+  "items": {
+   "1": {
+    "evidence": [
+     "You can watch the livestream of this meeting here or join the webinar here."
+    ],
+    "headline": "Meeting opens; livestream and webinar available",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Mayor formally opens the special Council meeting. Residents can watch it on the livestream or join it as a webinar."
+   },
+   "2": {
+    "evidence": [
+     "The City of Port Moody carries out our business on the ancestral and unceded homelands of the kʷikʷəƛ̓əm (Kwikwetlem), səlilwətaɬ (Tsleil-Waututh),"
+    ],
+    "headline": "Council acknowledges the First Nations whose land the City is on",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting includes a statement recognizing that the City does its business on the ancestral and unceded homelands of eight First Nations, including the Kwikwetlem, Tsleil-Waututh, Musqueam and Squamish Peoples."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the Special Council meeting of Tuesday, June 16, 2026, be adopted as circulated."
+    ],
+    "headline": "Council asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt the agenda for the June 16, 2026 special meeting as circulated. This is a routine step that confirms the list of items the meeting will cover."
+   },
+   "8": {
+    "evidence": [
+     "be appointed as the City of Port Moody Voting Delegate for the 2026 E-Comm 911 Annual General Meeting;",
+     "AND THAT staff be directed to notify the E-Comm Governance Office of Council’s appointment"
+    ],
+    "headline": "Council to pick Port Moody's voting delegate for E-Comm 911 meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to appoint someone as the City's voting delegate at the 2026 E-Comm 911 Annual General Meeting. The agenda leaves the name blank. Council is also asked to direct staff to tell E-Comm's Governance Office who was appointed."
+   },
+   "9": {
+    "evidence": [
+     "Bylaw No. 3547, a bylaw to amend the Official Community Plan to comply with provincially legislated requirements relating to updated density bonusing provisions.",
+     "AND THAT Bylaw No. 3547 and Bylaw No. 3549 be referred to a Public Hearing;"
+    ],
+    "headline": "Density bonus bylaw changes go to early readings and public hearing",
+    "importance": "high",
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv"
+    ],
+    "summary": "Council is asked to give first and second reading to Bylaw No. 3547 and Bylaw No. 3549, which change the Official Community Plan and the Zoning Bylaw to meet provincial requirements for density bonusing. First and second reading are early approval steps for a bylaw. Council is also asked to send both bylaws to a public hearing and to direct staff to update the Community Amenity Contribution policy so it applies to residential floor area up to the Transit-Oriented Area minimum density thresholds, instead of the current 2.5 Floor Area Ratio maximum."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "The main item on this special meeting agenda is a pair of bylaw changes to Port Moody's density bonus program, which affects what developers can build and what they contribute in return. The City says the changes are needed to comply with provincial law. Council is asked to give both bylaws early approval and send them to a public hearing, where residents can comment. Council is also asked to choose the City's voting delegate for the 2026 E-Comm 911 annual general meeting.",
+  "overview_ok": false,
+  "overview_rejected_for": [
+   "outcome word not in source: approv"
+  ],
+  "prompt_version": "2"
+ },
  "video_file": null
 }

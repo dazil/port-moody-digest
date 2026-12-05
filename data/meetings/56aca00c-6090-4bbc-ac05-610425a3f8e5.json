@@ -141,5 +141,78 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T16:17:01+00:00",
+  "input_hash": "7957da3850278732",
+  "items": {
+   "1": {
+    "evidence": [
+     "You can view this meeting in the Brovold Room, City Hall, Third Floor,"
+    ],
+    "headline": "Meeting opens; residents can watch online or in person",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is the formal start of the meeting. Residents can join online by registering as a Zoom webinar participant, or attend in person in the Brovold Room on the third floor of City Hall at 100 Newport Drive."
+   },
+   "13": {
+    "evidence": [
+     "Kyle Centre Redevelopment Round 2 Public Engagement– Feedback on Conceptual Design",
+     "Presentation: Project Manager and Perkins&Will Consultants"
+    ],
+    "headline": "Presentation on public feedback about Kyle Centre redevelopment design",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee will hear a presentation from the project manager and consultants Perkins&Will. It covers feedback from the second round of public engagement on the conceptual design for redeveloping Kyle Centre."
+   },
+   "14": {
+    "evidence": [
+     "Presentation: Manager of Environment",
+     "Item 6.2 - Draft Green Infrastructure Framework.pdf"
+    ],
+    "headline": "Presentation on a draft Green Infrastructure policy framework",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The City's Manager of Environment will give the Committee a presentation on a Green Infrastructure Policy. A draft Green Infrastructure Framework is attached."
+   },
+   "2": {
+    "evidence": [
+     "extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Acknowledgement of the First Nations whose land the City is on",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting includes a statement recognizing that the City does its business on the ancestral and unceded homelands of several First Nations, including the Kwikwetlem, Tsleil-Waututh, Musqueam, Squamish, Katzie, Kwantlen, Qayqayt and Sto:lo Peoples."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the June 10, 2026, Parks and Environment Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt the agenda for its June 10, 2026 meeting as circulated. Adopting the agenda is a routine step that confirms the list of items the meeting will cover."
+   },
+   "6": {
+    "evidence": [
+     "THAT the minutes of the Parks and Environment Committee meeting held on May 13, 2026, be adopted."
+    ],
+    "headline": "Committee asked to adopt minutes of May 13 meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt the minutes of its May 13, 2026 meeting. Adopting minutes is a routine step that accepts them as the official record of that meeting."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "This June 10, 2026 Parks and Environment Committee agenda has two presentations most likely to interest residents. One covers feedback from the second round of public engagement on the conceptual design for redeveloping Kyle Centre. The other is from the City's Manager of Environment on a Green Infrastructure Policy, with a draft framework attached. The rest of the agenda is routine meeting business.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": null
 }

@@ -159,5 +159,89 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T16:17:01+00:00",
+  "input_hash": "bf9f1c0c3286ef5e",
+  "items": {
+   "1": {
+    "evidence": [
+     "view the meeting in the Parkview Room, 2nd Floor, City Hall, 100 Newport Drive, Port Moody."
+    ],
+    "headline": "Meeting opens, with livestream, webinar and in-person options",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is the formal start of the meeting. Residents can watch the livestream, join the webinar, or attend in person in the Parkview Room on the 2nd Floor of City Hall, 100 Newport Drive."
+   },
+   "10": {
+    "evidence": [
+     "THAT staff be directed to develop the design of the bridge widening scheme and report back with more accurate construction cost estimates",
+     "AND THAT the $350,000 cost associated with completing the design and implementation plan be funded from an existing budget that has been reserved for future Barnet Highway and Ioco Road Intersection Improvements, with no impact to the delivery of other approved projects."
+    ],
+    "headline": "$350,000 design proposed for Barnet Highway rail bridge widening",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to consider a motion that was moved and seconded on March 31, 2026, then postponed to this meeting. The motion would direct staff to design a widening of the eastbound Barnet Highway bridge over the CPKC rail line and report back with more accurate construction costs, cost-sharing opportunities and an implementation plan. The $350,000 cost of this design work would come from an existing budget reserved for future Barnet Highway and Ioco Road intersection improvements, and the motion says this would have no impact on the delivery of other approved projects."
+   },
+   "11": {
+    "evidence": [
+     "Phase 2 Transportation Upgrades (between Moody Street and Ioco Road)",
+     "AND THAT staff report back with cost estimates, cost sharing opportunities, and a proposed implementation plan for the project."
+    ],
+    "headline": "More design work proposed for St. Johns Street transportation upgrades",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Infrastructure Engineering Services staff will present a report on St. Johns Street Phase 2 Transportation Upgrades, between Moody Street and Ioco Road. The Committee is asked to direct staff to finalize the concept design for the final, long-term version of the project and to prepare a detailed design for a quicker first stage, called the rapid implementation phase. Staff would then report back with cost estimates, cost-sharing opportunities and a proposed implementation plan."
+   },
+   "12": {
+    "evidence": [
+     "THAT the 2026 BC Housing minimum unit size requirements be included in the Family Friendly Units Policy",
+     "AND THAT two- and three-bedroom unit composition percentage requirements for rental development be confirmed."
+    ],
+    "headline": "Minimum unit sizes and bedroom mix proposed for family-friendly housing",
+    "importance": "high",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Policy Planning Division will present a report about the City's Family Friendly Units Policy, which sets requirements for family-suitable homes in new developments. The Committee is asked to include the 2026 BC Housing minimum unit size requirements in that policy. It is also asked to confirm the required percentages of two- and three-bedroom units in rental developments."
+   },
+   "3": {
+    "evidence": [
+     "THAT the agenda of the April 21, 2026, City Initiatives and Planning Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is a routine step. The Committee is asked to adopt, meaning formally accept, the agenda for its April 21, 2026 meeting as it was circulated."
+   },
+   "5": {
+    "evidence": [
+     "THAT the minutes of the City Initiatives and Planning Committee meeting of March 31, 2026, be adopted."
+    ],
+    "headline": "Committee asked to adopt minutes of March 31 meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is a routine step. The Committee is asked to adopt the minutes, the official record, of its March 31, 2026 meeting."
+   },
+   "8": {
+    "evidence": [
+     "be referred to the Council Standing Committee meeting of April 21, 2026, for ratification."
+    ],
+    "headline": "Committee recommendations to be sent onward for ratification",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is a routine procedural step. The Committee is asked to refer the recommendations it approves at this meeting to the Council Standing Committee meeting of April 21, 2026, for ratification, meaning formal confirmation."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "The items most likely to matter to residents at this April 21, 2026 City Initiatives and Planning Committee meeting are about housing and roads. One item asks the Committee to add 2026 BC Housing minimum unit sizes to the City's Family Friendly Units Policy and to confirm how many two- and three-bedroom units rental buildings must include. Two items ask for more design work on road projects: transportation upgrades on St. Johns Street between Moody Street and Ioco Road, and widening the eastbound Barnet Highway bridge over the CPKC rail line, with the bridge design costing $350,000.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": "Encoder_CSC_2026-04-21-07-57.mp4"
 }

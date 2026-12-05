@@ -132,5 +132,69 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T16:17:01+00:00",
+  "input_hash": "120fe661e7a00c89",
+  "items": {
+   "1": {
+    "evidence": [
+     "You can view this meeting in the Brovold Room, City Hall, Third Floor,"
+    ],
+    "headline": "Committee meeting opens; public can watch online or in person",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is the formal start of the meeting. People can join online by registering as a Zoom webinar participant, or watch in person in the Brovold Room on the third floor of City Hall at 100 Newport Drive."
+   },
+   "13": {
+    "evidence": [
+     "Invasive Species Management Strategy Update",
+     "Presentation: Diamond Head Consulting"
+    ],
+    "headline": "Consultant to present update on invasive species management strategy",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Diamond Head Consulting is scheduled to present an update on the City's Invasive Species Management Strategy. The agenda includes only the title of the attached document, so it does not show what the update contains."
+   },
+   "2": {
+    "evidence": [
+     "The City of Port Moody carries out our business on the ancestral and unceded homelands"
+    ],
+    "headline": "Meeting opens by acknowledging local First Nations' unceded homelands",
+    "importance": "low",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: nations'"
+    ],
+    "summary": "The Committee opens with a statement that the City carries out its business on the ancestral and unceded homelands of several First Nations, including the Kwikwetlem, Tsleil-Waututh, Musqueam and Squamish Peoples."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the May 13, 2026, Parks and Environment Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the agenda for this meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt the May 13, 2026 agenda as circulated. Adopting the agenda is a routine step that confirms the list of items the meeting will cover."
+   },
+   "6": {
+    "evidence": [
+     "THAT the minutes of the Parks and Environment Committee meeting held on April 8, 2026, be adopted."
+    ],
+    "headline": "Committee asked to adopt minutes from its April 8 meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt the minutes of its April 8, 2026 meeting. Adopting minutes confirms them as the official record of that meeting."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "This May 13, 2026 meeting of the Parks and Environment Committee has one main item of interest to residents: a presentation from Diamond Head Consulting with an update on the City's Invasive Species Management Strategy. The rest of the agenda is routine: opening the meeting, the land acknowledgement, and adopting the agenda and the previous meeting's minutes.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": null
 }

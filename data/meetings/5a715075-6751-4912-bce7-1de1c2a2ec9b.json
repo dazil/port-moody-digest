@@ -153,5 +153,68 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T16:17:01+00:00",
+  "input_hash": "abda8d7789799b74",
+  "items": {
+   "1": {
+    "evidence": [
+     "You can view this meeting in the Brovold Room, City Hall, Third Floor,",
+     "100 Newport Drive, Port Moody."
+    ],
+    "headline": "Meeting opens; watch on Zoom or in person at City Hall",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting opens. Residents can register to join as a Zoom Video Webinar participant, or watch in person in the Brovold Room, City Hall, Third Floor, 100 Newport Drive, Port Moody."
+   },
+   "13": {
+    "evidence": [
+     "Report: Community Development Department – Development Planning Division",
+     "THAT the proposed project be endorsed subject to the applicant addressing the following specific items:"
+    ],
+    "headline": "Committee to weigh in on rezoning proposal for 2518 St. George Street",
+    "importance": "high",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee will consider a rezoning application for 2518 St. George Street, which would change the rules for what can be built on the property. The report comes from the Community Development Department's Development Planning Division. The Committee has three options: endorse (support) the project as presented, endorse it on condition that the applicant addresses specific items, or not endorse it and give reasons. The agenda lists architectural drawings, landscape plans, an application fact sheet and a sustainability report card as attachments, but does not describe what is proposed."
+   },
+   "2": {
+    "evidence": [
+     "and extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Land acknowledgement",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting includes a statement recognizing that the City does its business on the ancestral and unceded homelands of several First Nations Peoples, including the Kwikwetlem, Tsleil-Waututh, Musqueam, Squamish, Katzie, Kwantlen, Qayqayt and Sto:lo."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the June 1, 2026 Land Use Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt (formally accept) the agenda for the June 1, 2026 meeting as it was sent out. This is a routine procedural step."
+   },
+   "6": {
+    "evidence": [
+     "THAT the minutes of the Land Use Committee meeting held on April 16, 2026 be adopted."
+    ],
+    "headline": "Committee asked to adopt minutes of April 16 meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt the minutes of its April 16, 2026 meeting. Adopting minutes confirms them as the official record of that meeting."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "The main item for residents at this June 1, 2026 Land Use Committee meeting is a proposed rezoning of 2518 St. George Street. A rezoning changes the rules for what can be built on a property. The Committee is asked whether to endorse (support) the project, support it with conditions, or not support it. The other items are routine meeting business.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": null
 }

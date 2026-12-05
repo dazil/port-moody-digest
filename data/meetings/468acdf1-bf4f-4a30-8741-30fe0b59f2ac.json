@@ -164,5 +164,90 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T16:17:01+00:00",
+  "input_hash": "9eb9db672209ad23",
+  "items": {
+   "1": {
+    "evidence": [
+     "You can register as a Zoom Video Webinar participant at this link."
+    ],
+    "headline": "Seniors Focus Committee meeting opens, online and at City Hall",
+    "importance": "low",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: focus"
+    ],
+    "summary": "This is the start of the meeting. The public can join online as a Zoom webinar participant or watch in person in the Brovold Room on the third floor of City Hall, 100 Newport Drive."
+   },
+   "10": {
+    "evidence": [
+     "Work Plan: Attached for information."
+    ],
+    "headline": "Staff updates and the committee's 2026 work plan",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Staff will give updates. The committee's 2026 work plan is attached for information only, and the agenda does not describe what it contains."
+   },
+   "14": {
+    "evidence": [
+     "Presentation: Dr. Carolyn Wonneck, Fraser Health",
+     "Slides to be distributed on-table."
+    ],
+    "headline": "Fraser Health presentation on social connectedness",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "A presenter from Fraser Health will speak to the committee about social connectedness. The slides will be handed out at the meeting and were not included in the agenda."
+   },
+   "15": {
+    "evidence": [
+     "Kyle Centre Redevelopment Engagement: Phase 2",
+     "Presentation: Project Manager and Perkins&Will Consultants"
+    ],
+    "headline": "Update on second round of Kyle Centre redevelopment engagement",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The project manager and consultants from Perkins&Will will present Phase 2 of public engagement on the Kyle Centre redevelopment. The engagement is linked to the City's Engage Port Moody website. The agenda gives only the presentation's title, not its contents."
+   },
+   "2": {
+    "evidence": [
+     "extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Committee opens with a territorial land acknowledgement",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting includes a land acknowledgement. It recognizes that the City does its business on the ancestral and unceded homelands of several First Nations Peoples, including the Kwikwetlem, Tsleil-Waututh, Musqueam, Squamish, Katzie, Kwantlen, Qayqayt and Sto:lo."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the June 11, 2026, Seniors Focus Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the June 11 meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is a routine step. The committee is asked to adopt, or formally accept, the agenda for its June 11, 2026 meeting as circulated."
+   },
+   "6": {
+    "evidence": [
+     "THAT the minutes of the Seniors Focus Committee meeting held on April 2, 2026, be adopted."
+    ],
+    "headline": "Committee asked to adopt minutes of its April 2 meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The committee is asked to adopt the minutes of its April 2, 2026 meeting, which means confirming them as the official record of that meeting."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "This is a meeting of the City's Seniors Focus Committee (an advisory committee), not a Council meeting. The items most likely to interest residents are a presentation on Phase 2 of public engagement for the Kyle Centre redevelopment and a Fraser Health presentation on social connectedness. The committee will also look at its 2026 work plan.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": null
 }

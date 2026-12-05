@@ -139,5 +139,76 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T16:17:01+00:00",
+  "input_hash": "783b145d889da7f2",
+  "items": {
+   "1": {
+    "evidence": [
+     "view the meeting in the Parkview Room, 2nd Floor, City Hall, 100 Newport Drive, Port Moody."
+    ],
+    "headline": "Meeting opens; watch online or attend at City Hall",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is the formal start of the meeting. Residents can watch the livestream, join the webinar, or attend in person in the Parkview Room, 2nd Floor, City Hall, 100 Newport Drive, Port Moody."
+   },
+   "10": {
+    "evidence": [
+     "THAT Council direct staff to bring forward the proposed policies and bylaw changes as recommended in the memo dated May 19, 2026, from the Legislative Services Division regarding Council Procedure Bylaw Housekeeping Updates and New Council Motions Policy to a future Regular Council meeting for consideration."
+    ],
+    "headline": "Proposed updates to Council meeting rules and a new motions policy",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "A memo from the Legislative Services Division proposes housekeeping updates to the Council Procedure Bylaw, the rules for how Council meetings run, and a new Council policy on motions. The committee is asked to recommend that Council direct staff to bring the proposed changes to a future Regular Council meeting for consideration, either as written or as changed after discussion. The attachments include a draft amendment bylaw (No. 3536) and the existing corporate policy on notices of motion."
+   },
+   "11": {
+    "evidence": [
+     "THAT Council direct staff to report back with options for a proactive disclosure policy requiring that all correspondence submitted to Mayor and Council that is intended to influence or inform decisions on items scheduled for Council consideration, and/or planning and development matters (bylaws, policies, plans, and development applications), be published as part of a public agenda package."
+    ],
+    "headline": "Motion seeks public posting of letters sent to Council",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Councillor Haven Lurbiecki's motion asks staff to report back with options for a policy requiring that correspondence sent to Mayor and Council be published in the public agenda package. This would cover letters meant to influence or inform upcoming Council decisions or planning and development matters. The committee can receive the motion for information, refer it to staff for a response, or refer it to the City Manager for possible inclusion in the Strategic Priorities Intake process."
+   },
+   "3": {
+    "evidence": [
+     "THAT the agenda of the May 19, 2026, Governance and Legislation Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is a routine step. The committee is asked to adopt, meaning formally accept, the agenda for the May 19, 2026 meeting as circulated."
+   },
+   "5": {
+    "evidence": [
+     "THAT the minutes of the Governance and Legislation Committee meeting of April 21, 2026, be adopted."
+    ],
+    "headline": "Committee asked to adopt minutes of its previous meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The committee is asked to adopt the minutes, the official record, of its April 21, 2026 meeting. The attached file is titled with a different date, 2026 02 17."
+   },
+   "8": {
+    "evidence": [
+     "be referred to the Council Standing Committee meeting of May 19, 2026, for ratification."
+    ],
+    "headline": "Committee's recommendations to be sent to Council for ratification",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is a procedural step. The committee is asked to refer the recommendations it approves at this meeting to the Council Standing Committee meeting of May 19, 2026, for ratification, meaning formal confirmation."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "At this May 19, 2026 meeting, the Governance and Legislation Committee is asked to look at two items about how Council runs. The first is a set of proposed \"housekeeping\" changes to the Council Procedure Bylaw, the rules for running Council meetings, along with a new policy on Council motions. The second is a motion from Councillor Haven Lurbiecki asking staff for options to publish letters sent to Mayor and Council about upcoming decisions and development matters in the public agenda package.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": "Encoder_CSC_2026-05-19-08-00.mp4"
 }

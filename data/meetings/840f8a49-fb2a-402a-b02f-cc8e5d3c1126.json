@@ -164,5 +164,105 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T16:17:01+00:00",
+  "input_hash": "13ab47a57ceaa6cc",
+  "items": {
+   "1": {
+    "evidence": [
+     "You can view this meeting in the Brovold Room, City Hall, Third Floor,",
+     "You can register as a Zoom Video Webinar participant at this link."
+    ],
+    "headline": "Meeting opens; watch online or attend at City Hall",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is the formal start of the meeting. You can watch online by registering for the Zoom webinar, or attend in person in the Brovold Room on the third floor of City Hall at 100 Newport Drive."
+   },
+   "13": {
+    "evidence": [
+     "Verbal Report: Manager of Infrastructure Engineering Services",
+     "Attachment 1 - Report considered at the March 31, 2026, Strategic Priorities Committee meeting - Pay Parking Update.pdf"
+    ],
+    "headline": "Committee to hear a spoken update on pay parking",
+    "importance": "medium",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: update'"
+    ],
+    "summary": "The Manager of Infrastructure Engineering Services is set to give a spoken (verbal) report on pay parking. A report titled 'Pay Parking Update', which went to the March 31, 2026 Strategic Priorities Committee meeting, is attached. The agenda does not describe what the update contains."
+   },
+   "14": {
+    "evidence": [
+     "Memo: Manager of Economic Development",
+     "Attached document (title only): Memo - Spike Awards.pdf"
+    ],
+    "headline": "Committee to get a memo on the Spike Awards",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Manager of Economic Development has prepared a memo about the Spike Awards. The agenda gives no further detail."
+   },
+   "15": {
+    "evidence": [
+     "Arts and Business Initiative",
+     "Verbal Report: Manager of Economic Development"
+    ],
+    "headline": "Committee to hear an update on an arts and business initiative",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Manager of Economic Development is set to give a spoken (verbal) report on an Arts and Business Initiative. The agenda gives no further detail."
+   },
+   "16": {
+    "evidence": [
+     "Attached document (title only): Memo - Metrics and Data.pdf",
+     "Attached document (title only): Attachment 1 - Economic Development Master Plan.pdf"
+    ],
+    "headline": "Committee to get a memo on economic development metrics and data",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Manager of Economic Development has prepared a memo on metrics and data. The City's Economic Development Master Plan is attached. The agenda does not say what the memo contains."
+   },
+   "2": {
+    "evidence": [
+     "extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Meeting opens by acknowledging local First Nations' territory",
+    "importance": "low",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: nations'"
+    ],
+    "summary": "The meeting includes a statement that the City does its business on the ancestral and unceded homelands of the Kwikwetlem, Tsleil-Waututh, Musqueam, Squamish, Katzie, Kwantlen, Qayqayt and Sto:lo Peoples."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the May 6, 2026, Economic Development and Tourism Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is a routine step. The Committee is asked to adopt the agenda for its May 6, 2026 meeting as circulated, which means formally accepting the list of topics it will discuss."
+   },
+   "6": {
+    "evidence": [
+     "THAT the minutes of the Economic Development and Tourism Committee meeting held on April 1, 2026, be adopted."
+    ],
+    "headline": "Committee asked to adopt minutes of April 1 meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt the minutes of its April 1, 2026 meeting. Minutes are the official written record of a meeting, and adopting them confirms that record."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "This is a meeting of the Economic Development and Tourism Committee, not a full Council meeting. The item most likely to matter to residents is a spoken update on pay parking from the Manager of Infrastructure Engineering Services. The Committee will also get updates from the Manager of Economic Development on the Spike Awards, an arts and business initiative, and metrics and data, including an attached Economic Development Master Plan.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": null
 }

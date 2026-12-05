@@ -169,5 +169,97 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T16:17:01+00:00",
+  "input_hash": "2ad872f680fced0f",
+  "items": {
+   "1": {
+    "evidence": [
+     "view the meeting in the Parkview Room, 2nd Floor, City Hall, 100 Newport Drive, Port Moody."
+    ],
+    "headline": "Finance Committee meeting opens; residents can watch online or attend",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is the formal start of the meeting. Residents can watch the livestream, join the webinar, or attend in person in the Parkview Room at City Hall."
+   },
+   "10": {
+    "evidence": [
+     "be referred to the Council Standing Committee meeting of"
+    ],
+    "headline": "Committee's decisions to be sent to Council Standing Committee",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is a procedural step. Any recommendations the Finance Committee approves at this meeting would be referred to the Council Standing Committee meeting the same day, April 21, 2026, for ratification, meaning formal confirmation."
+   },
+   "12": {
+    "evidence": [
+     "Contract Awards over $200,000 – February 1, 2026, to March 31, 2026, be received for information."
+    ],
+    "headline": "Report on City contracts over $200,000 from February to March",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to receive for information a memo from the Corporate Purchasing and Risk Management Division. The memo lists contract awards over $200,000 made from February 1, 2026 to March 31, 2026. Receiving it for information means taking note of it; no further action is called for."
+   },
+   "13": {
+    "evidence": [
+     "regarding 2026-2030 Five-Year Financial Plan Update be received for information.",
+     "Attachment 2 - 2026 Budget Distribution by Department and Average Household Tax Impact.pdf"
+    ],
+    "headline": "Update on City's five-year financial plan and 2026 household tax impact",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Staff from the Financial Services Division will give a presentation and memo updating the 2026-2030 Five-Year Financial Plan, and the Committee is asked to receive it for information. The attachments cover the cost drivers of the 2026 budget and how the budget is split by department, along with the average tax impact on a household."
+   },
+   "15": {
+    "evidence": [
+     "a maximum of $40,000 from the Asset Reserve – Transportation Envelope be allocated to complete required work on the Bedwell Bay Road Transportation Improvement Detailed Design project"
+    ],
+    "headline": "Up to $40,000 more sought for Bedwell Bay Road design work",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Engineering and Operations Department asks the Committee to allocate up to $40,000 from the Asset Reserve – Transportation Envelope, which is money the City has set aside for transportation. The money would go toward finishing required work on the detailed design of the Bedwell Bay Road Transportation Improvement project."
+   },
+   "3": {
+    "evidence": [
+     "THAT the agenda of the April 21, 2026, Finance Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting's agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is a routine step. The Committee is asked to adopt, or formally accept, the agenda for the April 21, 2026 meeting as it was sent out."
+   },
+   "5": {
+    "evidence": [
+     "THAT the minutes of the Finance Committee meeting of March 31, 2026, be adopted."
+    ],
+    "headline": "Committee asked to adopt minutes of its March 31 meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt the minutes of its March 31, 2026 meeting. Adopting minutes means accepting them as the official record of that meeting."
+   },
+   "6": {
+    "evidence": [
+     "4.1 – Contract Awards over $200,000 – February 1, 2026 – March 31, 2026."
+    ],
+    "headline": "Routine items grouped for a single vote",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The consent agenda groups routine items so they can be dealt with in one vote. Any member can ask to pull an item out for separate debate before the vote. The Committee is asked to approve the recommendation in one item on this list: a report on contract awards over $200,000."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "The April 21, 2026 Finance Committee agenda has two items most likely to matter to residents. Staff will give an update on the 2026-2030 Five-Year Financial Plan. Its attachments cover what is driving costs in the 2026 budget and the average tax impact on a household. The Committee is also asked to allocate up to $40,000 more from a City reserve fund to finish the detailed design of transportation improvements on Bedwell Bay Road.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": "Encoder_CSC_2026-04-21-07-57.mp4"
 }

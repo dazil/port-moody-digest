@@ -213,5 +213,122 @@
    "video_start": 9280
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T16:17:01+00:00",
+  "input_hash": "b23d7422cd05223f",
+  "items": {
+   "1": {
+    "evidence": [
+     "view the meeting in the Parkview Room, 2nd Floor, City Hall, 100 Newport Drive, Port Moody."
+    ],
+    "headline": "Finance Committee meeting opens; livestream and in-person viewing available",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is the start of the meeting. Residents can watch the livestream, join the webinar, or attend in the Parkview Room, 2nd Floor, City Hall, 100 Newport Drive, Port Moody."
+   },
+   "10": {
+    "evidence": [
+     "be referred to the Council Standing Committee meeting of"
+    ],
+    "headline": "Committee decisions to be sent on for confirmation",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to refer any recommendations it approves at this meeting to the Council Standing Committee meeting of June 16, 2026, for ratification, meaning formal confirmation. This is a routine procedural step."
+   },
+   "12": {
+    "evidence": [
+     "regarding 2026 Council Contingency Update be received for information.",
+     "Attachment 1 - 2026 Council Contingency Budget and Commitments.pdf"
+    ],
+    "headline": "Update on Council's 2026 contingency fund",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to receive for information (formally note, without making a decision) a memo from the Financial Services Division with an update on Council's 2026 contingency fund. An attachment covers the 2026 contingency budget and the money already committed from it."
+   },
+   "13": {
+    "evidence": [
+     "regarding January to April 2026 Grant Tracking be received for information.",
+     "Attachment 1 - January to April 2026 Grant Funding Details.pdf"
+    ],
+    "headline": "Report on grants tracked from January to April 2026",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to receive for information a memo from the Financial Services Division tracking grants from January to April 2026. An attachment gives details of the grant funding."
+   },
+   "14": {
+    "evidence": [
+     "Memo: Finance and Technology Department – Corporate Purchasing and Risk Management Division"
+    ],
+    "headline": "List of City contracts over $200,000 awarded in May 2026",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to receive for information a memo from the Corporate Purchasing and Risk Management Division about contracts over $200,000 awarded between May 1, 2026, and May 30, 2026."
+   },
+   "15": {
+    "evidence": [
+     "THAT the Asset Management Investment Plan be received for information and incorporated in future budget planning processes"
+    ],
+    "headline": "Updated plan for investing in City infrastructure and assets",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to receive for information the 2026 Asset Management Investment Plan Update from the Financial Services Division and to have the plan used in future budget planning. Asset management means planning how the City maintains and replaces things it owns. The report includes a presentation and a draft of the plan."
+   },
+   "16": {
+    "evidence": [
+     "THAT the 2027 Financial Plan Guidelines be approved",
+     "AND THAT the Budget Expenditure Control Policy be amended to increase the approval threshold of the City Manager to 25% of the original approved budget for capital projects funded from the Equipment Replacement Reserve."
+    ],
+    "headline": "Guidelines for the 2027 budget, plus public engagement plan",
+    "importance": "high",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: boards"
+    ],
+    "summary": "The Committee is asked to approve the 2027 Financial Plan Guidelines, which set the direction for next year's budget. It is also asked to inform the Police and Library Boards of the guidelines and to approve the plan for public engagement on the 2027-2031 Five-Year Financial Plan. A further recommendation would amend a City policy so the City Manager can approve spending up to 25% above the original budget on capital projects (such as purchases of major equipment) paid for from the Equipment Replacement Reserve."
+   },
+   "3": {
+    "evidence": [
+     "THAT the agenda of the June 16, 2026, Finance Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt (formally accept) the agenda for the June 16, 2026 meeting as it was sent out. This is a routine step."
+   },
+   "5": {
+    "evidence": [
+     "THAT the minutes of the Finance Committee meeting of May 19, 2026, be adopted."
+    ],
+    "headline": "Committee asked to adopt minutes of May 19 meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt the minutes of its May 19, 2026 meeting, which makes them the official record of that meeting. This is a routine step."
+   },
+   "6": {
+    "evidence": [
+     "THAT the recommendations contained in the following items on the June 16, 2026, Finance Committee Consent Agenda be approved:",
+     "request that an item be removed from the Consent Agenda and placed in section 5 for debate or discussion"
+    ],
+    "headline": "Three routine finance memos grouped for a single vote",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to approve, in one motion, the recommendations on three consent agenda items: the 2026 Council Contingency Update, January to April 2026 Grant Tracking, and Contract Awards over $200,000 from May 1, 2026, to May 30, 2026. Any member can ask before the vote for an item to be pulled out for separate discussion."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "The item most likely to matter to residents at this June 16, 2026 Finance Committee meeting is the 2027 Financial Plan Guidelines. They set the direction for next year's budget and include a plan for public engagement and a change to how much the City Manager can approve on certain capital projects. The Committee is also asked to receive an updated Asset Management Investment Plan and use it in future budget planning. Three routine finance memos, on Council's contingency fund, grants and large contracts, are grouped together on the consent agenda.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": null
 }

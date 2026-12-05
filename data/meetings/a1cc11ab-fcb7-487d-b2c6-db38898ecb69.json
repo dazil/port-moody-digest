@@ -122,5 +122,97 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T16:17:01+00:00",
+  "input_hash": "818366c1a009cee5",
+  "items": {
+   "1": {
+    "evidence": [
+     "Parkview Room, 2nd Floor, City Hall, 100 Newport Drive, Port Moody."
+    ],
+    "headline": "Meeting opens; watch online or attend at City Hall",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is the formal start of the meeting. The agenda says residents can watch the livestream, join the webinar, or attend in person in the Parkview Room at City Hall."
+   },
+   "11": {
+    "evidence": [
+     "Governance and Legislation Committee meetings of April 21, 2026, be ratified."
+    ],
+    "headline": "Council asked to ratify the committees' recommendations",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to ratify, or formally confirm, the recommendations from that evening's City Initiatives and Planning, Finance, Strategic Priorities, and Governance and Legislation Committee meetings. This is the step that would make those committee recommendations official."
+   },
+   "2": {
+    "evidence": [
+     "extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Territorial land acknowledgement",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting opens by acknowledging that the City works on the ancestral and unceded homelands of several First Nations, including the Kwikwetlem, Tsleil-Waututh, Musqueam, Squamish, Katzie, Kwantlen, Qayqayt and Sto:lo Peoples."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the April 21, 2026, Council Standing Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The committee is asked to adopt the agenda as circulated. This is a routine step that confirms the list of items for the meeting."
+   },
+   "5": {
+    "evidence": [
+     "Members of the public wishing to address Council during the Public Input period will be allowed two minutes to speak."
+    ],
+    "headline": "Public input: two-minute comments and written submissions",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Members of the public can speak to Council for two minutes each, and the meeting asks them to keep comments respectful. Written public submissions are handed out at the meeting, and Council is asked to receive them for information, which means formally accepting them without taking any action on them."
+   },
+   "7": {
+    "evidence": [
+     "Council Standing Committee - Minutes - 2026 03 31 - DRAFT.pdf"
+    ],
+    "headline": "Minutes of the March 31, 2026 meeting up for adoption",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The committee is asked to adopt the minutes of its March 31, 2026 meeting, which means accepting them as the official record of that meeting. A draft of the minutes is attached."
+   },
+   "8": {
+    "evidence": [
+     "2026-2030 Five-Year Financial Plan Update",
+     "Bedwell Bay Road Transportation Improvement Detailed Design – Request for Additional Capital Budget"
+    ],
+    "headline": "Break for committees on budget, roads, housing and civic projects",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting pauses while four separate committees meet, each with its own agenda. Their topics include Civic Complex exterior upgrades, hybrid meetings for the Seniors Focus Committee, contract awards over $200,000, a 2026-2030 Five-Year Financial Plan Update, a request for more capital budget for the Bedwell Bay Road design work, St. Johns Street Phase 2 transportation upgrades, widening of the Barnet Highway eastbound at the CPKC rail bridge, and resolutions about family-friendly units. This agenda gives only the titles of these items, not their details."
+   },
+   "9": {
+    "evidence": [
+     "The Council Standing Committee meeting will reconvene following the Governance and Legislation Committee meeting to consider the remainder of the agenda."
+    ],
+    "headline": "Meeting resumes after the committee meetings",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Council Standing Committee meeting starts again after the Governance and Legislation Committee meeting to deal with the rest of its agenda."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "This Council Standing Committee agenda is mostly procedural. The matters most likely to affect residents are being taken up in separate committee meetings held during a break in this one, and only their titles appear here. Those titles include a 2026-2030 Five-Year Financial Plan Update, a request for more capital budget for the Bedwell Bay Road design work, transportation upgrades on St. Johns Street and the Barnet Highway, and resolutions about family-friendly housing units. At the end of the meeting, Council is asked to ratify the recommendations from those committee meetings.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": "Encoder_CSC_2026-04-21-07-57.mp4"
 }

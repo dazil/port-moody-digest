@@ -1,4 +1,88 @@
 {
+ "decisions": {
+  "generated_at": "2026-12-05T16:17:01+00:00",
+  "input_hash": "f4fc9a86a0f71ac5",
+  "items": {
+   "16": {
+    "decision": "Council gave three readings, the approval steps before final adoption, to three bylaws for the 2026-2030 Five-Year Financial Plan: the Financial Plan Bylaw, the Annual Property Tax Rates Bylaw and the Alternative Tax Collection Scheme Bylaw.",
+    "evidence": [
+     "Council gave three readings to the Financial Plan Bylaw, the Annual Property Tax Rates Bylaw, and Alternative Tax Collection Scheme Bylaw."
+    ],
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv",
+     "outcome word not in source: adopt"
+    ]
+   },
+   "31": {
+    "decision": "Council directed staff to tell School District No. 43 that the City accepts its Eligible School Sites Proposal for 2027-2028. Provincial law requires school boards to pass this proposal each year to get capital funding for future school sites. It sets out how many new school sites are needed to keep up with expected enrolment growth, roughly where they would be, how big they would be and what they would cost to buy.",
+    "evidence": [
+     "Council directed staff to notify School District No. 43 that the City accepts their Eligible School Sites Proposal (ESSP).",
+     "These proposals identify the number, approximate location, size, and purchase cost of new school sites required to meet projected enrollment increases in each school district."
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "32": {
+    "decision": "Council gave three readings to Bylaw No. 3543, which changes the Fees Bylaw. Three readings are approval steps a bylaw passes before it can be finally adopted. The bylaw would raise fees for highway use permits on arterial and MRN streets, partly to cover program costs and encourage fewer or shorter permits. It would also update pay parking rates, based on data and feedback from users and nearby businesses during the first year of pay parking.",
+    "evidence": [
+     "Council gave three readings to the Fees Bylaw to increase fees for highway use permits (HUP) on arterial and MRN streets and to update pay parking rates.",
+     "The proposed HUP fee increases are intended to better fund program costs and help encourage shorter duration or reduced number of HUPs."
+    ],
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv",
+     "outcome word not in source: adopt"
+    ]
+   },
+   "34": {
+    "decision": "Council approved the staff recommendation to move the Community Satisfaction Survey, held every two years, so it falls in years one and three of Council's term. As a result, the 2026 survey is postponed to early 2027, which starts the new two-year cycle.",
+    "evidence": [
+     "The 2026 Community Satisfaction Survey will be postponed to early 2027 to commence the updated biennial cycle."
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "35": {
+    "decision": "Council responded to a delegation from the Inlet Music Series Team. A delegation is a group that presents to Council. Council directed staff to give $2,700 a year from the Arts Reserve to the Inlet Theatre Music Series for the next two years. It also directed the team to apply for a $500 Inlet Theatre fee waiver.",
+    "evidence": [
+     "Council directed staff to allocate $2,700 annually from the Arts Reserve to support the Inlet Theatre Music Series for the next two years",
+     "directed the Inlet Music Series Team to apply for an Inlet Theatre fee waiver in the amount of $500."
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "36": {
+    "decision": "Council held a moment of silence for the National Day of Mourning. The day remembers people who died, were hurt or became ill because of their work, and renews the commitment to making workplaces safer.",
+    "evidence": [
+     "Council observed a moment of silence to mark the National Day of Mourning",
+     "It is also a day to collectively renew our commitment to improving health and safety in the workplace and to preventing further injuries, illnesses, and deaths."
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "37": {
+    "decision": "Council adopted the Official Community Plan Bylaw, 2026, No. 3522, so the plan is now final. The plan is called Port Moody 2050. It sets out the City's long-term vision and will guide decisions on land use for housing, transportation, parks, environmental protection, economic development and more over the next 25 years.",
+    "evidence": [
+     "Council adopted the Official Community Plan Bylaw.",
+     "Port Moody 2050 will serve as a roadmap for the continued evolution of the community over the next 25 years."
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "6": {
+    "decision": "As part of Art at Council, Councillor Knowles shared an acrylic painting called Memories Gone By. It shows the 2013 tugboat wreck on the Burrard Inlet, which many residents have watched slowly decay from the Shoreline Trail.",
+    "evidence": [
+     "Memories Gone By documents the tugboat wreck from 2013, perched along the Burrard Inlet.",
+     "Many residents have seen the boat slowly decay over the years while walking the Shoreline Trail"
+    ],
+    "ok": true,
+    "rejected_for": []
+   }
+  },
+  "model": "claude-opus-5-5",
+  "prompt_version": "2"
+ },
  "highlights": {
   "16": {
    "title": "2026-2030 Five-Year Financial Plan"
@@ -543,5 +627,273 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T16:17:01+00:00",
+  "input_hash": "5fcd643ef8b8683c",
+  "items": {
+   "1": {
+    "evidence": [
+     "You can watch the livestream of this meeting here or join the webinar here."
+    ],
+    "headline": "Meeting opens; watch online or attend in person",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting opens. Residents can watch the livestream, join the webinar, or attend in person in Council Chambers at 100 Newport Drive, Port Moody."
+   },
+   "10": {
+    "evidence": [
+     "Special Council (to Close) – April 14, 2026; and"
+    ],
+    "headline": "Council asked to adopt minutes of April 14 meetings",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt the minutes of the April 14, 2026 Special Council (to Close) meeting and the April 14, 2026 Regular Council meeting. Adopting minutes confirms them as the official record."
+   },
+   "11": {
+    "evidence": [
+     "7.4 – Fees Bylaw Amendment – Highway Use Permits and Pay Parking – Three Readings of Bylaw No. 3543."
+    ],
+    "headline": "Consent agenda groups four items, including parking fee changes",
+    "importance": "medium",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: vancouver"
+    ],
+    "summary": "Council is asked to approve the recommendations for four items in a single vote. The items are two Metro Vancouver land-use notices, a school sites proposal and a fees bylaw amendment. Any councillor may pull an item out for separate debate before the vote."
+   },
+   "16": {
+    "evidence": [
+     "Presentation: General Manager of Finance and Technology"
+    ],
+    "headline": "Staff presentation on the 2026-2030 Five-Year Financial Plan",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The General Manager of Finance and Technology is to give a presentation on the City's 2026-2030 Five-Year Financial Plan."
+   },
+   "2": {
+    "evidence": [
+     "and extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Territorial land acknowledgement",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting includes a statement recognizing that the City does its business on the ancestral and unceded homelands of the Kwikwetlem, Tsleil-Waututh, Musqueam, Squamish, Katzie, Kwantlen, Qayqayt and Sto:lo Peoples."
+   },
+   "23": {
+    "evidence": [
+     "Land Use Committee – October 6, 2025"
+    ],
+    "headline": "Minutes from nine City committee meetings",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The agenda includes minutes from committee meetings held between October 2025 and March 2026. The committees are Land Use; Arts, Culture, and Heritage; Transportation (two meetings); Economic Development and Tourism; Seniors Focus; IDEA; Youth Focus; and Parks and Environment."
+   },
+   "24": {
+    "evidence": [
+     "May 15, 2026 – International MPS Day – Purple",
+     "May 30, 2026 – World MS Day – Red"
+    ],
+    "headline": "Two lighting requests added to the City's lighting schedule",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This information item lists two lighting dates that have been added to the City's lighting schedule: purple on May 15, 2026 for International MPS Day, and red on May 30, 2026 for World MS Day."
+   },
+   "27": {
+    "evidence": [
+     "Please go to the Council Meetings page for information on how to participate."
+    ],
+    "headline": "Second public input period",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "There is a second chance for members of the public to address Council. The City's Council Meetings page explains how to take part."
+   },
+   "29": {
+    "evidence": [
+     "THAT Metro Vancouver be notified that the City of Port Moody has no objections to the proposed amendments in Metro Vancouver Regional Growth Strategy Amendment Bylaw No. 1451, 2026"
+    ],
+    "headline": "Port Moody's response to Maple Ridge regional land-use change",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Metro Vancouver has notified the City about a proposed change to land-use designations in the regional growth plan (Metro 2050) for the North 256 Street Industrial Lands Area Plan in Maple Ridge. Council is asked to tell Metro Vancouver that Port Moody has no objections to the change."
+   },
+   "30": {
+    "evidence": [
+     "THAT Metro Vancouver be notified that the City of Port Moody does not support the proposed Metro Vancouver Regional District Regional Growth Strategy Amendment Bylaw No. 1393, 2026"
+    ],
+    "headline": "Staff recommend Port Moody not support Surrey's Hazelmere change",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Metro Vancouver has notified the City about a City of Surrey request for Hazelmere. The request would change a land-use designation in the regional growth plan (Metro 2050) and includes a UCB extension. Council is asked to tell Metro Vancouver that Port Moody does not support the proposed amendment bylaw."
+   },
+   "31": {
+    "evidence": [
+     "the City of Port Moody accepts the 2027-2028 School District No. 43 Eligible School Sites Proposal"
+    ],
+    "headline": "Council asked to accept School District 43's 2027-2028 school sites proposal",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to notify School District No. 43 that the City accepts the District's 2027-2028 Eligible School Sites Proposal, dated March 10, 2026."
+   },
+   "32": {
+    "evidence": [
+     "No. 3524 to update Highway Use Permit fees and Pay Parking Fees."
+    ],
+    "headline": "First three readings for changes to highway permit and parking fees",
+    "importance": "high",
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv",
+     "outcome word not in source: adopt"
+    ],
+    "summary": "Council is asked to give the first three readings to Bylaw No. 3543, which amends the City's Fees Bylaw to update Highway Use Permit fees and Pay Parking fees. The first three readings are early approval steps; the bylaw would still need a final vote to be adopted. The agenda does not list the new fee amounts."
+   },
+   "33": {
+    "evidence": [
+     "Bylaw No. 3522, a bylaw to adopt an Official Community Plan for the City of Port Moody."
+    ],
+    "headline": "Final adoption vote on Port Moody's new Official Community Plan",
+    "importance": "high",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt Bylaw No. 3522, the City's new Official Community Plan. Adoption is the final step that would put the bylaw into effect. The attachments include a March 31, 2026 letter from Metro Vancouver about the Metro 2050 Regional Context Statement."
+   },
+   "34": {
+    "evidence": [
+     "AND THAT the 2026 Community Satisfaction Survey be postponed to early 2027 to commence the updated biennial cycle."
+    ],
+    "headline": "Proposal to delay the community satisfaction survey to early 2027",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to direct staff to postpone the 2026 Community Satisfaction Survey to early 2027. The survey would then run every two years, in the first and third years of each Council term."
+   },
+   "35": {
+    "evidence": [
+     "Council direction is requested"
+    ],
+    "headline": "Staff respond to the Inlet Music Series Team's request",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Staff have written a memo responding to a request the Inlet Music Series Team made at the April 14, 2026 meeting, and Council direction is requested. The attachments include the City's corporate policy on fee waivers. The agenda does not describe the request or what staff recommend."
+   },
+   "36": {
+    "evidence": [
+     "Marked annually in Canada on April 28, the National Day of Mourning is a day dedicated to remembering those who have lost their lives, suffered injury or illness on the job, or experienced a work-related tragedy."
+    ],
+    "headline": "Moment of silence for the National Day of Mourning",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is to hold a moment of silence for the National Day of Mourning, held every April 28. The day remembers people who were killed, injured or made ill at work."
+   },
+   "37": {
+    "evidence": [
+     "Bylaw No. 3540, a bylaw to establish the budget for the 2026-2030 Five-Year Financial Plan."
+    ],
+    "headline": "First three readings for the City's 2026-2030 budget bylaw",
+    "importance": "high",
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv",
+     "outcome word not in source: adopt"
+    ],
+    "summary": "Council is asked to give the first three readings to Bylaw No. 3540, which sets the budget for the 2026-2030 Five-Year Financial Plan. The first three readings are early approval steps; a final vote would still be needed to adopt the bylaw."
+   },
+   "38": {
+    "evidence": [
+     "Bylaw No. 3541, a bylaw to establish the City of Port Moody Property Tax Rates for 2026."
+    ],
+    "headline": "First three readings for 2026 property tax rates",
+    "importance": "high",
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv",
+     "outcome word not in source: adopt"
+    ],
+    "summary": "Council is asked to give the first three readings to Bylaw No. 3541, which sets Port Moody's property tax rates for 2026. The first three readings are early approval steps before a final adoption vote. The agenda does not list the rates."
+   },
+   "39": {
+    "evidence": [
+     "a bylaw to establish an alternative municipal tax collection scheme that clearly establishes when penalties are added to unpaid taxes."
+    ],
+    "headline": "Bylaw setting when penalties apply to unpaid property taxes",
+    "importance": "medium",
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv",
+     "outcome word not in source: adopt"
+    ],
+    "summary": "Council is asked to give the first three readings to Bylaw No. 3542. This bylaw sets up an alternative way of collecting municipal taxes and makes clear when penalties are added to unpaid taxes. The first three readings are early approval steps before a final adoption vote."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the Regular Council meeting of Tuesday, April 28, 2026, be adopted as circulated."
+    ],
+    "headline": "Council asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt the agenda as circulated. This is a routine first step that confirms what the meeting will cover."
+   },
+   "40": {
+    "evidence": [
+     "Metro Vancouver Board in Brief – Special Joint Board Meeting, April 15, 2026"
+    ],
+    "headline": "Metro Vancouver Board in Brief for April 15",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The agenda includes Metro Vancouver's Board in Brief summary from its Special Joint Board Meeting of April 15, 2026, for information."
+   },
+   "6": {
+    "evidence": [
+     "Verbal Report: Councillor Kyla Knowles, Chair, Arts, Culture, and Heritage Committee"
+    ],
+    "headline": "Art at Council verbal report",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Councillor Kyla Knowles, Chair of the Arts, Culture, and Heritage Committee, is to give a spoken report for the Art at Council segment."
+   },
+   "7": {
+    "evidence": [
+     "2. THAT the delegation request be placed on a subsequent Council agenda for consideration.",
+     "3. THAT the delegation request be considered immediately."
+    ],
+    "headline": "Battered Women’s Support Services to present a request to Council",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Executive Director of Battered Women’s Support Services is to make a presentation and bring a request to Council. Council is asked to receive the presentation for information and then choose either to put the request on a later agenda or to consider it right away. The agenda does not say what the request is."
+   },
+   "8": {
+    "evidence": [
+     "Members of the public wishing to address Council during the Public Input period will be allowed two minutes to speak.",
+     "THAT Written Public Input submissions provided in the on-table package dated Tuesday, April 28, 2026, be received for information."
+    ],
+    "headline": "Public input: residents may speak or submit written comments",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Members of the public may speak to Council for two minutes each. Council is asked to receive the written public input submissions for information, which means formally accepting them for the record without taking any action on them."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "The items most likely to matter to residents at this April 28, 2026 meeting are the 2026 budget and tax bylaws. Council is asked to give the first three readings to the 2026-2030 Five-Year Financial Plan, the 2026 property tax rates and a bylaw setting out when penalties are added to unpaid taxes. Council is also asked to adopt the new Official Community Plan bylaw, which is the final approval step. Other items include first three readings of changes to highway use permit and pay parking fees, and a proposal to move the 2026 Community Satisfaction Survey to early 2027.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": "Council_2026-04-28-10-04.mp4"
 }

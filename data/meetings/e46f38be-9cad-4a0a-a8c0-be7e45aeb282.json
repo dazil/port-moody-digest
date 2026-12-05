@@ -176,5 +176,149 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T16:17:01+00:00",
+  "input_hash": "0cd3ed4af027ea6e",
+  "items": {
+   "1": {
+    "evidence": [
+     "Members of the public are welcome to join the open portion of the meeting; however, after Council passes a Resolution to Exclude the Public, the remainder of the meeting will be closed."
+    ],
+    "headline": "Meeting opens; public may attend only the open part",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is the start of the meeting. Members of the public can attend the open part. Once Council passes a resolution to exclude the public, the rest of the meeting will be closed."
+   },
+   "10": {
+    "evidence": [
+     "Closed to the public pursuant to section 90(1)(e) of the Community Charter."
+    ],
+    "headline": "Closed item: sale or transfer of City land",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is set to discuss a land disposition in private. A land disposition is the sale or transfer of land. The agenda gives no further details."
+   },
+   "11": {
+    "evidence": [
+     "Closed to the public pursuant to sections 90(1)(k) and 90(2)(b) of the Community Charter."
+    ],
+    "headline": "Closed item: proposed municipal service and intergovernmental negotiations",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is set to discuss this item in private. The agenda only says it concerns a proposed municipal service and negotiations with other governments."
+   },
+   "12": {
+    "evidence": [
+     "Closed to the public pursuant to sections 90(1)(a), 90(1)(c), and 90(1)(e) of the Community Charter."
+    ],
+    "headline": "Closed item: personnel matters and sale or transfer of land",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is set to discuss this item in private. The agenda only says it involves personal information about an individual, employee relations, and a land disposition, meaning the sale or transfer of land."
+   },
+   "15": {
+    "evidence": [
+     "Closed to the public pursuant to sections 90(1)(j), 90(1)(l), and 90(2)(b)(ii) of the Community Charter."
+    ],
+    "headline": "Closed item: City objectives and negotiations with another local government",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is set to discuss this item in private. The agenda only says it involves protected information, municipal objectives, and negotiations covered by section 90(2)(b)(ii). That section covers negotiations involving another local government."
+   },
+   "16": {
+    "evidence": [
+     "Closed to the public pursuant to section 90(1)(k) of the Community Charter."
+    ],
+    "headline": "Closed item: proposed provision of a municipal service",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is set to discuss this item in private. The agenda only says it concerns a proposed municipal service."
+   },
+   "17": {
+    "evidence": [
+     "Closed to the public pursuant to section 90(2)(b)(i) of the Community Charter."
+    ],
+    "headline": "Closed item: negotiations with provincial or federal government",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is set to discuss this item in private. The agenda only says it involves negotiations covered by section 90(2)(b)(i). That section covers negotiations involving the provincial or federal government."
+   },
+   "18": {
+    "evidence": [
+     "Closed to the public pursuant to sections 90(1)(i), 90(1)(j), and 90(1)(k) of the Community Charter."
+    ],
+    "headline": "Closed item: legal advice on a proposed municipal service",
+    "importance": "medium",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: freedom",
+     "name not in source: information",
+     "name not in source: privacy",
+     "name not in source: protection"
+    ],
+    "summary": "Council is set to discuss this item in private. The agenda only says it involves legal advice protected by solicitor-client privilege, information protected under section 21 of the Freedom of Information and Protection of Privacy Act, and a proposed municipal service."
+   },
+   "19": {
+    "evidence": [
+     "Closed to the public pursuant to sections 90(1)(j) and 90(1)(k) of the Community Charter."
+    ],
+    "headline": "Closed item: proposed municipal service and protected information",
+    "importance": "medium",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: freedom",
+     "name not in source: information",
+     "name not in source: privacy",
+     "name not in source: protection"
+    ],
+    "summary": "Council is set to discuss this item in private. The agenda only says it involves information protected under section 21 of the Freedom of Information and Protection of Privacy Act and a proposed municipal service."
+   },
+   "2": {
+    "evidence": [
+     "and extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Territorial land acknowledgement",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting opens with a statement that the City does its business on the ancestral and unceded homelands of several First Nations and Indigenous Peoples."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the Special Council (to Close) meeting of Tuesday, June 9, 2026, be adopted as circulated."
+    ],
+    "headline": "Council asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt the agenda for the June 9, 2026 special meeting as circulated. Adopting the agenda is a routine step that confirms the list of items for the meeting."
+   },
+   "5": {
+    "evidence": [
+     "this Special Meeting of Council be closed to the public as the subject matters being considered relate to the following:"
+    ],
+    "headline": "Council asked to close the rest of the meeting to the public",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to close the meeting to the public under section 90 of the Community Charter, the provincial law that allows private discussion of certain topics. The listed reasons include personal and employee matters, land sales or purchases, legal advice, information protected under section 21 of the Freedom of Information and Protection of Privacy Act, early-stage talks about providing a municipal service, preparing the annual report, and confidential negotiations with other governments or First Nations."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "This special meeting is mostly closed to the public. After a few opening steps, Council is asked to vote to exclude the public. It would then discuss nine confidential items in private. Those items cover the sale or transfer of City land (items 10 and 12), proposals to provide a municipal service, and negotiations with other governments. The agenda gives no details about any of them.",
+  "overview_ok": false,
+  "overview_rejected_for": [
+   "number not in source: 10",
+   "number not in source: 12"
+  ],
+  "prompt_version": "2"
+ },
  "video_file": null
 }

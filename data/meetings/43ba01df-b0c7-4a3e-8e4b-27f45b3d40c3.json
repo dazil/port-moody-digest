@@ -145,5 +145,78 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T16:17:01+00:00",
+  "input_hash": "0da149b32e682196",
+  "items": {
+   "1": {
+    "evidence": [
+     "view the meeting in the Parkview Room, 2nd Floor, City Hall, 100 Newport Drive, Port Moody."
+    ],
+    "headline": "Meeting opens; watch online or attend at City Hall",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This item opens the meeting. Residents can watch a livestream, join a webinar, or attend in person in the Parkview Room on the 2nd floor of City Hall at 100 Newport Drive."
+   },
+   "11": {
+    "evidence": [
+     "AND THAT staff report back with a project proposal for the third phase of the Onsite Childcare Facility project (Phase 3 - Partnership Exploration);",
+     "AND THAT staff report back on a grant application to seek Council approval when the ChildCareBC New Spaces Fund or similar grants becomes available."
+    ],
+    "headline": "Update on possible childcare facility at the Civic Centre",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to receive, for information, a feasibility report from MIZA Architects dated April 7, 2026 on a childcare facility at the Civic Centre. Staff also recommend reporting back with a proposal for a third phase of the project to explore partnerships. They would also report back to seek Council approval for a grant application when the ChildCareBC New Spaces Fund or a similar grant becomes available."
+   },
+   "12": {
+    "evidence": [
+     "Social Infrastructure Scoping - Strategic Priority Level 2 project,",
+     "Old Orchard Park Master Plan Implementation – Strategic Priority Level 2 project."
+    ],
+    "headline": "Two new projects proposed, including Old Orchard Park plan work",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Corporate Services Department's Strategic Initiatives Division recommends approving two projects for the Corporate Project Plan, which is the City's list of priority projects. Both would be Strategic Priority Level 2 projects: a Social Infrastructure Scoping project and Old Orchard Park Master Plan Implementation."
+   },
+   "3": {
+    "evidence": [
+     "THAT the agenda of the May 19, 2026, Strategic Priorities Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt the agenda for its May 19, 2026 meeting as circulated. This is a routine step that confirms the list of items for the meeting."
+   },
+   "5": {
+    "evidence": [
+     "THAT the minutes of the Strategic Priorities Committee meeting of April 21, 2026, be adopted."
+    ],
+    "headline": "Committee asked to adopt minutes from April 21 meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt the minutes of its April 21, 2026 meeting. Adopting minutes confirms them as the official record of that meeting."
+   },
+   "8": {
+    "evidence": [
+     "be referred to the Council Standing Committee meeting of May 19, 2026, for ratification."
+    ],
+    "headline": "Committee decisions to be sent to Council Standing Committee",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to refer any recommendations it approves at this meeting to the Council Standing Committee meeting of May 19, 2026, for ratification. Ratification means formal confirmation."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "The items most likely to matter to residents at this May 19, 2026 Strategic Priorities Committee meeting are an update on a possible childcare facility at the Civic Centre and a request to add two projects to the City's project plan. Those two projects are a scoping study on social infrastructure and work to carry out the Old Orchard Park Master Plan. The other items are routine meeting business.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": "Encoder_CSC_2026-05-19-08-00.mp4"
 }

@@ -1,4 +1,61 @@
 {
+ "decisions": {
+  "generated_at": "2026-12-05T16:17:01+00:00",
+  "input_hash": "a0a74625fb2ebe16",
+  "items": {
+   "30": {
+    "decision": "Council adopted (gave final approval to) three bylaws for the 2026-2030 Five-Year Financial Plan: the Financial Plan Bylaw, the Annual Property Tax Rates Bylaw, and the Alternative Tax Collection Scheme Bylaw.",
+    "evidence": [
+     "2026-2030 Five-Year Financial Plan – Council adopted the Financial Plan Bylaw, the Annual Property Tax Rates Bylaw, and Alternative Tax Collection Scheme Bylaw."
+    ],
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv"
+    ]
+   },
+   "34": {
+    "decision": "Council endorsed the Recreation Facilities Study. The study looks at the city's current recreation facilities, finds where they fall short of future demand, and suggests possible priorities and options to guide planning for recreation facilities over the next 25 years. More information, including public feedback, is at engage.portmoody.ca.",
+    "evidence": [
+     "Council endorsed the Recreation Facilities Study, which provides a current state assessment, identifies gaps in meeting the future recreation demands, and considers potential priorities, options, and approaches",
+     "to help guide the future planning and decision making for recreational infrastructure in the city over the next 25 years."
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "36": {
+    "decision": "Council considered two recommendations from City advisory committees: one from the Economic Development and Tourism Committee on a Tourism Strategy, and one from the Seniors Focus Committee on a Seniors Strategy. The City's summary does not say what Council decided on them.",
+    "evidence": [
+     "Economic Development and Tourism Committee Recommendation – Tourism Strategy",
+     "Seniors Focus Committee Recommendation – Seniors Strategy"
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "38": {
+    "decision": "Council heard from staff about work on updating the Inclusionary Zoning Policy and the Density Bonus Bylaw. It directed staff to prepare changes to the Official Community Plan and the zoning bylaw for first and second readings, which are early approval steps for a bylaw, to put the proposed density bonus approach in place. A density bonus lets developers build larger projects in exchange for benefits such as affordable housing or community amenities. Inclusionary zoning requires new residential projects to include a set percentage of affordable homes.",
+    "evidence": [
+     "gave direction to prepare Official Community Plan and Zoning Amendment bylaws for first and second readings to implement the proposed Density Bonus approach.",
+     "Density bonus bylaws allow developers to negotiate and build larger projects if they provide benefits like affordable housing or community amenities in return."
+    ],
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv",
+     "outcome word not in source: directed"
+    ]
+   },
+   "6": {
+    "decision": "As part of the Art at Council series, a writer who calls himself a \"sneaky artist\" presented his book, Make (Sneaky) Art. His drawings capture brief moments of connection and observation, and look at how strangers in a city live side by side peacefully.",
+    "evidence": [
+     "His work explores how urban life allows strangers to coexist in quiet harmony.",
+     "Through drawing, he pays close attention to his physical environment, capturing fleeting moments of connection and observation."
+    ],
+    "ok": true,
+    "rejected_for": []
+   }
+  },
+  "model": "claude-opus-5-5",
+  "prompt_version": "2"
+ },
  "highlights": {
   "30": {
    "title": "2026-2030 Five-Year Financial Plan"
@@ -495,5 +552,231 @@
    "video_start": 5740
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T16:17:01+00:00",
+  "input_hash": "9f17dda98d74d3c0",
+  "items": {
+   "1": {
+    "evidence": [
+     "This meeting is open to the public for in-person attendance in Council Chambers at"
+    ],
+    "headline": "Meeting opens, with in-person and online options",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting is called to order. It is livestreamed, and the public can attend in person in Council Chambers at 100 Newport Drive, Port Moody."
+   },
+   "10": {
+    "evidence": [
+     "THAT the minutes of the following meetings be adopted:"
+    ],
+    "headline": "Council to adopt minutes of April 28 meetings",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt the minutes of two meetings on April 28, 2026: a Special Council meeting held to move into a closed session, and a Regular Council meeting. Adopting minutes confirms them as the official record."
+   },
+   "11": {
+    "evidence": [
+     "Council may adopt in one motion all recommendations appearing on the Consent Agenda"
+    ],
+    "headline": "Budget, tax and parking fee items grouped for one vote",
+    "importance": "high",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to approve, in one motion, the recommendations in six consent agenda items: the financial plan, 2026 property tax rates, the alternative tax collection scheme, the highway use permit and pay parking fees change, the Recreation Facilities Study, and a grant application. Before the vote, any council member can ask for an item to be pulled out for separate discussion."
+   },
+   "2": {
+    "evidence": [
+     "and extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Territorial land acknowledgement",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting begins by acknowledging that the City carries out its business on the ancestral and unceded homelands of several First Nations, including the Kwikwetlem, Tsleil-Waututh, Musqueam, Squamish, Katzie, Kwantlen, Qayqayt and Sto:lo Peoples."
+   },
+   "23": {
+    "evidence": [
+     "Committees, Commissions, and Boards"
+    ],
+    "headline": "Minutes from Library Board and tourism committee",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The agenda includes minutes from the Library Board meeting of March 19, 2026 and the Economic Development and Tourism Committee meeting of April 1, 2026."
+   },
+   "26": {
+    "evidence": [
+     "Letter dated April 27, 2026, from Independent Contractors and Businesses Association re The Approved-Unit Cliff - A Temporary DCC Reduction"
+    ],
+    "headline": "Builders' association letter asks for a temporary DCC reduction",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is provided, for information, with a letter dated April 27, 2026 from the Independent Contractors and Businesses Association. The letter is titled \"The Approved-Unit Cliff - A Temporary DCC Reduction.\""
+   },
+   "27": {
+    "evidence": [
+     "Please go to the Council Meetings page for information on how to participate."
+    ],
+    "headline": "Second public input period",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The agenda includes a second period near the end of the meeting when members of the public can address Council."
+   },
+   "29": {
+    "evidence": [
+     "Metro Vancouver Board in Brief, April 24, 2026"
+    ],
+    "headline": "Metro Vancouver Board update for April 24",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The agenda includes the Metro Vancouver Board in Brief, a summary of the regional board's April 24, 2026 meeting."
+   },
+   "30": {
+    "evidence": [
+     "THAT City of Port Moody Financial Plan Bylaw, 2026, No. 3540 be now adopted"
+    ],
+    "headline": "Final approval proposed for 2026-2030 Five-Year Financial Plan bylaw",
+    "importance": "high",
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv"
+    ],
+    "summary": "Council is asked to adopt Financial Plan Bylaw No. 3540, which covers the City's 2026-2030 Five-Year Financial Plan. Adoption is the final step that puts a bylaw into effect. A related staff report was considered at the April 28, 2026 Regular Council meeting."
+   },
+   "31": {
+    "evidence": [
+     "THAT City of Port Moody Annual Property Tax Rates Bylaw, 2026, No. 3541 be now adopted"
+    ],
+    "headline": "Final approval proposed for 2026 property tax rates bylaw",
+    "importance": "high",
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv"
+    ],
+    "summary": "Council is asked to adopt Annual Property Tax Rates Bylaw No. 3541, which sets the City's property tax rates for 2026. Adoption is the final step that puts a bylaw into effect. The agenda text does not list the rates."
+   },
+   "32": {
+    "evidence": [
+     "THAT City of Port Moody Alternative Municipal Tax Collection Scheme Bylaw, 2026, No. 3542 be now adopted"
+    ],
+    "headline": "Final approval proposed for 2026 alternative tax collection bylaw",
+    "importance": "medium",
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv"
+    ],
+    "summary": "Council is asked to adopt Alternative Municipal Tax Collection Scheme Bylaw No. 3542 for 2026. Adoption is the final step that puts a bylaw into effect. The agenda text does not describe what the scheme involves; a related memo was considered on April 28, 2026."
+   },
+   "33": {
+    "evidence": [
+     "Amendment Bylaw No. 2, 2026, No. 3543 be now adopted"
+    ],
+    "headline": "Final approval proposed for highway use permit and parking fee changes",
+    "importance": "high",
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv"
+    ],
+    "summary": "Council is asked to adopt Bylaw No. 3543, which amends the City's Fees Bylaw for highway use permits and pay parking. Adoption is the final step that puts a bylaw into effect. The agenda text does not list the new fees; a related report was considered on April 28, 2026."
+   },
+   "34": {
+    "evidence": [
+     "THAT Council endorse the Recreation Facilities Study"
+    ],
+    "headline": "Council asked to endorse Recreation Facilities Study",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to endorse the Recreation Facilities Study, a report from the Engineering and Operations Department's Project Delivery Services Division. Endorsing it means formally supporting the study. The attachments include the draft study and a summary of what the City's civic committees said about it."
+   },
+   "35": {
+    "evidence": [
+     "grant application for up to $100,000 for the 2026 intake"
+    ],
+    "headline": "City seeks up to $100,000 grant for development approvals work",
+    "importance": "medium",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: british",
+     "name not in source: columbia",
+     "name not in source: municipalities",
+     "name not in source: union"
+    ],
+    "summary": "Council is asked to authorize a grant application to UBCM's Local Government Development Approvals Program for up to $100,000 from the 2026 intake. UBCM is the Union of British Columbia Municipalities. The money would support the City's initiative to set standard procedures for development approvals and modernize the process, and the City would manage the grant."
+   },
+   "36": {
+    "evidence": [
+     "regarding Tourism Strategy as provided in the memo dated May 12, 2026"
+    ],
+    "headline": "Committee recommendation on a tourism strategy comes to Council",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council has a recommendation from the Economic Development and Tourism Committee about a Tourism Strategy. Its options are to receive it for information, refer it to staff for a report back, or respond another way. The agenda text does not give the recommendation itself; an excerpt from the committee's March 4, 2026 minutes is attached."
+   },
+   "37": {
+    "evidence": [
+     "regarding a Seniors Strategy as provided in the memo dated May 12, 2026"
+    ],
+    "headline": "Committee recommendation on a seniors strategy comes to Council",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council has a recommendation from the Seniors Focus Committee about a Seniors Strategy. Its options are to receive it for information, refer it to staff for a report back, or respond another way. The agenda text does not give the recommendation itself; an excerpt from the committee's April 2, 2026 draft minutes is attached."
+   },
+   "38": {
+    "evidence": [
+     "Density Bonus Bylaw and Inclusionary Zoning Policy be approved;",
+     "draft amendments to the Official Community Plan Bylaw and Zoning Bylaw"
+    ],
+    "headline": "New approach proposed for density bonus and inclusionary zoning rules",
+    "importance": "high",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to approve a proposed approach from the Policy Planning Division for updating the Density Bonus Bylaw and the Inclusionary Zoning Policy. It is also asked to direct staff to come back with draft changes to the Official Community Plan Bylaw and Zoning Bylaw, the City's main rules on land use and what can be built where. The attachments include development applications from before and after the 2022 inclusionary zoning policy, analyses based on existing and new development charge rates, a scan of how other municipalities handle density bonusing, and possible bonus density scenarios."
+   },
+   "4": {
+    "evidence": [
+     "be adopted as circulated."
+    ],
+    "headline": "Council to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt the agenda for the May 12, 2026 Regular Council meeting as circulated. Adopting the agenda means accepting the list and order of business for the meeting."
+   },
+   "6": {
+    "evidence": [
+     "Verbal Report: Councillor Kyla Knowles, Chair, Arts, Culture, and Heritage Committee"
+    ],
+    "headline": "Art at Council presentation",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Councillor Kyla Knowles, Chair of the Arts, Culture, and Heritage Committee, is scheduled to give a spoken report for the Art at Council segment."
+   },
+   "8": {
+    "evidence": [
+     "will be allowed two minutes to speak.",
+     "be received for information."
+    ],
+    "headline": "Public input: residents can speak or submit in writing",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Members of the public may speak to Council for two minutes each. Council is also asked to receive the written public submissions in the package handed out at the meeting. Receiving them \"for information\" means formally accepting them without taking any further action."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "Council is asked to give final approval, called adoption, to the bylaws that set the City's 2026-2030 Five-Year Financial Plan and its 2026 property tax rates. It is also asked to adopt a change to fees for highway use permits and pay parking. Several of these sit on the consent agenda, a group of items Council can pass in a single vote. Council is also asked to approve a proposed new approach to the Density Bonus Bylaw and Inclusionary Zoning Policy, which could affect what can be built in the city, and to endorse a Recreation Facilities Study.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": "RegularCouncilMeeting-Stream.mp4"
 }

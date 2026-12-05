@@ -1,4 +1,53 @@
 {
+ "decisions": {
+  "generated_at": "2026-12-05T16:17:01+00:00",
+  "input_hash": "e5874a7cf7ea1e14",
+  "items": {
+   "29": {
+    "decision": "Council authorized a Temporary Use Permit for 2325 St. Johns Street. A Temporary Use Permit lets a property be used, for a limited time, in a way its zoning would not normally allow. This one lets an inactive chiropractic office be used as a small yoga studio offering low-impact wellness classes.",
+    "evidence": [
+     "Council authorized a Temporary Use Permit to allow the temporary use of an inactive chiropractic office as a small yoga studio offering low-impact wellness classes at the subject property."
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "32": {
+    "decision": "Councillor Agtarap brought forward a resolution to submit a motion asking UBCM to call on the provincial government to keep funding the Local Government Climate Action Program (LGCAP) over the long term and to make it a core part of carrying out the CleanBC strategy. The City's summary does not say how Council voted.",
+    "evidence": [
+     "Councillor Agtarap brought forth a resolution to submit a motion that UBCM call upon the provincial government to commit to the continuation and long-term renewal of the Local Government Climate Action Program"
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "33": {
+    "decision": "Councillor Knowles brought forward a resolution calling on the provincial government to exempt local governments and essential municipal services if the Provincial Sales Tax is expanded to professional services, as announced in Budget 2026. The City's summary does not say how Council voted.",
+    "evidence": [
+     "Councillor Knowles brought forth a resolution to call on the provincial government to exempt local governments and essential municipal services from any proposed expansion of the Provincial Sales Tax to professional services as announced in Budget 2026."
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "34": {
+    "decision": "Councillor Knowles brought forward a resolution calling on the provincial government to restart the Bear Smart Program. The City's summary does not say how Council voted.",
+    "evidence": [
+     "Councillor Knowles brought forth a resolution to call on the provincial government to reactivate the Bear Smart Program."
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "6": {
+    "decision": "As part of the City's events for National Indigenous History Month, a multidisciplinary artist with səl̓ílwətaʔɬ (Tsleil-Waututh Nation) heritage presented a mural to Council called Life Beneath the Inlet. The mural shows the connected ecosystem of the Burrard Inlet, centres on bull kelp (a species at the heart of Tsleil-Waututh Nation restoration efforts) and emphasizes caring for the inlet rather than owning it.",
+    "evidence": [
+     "presented a mural entitled Life Beneath the Inlet",
+     "The work emphasizes stewardship rather than ownership"
+    ],
+    "ok": true,
+    "rejected_for": []
+   }
+  },
+  "model": "claude-opus-5-5",
+  "prompt_version": "2"
+ },
  "highlights": {
   "29": {
    "title": "Temporary Use Permit – 2325 St. Johns Street (Sri Maheshwarananda Holdings LTD)"
@@ -388,5 +437,183 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T16:17:01+00:00",
+  "input_hash": "1c7ca313eb595720",
+  "items": {
+   "1": {
+    "evidence": [
+     "This meeting is open to the public for in-person attendance in Council Chambers"
+    ],
+    "headline": "Meeting opens; public can attend in person or watch online",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is the start of the meeting. The public can attend in person in Council Chambers at 100 Newport Drive, or watch the livestream or join the webinar."
+   },
+   "10": {
+    "evidence": [
+     "THAT the minutes of the following meetings be adopted:"
+    ],
+    "headline": "Council asked to adopt minutes of three May meetings",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt the minutes of two Special Council (to Close) meetings, held May 12 and May 26, 2026, and the Regular Council meeting of May 26, 2026. Adopting minutes confirms them as the official record of those meetings."
+   },
+   "11": {
+    "evidence": [
+     "Council may adopt in one motion all recommendations appearing on the Consent Agenda"
+    ],
+    "headline": "Heritage bylaw update listed on consent agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to approve in one motion the recommendations on the consent agenda, a list of items voted on together without debate. The only item listed is 7.1, the Heritage Procedures Bylaw update. Before the vote, any member of Council can ask to pull it out for separate discussion."
+   },
+   "2": {
+    "evidence": [
+     "extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Territorial land acknowledgement",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The City acknowledges that it carries out its business on the ancestral and unceded homelands of several First Nations Peoples, including the Kwikwetlem, Tsleil-Waututh, Musqueam, Squamish, Katzie, Kwantlen, Qayqayt and Sto:lo."
+   },
+   "23": {
+    "evidence": [
+     "Parks and Environment Committee",
+     "Library Board"
+    ],
+    "headline": "Minutes from four City committees and the Library Board",
+    "importance": "low",
+    "ok": false,
+    "rejected_for": [
+     "quote too short to verify: 'Library Board'"
+    ],
+    "summary": "The agenda lists minutes from the Parks and Environment Committee (April 8, 2026), the Transportation Committee (April 15, 2026), the Land Use Committee (April 16, 2026) and the Library Board (April 16, 2026)."
+   },
+   "24": {
+    "evidence": [
+     "Prostate Cancer Awareness Month"
+    ],
+    "headline": "Blue lighting added for Prostate Cancer Awareness Month",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The agenda reports that a lighting request has been added to the City's lighting schedule: blue on September 26, 2026, for Prostate Cancer Awareness Month."
+   },
+   "27": {
+    "evidence": [
+     "Please go to the Council Meetings page for information on how to participate."
+    ],
+    "headline": "Second public input period",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is a second opportunity on the agenda for members of the public to address Council. Information on how to take part is on the City's Council Meetings page."
+   },
+   "29": {
+    "evidence": [
+     "Temporary Use Permit TUP00026 be authorized for a three-year period"
+    ],
+    "headline": "Three-year temporary use permit proposed for 2325 St. Johns Street",
+    "importance": "high",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to authorize Temporary Use Permit TUP00026 for 2325 St. Johns Street, for a three-year period, and to authorize the Mayor and Corporate Officer to sign the legal documents needed to issue it. The applicant is Sri Maheshwarananda Holdings Ltd. The agenda text does not say what temporary use the permit would allow."
+   },
+   "30": {
+    "evidence": [
+     "Heritage Procedures Bylaw, 2026, No. 3546 be given first, second, and third readings"
+    ],
+    "headline": "Updated Heritage Procedures Bylaw up for first three readings",
+    "importance": "medium",
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv",
+     "outcome word not in source: adopt"
+    ],
+    "summary": "Council is asked to give Heritage Procedures Bylaw, 2026, No. 3546 first, second and third readings. These are early approval steps for a bylaw before it can be finally adopted. The report comes from the Policy Planning Division, and the attachments include the draft bylaw and a map of heritage properties in SSMUH and Transit-Oriented Areas."
+   },
+   "31": {
+    "evidence": [
+     "for a minimum of five years beginning in 2027"
+    ],
+    "headline": "Proposed motion asks Province to renew local climate-action funding",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to submit a resolution from Councillor Samantha Agtarap to UBCM's annual convention. It notes that no provincial funding for the Local Government Climate Action Program has been confirmed beyond 2026. It asks the Province to renew the program for at least five years starting in 2027 and to make it a core part of the CleanBC strategy."
+   },
+   "32": {
+    "evidence": [
+     "connection to language training services, particularly level 5 and up"
+    ],
+    "headline": "Proposed motion seeks better training and language supports for newcomers",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to submit a resolution from Councillor Amy Lubik to UBCM's annual convention. It asks the Province to work with the Settlement Services Sector to close gaps in training and language services for newcomers. Those services include continued access to settlement services, language training at level 5 and up, and help with navigating the system and getting credentials recognized."
+   },
+   "33": {
+    "evidence": [
+     "exempt local governments and essential municipal services from any proposed expansion of the Provincial Sales Tax to professional services as announced in Budget 2026."
+    ],
+    "headline": "Proposed motion asks Province to exempt cities from sales-tax expansion",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to submit a resolution from Councillor Kyla Knowles to UBCM for consideration at its annual convention. The resolution asks the Province to exempt local governments and essential municipal services from its plan, announced in Budget 2026, to extend the Provincial Sales Tax to professional services. The memo argues that the expansion would raise costs for municipalities and for the businesses and residents they serve."
+   },
+   "34": {
+    "evidence": [
+     "reactivate the Bear Smart Program, including the reinstitution of staff and funding to expand and administer the program."
+    ],
+    "headline": "Proposed motion urges Province to restart the Bear Smart program",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to submit a resolution from Councillor Kyla Knowles to UBCM's annual convention. It notes that the Province stopped processing Bear Smart Community Program applications in late 2025, and asks the Province to reactivate the program with staff and funding."
+   },
+   "4": {
+    "evidence": [
+     "be adopted as circulated"
+    ],
+    "headline": "Council asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt the agenda for the June 9, 2026 Regular Council meeting as circulated. This is a routine step that confirms the meeting's order of business."
+   },
+   "6": {
+    "evidence": [
+     "Verbal Report: Councillor Kyla Knowles, Chair, Arts, Culture, and Heritage Committee"
+    ],
+    "headline": "Art at Council update from arts committee chair",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Councillor Kyla Knowles, Chair of the Arts, Culture, and Heritage Committee, is listed to give a spoken report for the Art at Council segment."
+   },
+   "8": {
+    "evidence": [
+     "will be allowed two minutes to speak.",
+     "be received for information."
+    ],
+    "headline": "Residents can speak to Council or send written comments",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Members of the public may speak to Council for two minutes each during the Public Input period. Council is also asked to receive the written public submissions in the on-table package dated June 9, 2026, for information, which means formally accepting them for its records."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "The items most likely to matter to residents are a request to authorize a three-year Temporary Use Permit for 2325 St. Johns Street and an update to the City's Heritage Procedures Bylaw, which Council is asked to give its first three readings. Council is also asked to send four advocacy motions to UBCM's annual convention. They ask the Province to exempt local governments from a planned sales-tax expansion, restart the Bear Smart program, improve supports for newcomers, and renew climate-action funding for local governments.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": "Council_2026-06-09-09-59.mp4"
 }
