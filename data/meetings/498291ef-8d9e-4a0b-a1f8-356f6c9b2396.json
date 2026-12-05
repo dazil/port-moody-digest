@@ -151,5 +151,61 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T14:48:07+00:00",
+  "input_hash": "933baa39a918de76",
+  "items": {
+   "12": {
+    "evidence": [
+     "THAT the recommendations approved at the Council in Committee meeting of December 1, 2026, be referred to the Council Standing Committee meeting of December 1, 2026, for ratification."
+    ],
+    "headline": "Committee decisions to be sent to another meeting for confirmation",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to send any recommendations approved at this Council in Committee meeting to the Council Standing Committee meeting, also on December 1, 2026. That committee would ratify them, which means formally confirming them."
+   },
+   "14": {
+    "evidence": [
+     "with the objective of identifying options to restrict or prohibit their use within the City of Port Moody and require a minimum of two independent exit stairwells to support life safety, resident evacuation options, and firefighter safety;",
+     "Refer the matter to the Strategic Priorities Intake List;"
+    ],
+    "headline": "Councillor proposes review of limits on single-stairwell apartment buildings",
+    "importance": "high",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Councillor Callan Morrison's motion asks City staff to review residential building designs with only one exit stairwell, which the BC Building Code allows. The aim is to find ways to restrict or ban these designs in Port Moody and require at least two separate exit stairwells, for the safety of residents and firefighters. The review would include input from the City's fire rescue services and a look at what other BC municipalities are doing. Council can choose to receive the motion for information, add it to its list of possible priorities (the Strategic Priorities Intake List), move the recommended motion if one applies, or ask the City Manager for more information first."
+   },
+   "3": {
+    "evidence": [
+     "THAT the agenda of the December 1, 2026, Council in Committee meeting be adopted as circulated;",
+     "AND THAT the on-table package dated December 1, 2026, be received for information."
+    ],
+    "headline": "Council to adopt the meeting agenda and accept late materials",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt the agenda for the December 1, 2026, Council in Committee meeting as circulated. It is also asked to accept for information an \"on-table package\", which is a set of materials handed out at the meeting itself."
+   },
+   "5": {
+    "evidence": [
+     "City Initiatives and Planning Committee – November 17, 2026;",
+     "Strategic Priorities Committee – November 17, 2026."
+    ],
+    "headline": "Council to approve minutes from three November 17 committee meetings",
+    "importance": "low",
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approve"
+    ],
+    "summary": "Council is asked to adopt the minutes, the official record, of three committee meetings held on November 17, 2026: the City Initiatives and Planning Committee, the Governance and Legislation Committee, and the Strategic Priorities Committee."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "The item most likely to matter to residents is Councillor Morrison's motion asking City staff to look at ways to restrict or ban new residential buildings that have only one exit stairwell, and to require at least two separate exit stairwells instead. The rest of this Council in Committee agenda is routine: adopting the agenda, approving minutes from three committee meetings on November 17, 2026, and sending the meeting's decisions to another committee for confirmation.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "1"
+ },
  "video_file": "Encoder_CSC_2026-12-01-06-36.mp4"
 }

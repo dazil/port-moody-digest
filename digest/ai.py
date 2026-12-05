@@ -8,11 +8,14 @@ digest.verify before anything is stored as publishable.
 import hashlib
 import json
 import os
+import shutil
+import subprocess
+import tempfile
 from pathlib import Path
 
 from . import verify
 
-PROMPT_VERSION = "1"
+PROMPT_VERSION = "2"
 
 _CONTEXT = """You write for {name}, a public-interest digest of local government in \
 {municipality}, {region}. Residents read it to find out what their council is doing without \
@@ -35,7 +38,9 @@ _PREVIEW = _CONTEXT + """
 
 You will receive the agenda items for one meeting. Describe each as what Council is being asked \
 to consider or do. An agenda is a plan, not a result: do not say or imply that anything was \
-approved, adopted, received or decided, even if the meeting date has passed.
+approved, adopted, received or decided, even if the meeting date has passed. When you say what \
+Council is asked to do, keep the verb the recommendation itself uses (adopt, receive, endorse, \
+give readings) and explain it if needed; do not swap in a different one such as "approve".
 
 For each item write a headline of at most twelve words that a resident would understand, and a \
 summary of one to three sentences. When the item's text is thin (for example it only says a \
@@ -75,7 +80,9 @@ class AIError(Exception):
     pass
 
 
-def credentials_available() -> bool:
+def credentials_available(site: dict) -> bool:
+    if site.get("ai", {}).get("backend", "claude-code") == "claude-code":
+        return shutil.which("claude") is not None
     return bool(os.environ.get("ANTHROPIC_API_KEY") or os.environ.get("ANTHROPIC_AUTH_TOKEN")
                 or (Path.home() / ".config" / "anthropic").exists())
 
@@ -107,7 +114,10 @@ class Summarizer:
         self.calls_left = cfg.get("max_calls_per_run", 40)
         self.site = site
         self.allowed = frozenset(site["municipality"].lower().split())
-        if client is None:
+        # "claude-code": the Claude Code CLI under the login already on this machine.
+        # "api": the Anthropic API with ANTHROPIC_API_KEY. A client passed in is always used.
+        self.backend = "api" if client is not None else cfg.get("backend", "claude-code")
+        if client is None and self.backend == "api":
             import anthropic
             client = anthropic.Anthropic()
         self.client = client
@@ -118,6 +128,32 @@ class Summarizer:
         self.calls_left -= 1
         system = system.format(name=self.site["name"], municipality=self.site["municipality"],
                                region=self.site["region"])
+        if self.backend == "claude-code":
+            return self._call_claude_code(system, user, schema)
+        return self._call_api(system, user, schema)
+
+    def _call_claude_code(self, system: str, user: str, schema: dict) -> tuple[dict, str]:
+        """One non-interactive Claude Code request: no tools, no project files, nothing saved."""
+        command = ["claude", "-p", "--output-format", "json", "--model", self.model,
+                   "--effort", self.effort, "--tools", "", "--strict-mcp-config",
+                   "--no-session-persistence", "--system-prompt", system,
+                   "--json-schema", json.dumps(schema)]
+        with tempfile.TemporaryDirectory() as empty:      # so no CLAUDE.md or repo is in view
+            try:
+                done = subprocess.run(command, input=user, capture_output=True, text=True,
+                                      timeout=900, cwd=empty)
+            except subprocess.TimeoutExpired:
+                raise AIError("claude timed out") from None
+        try:
+            reply = json.loads(done.stdout)
+        except ValueError:
+            raise AIError(f"claude exited {done.returncode}: {(done.stderr or done.stdout)[:300]}") from None
+        if reply.get("is_error") or not isinstance(reply.get("structured_output"), dict):
+            raise AIError(f"claude returned no result: {str(reply.get('result'))[:300]}")
+        models = list(reply.get("modelUsage") or {})
+        return reply["structured_output"], models[0] if models else self.model
+
+    def _call_api(self, system: str, user: str, schema: dict) -> tuple[dict, str]:
         # Server-side fallback: if the model declines a request, the API reruns
         # it on a fallback model inside the same call.
         with self.client.beta.messages.stream(

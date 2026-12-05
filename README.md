@@ -21,7 +21,7 @@ Background research and the full phased plan are in
 ## Tech Stack
 
 - Python 3.11+ (feedparser, httpx, BeautifulSoup, PyYAML, Jinja2, python-dateutil)
-- Anthropic API (Claude) for meeting summaries; optional
+- Claude for meeting summaries, through the Claude Code CLI login on the host (or the Anthropic API)
 - Flat JSON files in `data/`, committed to git as the audit trail
 - Static HTML output in `dist/` (no JavaScript, no database)
 - GitHub Actions for scheduling; GitHub Pages for hosting
@@ -35,9 +35,11 @@ python3 -m venv .venv
 
 Environment variables:
 
-- `ANTHROPIC_API_KEY` – optional. Enables AI summaries of council agendas and decisions. Without it
-  everything else works and meeting pages show the City's wording only. In GitHub Actions, add it as
-  a repository secret of the same name.
+- None by default. Meeting summaries use the Claude Code CLI (`claude`) and whatever login it has on
+  this machine (`ai.backend: claude-code` in `config/site.yml`).
+- `ANTHROPIC_API_KEY` – only if `ai.backend` is set to `api`.
+
+Without a model available everything else works and meeting pages show the City's wording only.
 
 ## Running Locally
 
@@ -63,10 +65,19 @@ set `enabled: true` and `permission: granted` once consent is in writing.
 
 ## Deployment
 
-`.github/workflows/update.yml` runs hourly: it runs the tests, fetches sources, commits any change
-in `data/`, and, once publishing is switched on, deploys `dist/` to GitHub Pages. The repo is private
-and the site is not published yet. To publish: make the repo public, set Settings → Pages → Source to
-"GitHub Actions", and add the repository variable `DEPLOY_PAGES` = `true`.
+The hourly job runs on the host that holds the Claude Code login (currently ubuntu04), from cron:
+
+```
+17 * * * * /home/dzille/dev/fun/pomo/scripts/update.sh >> /home/dzille/.local/state/pomo-digest.log 2>&1
+```
+
+`scripts/update.sh` fetches sources, writes meeting summaries, rebuilds `dist/`, commits changes in
+`data/` and pushes them. If the host is off, nothing updates.
+
+`.github/workflows/update.yml` runs the tests on every push and, once publishing is switched on,
+builds and deploys `dist/` to GitHub Pages from the pushed data. The repo is private and the site is
+not published yet. To publish: make the repo public, set Settings → Pages → Source to "GitHub
+Actions", and add the repository variable `DEPLOY_PAGES` = `true`.
 
 ## Notes
 
@@ -83,8 +94,9 @@ and the site is not published yet. To publish: make the repo public, set Setting
   should work for Coquitlam and Port Coquitlam.
 - A run fails only if more than half the sources fail; single failures show as warnings and on the
   Sources page.
-- GitHub disables scheduled workflows after 60 days without repository activity; the hourly data
-  commits normally prevent that.
+- Summaries count against the Claude subscription's usage limits. `ai.max_calls_per_run` caps each
+  hourly run (one or two calls per meeting); the first backfill of a year of meetings takes several
+  runs. Log: `~/.local/state/pomo-digest.log`.
 - **Meeting summaries are checked, not trusted.** `digest/verify.py` rejects a summary unless its
   quotes appear word for word in the City's text and its numbers, names and outcome words do too.
   Rejected summaries are kept in `data/meetings/*.json` with the reason, and not shown.

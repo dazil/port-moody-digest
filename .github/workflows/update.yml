@@ -1,24 +1,24 @@
-name: Update digest
+name: Test and publish
 
+# Fetching and summarizing run hourly on the project's own machine
+# (scripts/update.sh), which pushes data here. This workflow tests each push
+# and, once publishing is switched on, deploys the site from the pushed data.
 on:
-  schedule:
-    - cron: "23 * * * *"     # hourly; GitHub may run it late
-  workflow_dispatch:
   push:
     branches: [main]
-    paths-ignore: ["data/**", "docs/**"]
+  workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
   pages: write
   id-token: write
 
 concurrency:
-  group: update
-  cancel-in-progress: false
+  group: publish
+  cancel-in-progress: true
 
 jobs:
-  update:
+  build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -28,17 +28,7 @@ jobs:
           cache: pip
       - run: pip install -e ".[dev]"
       - run: pytest -q
-      - name: Fetch sources and build site
-        run: python -m digest run
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # optional: enables meeting summaries
-      - name: Commit new data
-        run: |
-          git config user.name "digest-bot"
-          git config user.email "digest-bot@users.noreply.github.com"
-          git add data
-          git diff --cached --quiet || git commit -m "Update data"
-          git push
+      - run: python -m digest build
       - uses: actions/upload-pages-artifact@v3
         if: vars.DEPLOY_PAGES == 'true'
         with:
@@ -47,7 +37,7 @@ jobs:
   # Publishing is off until the repository variable DEPLOY_PAGES is set to "true".
   deploy:
     if: vars.DEPLOY_PAGES == 'true'
-    needs: update
+    needs: build
     runs-on: ubuntu-latest
     environment:
       name: github-pages

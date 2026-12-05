@@ -74,8 +74,8 @@ def summarize(site: dict, highlight_text: dict[str, dict[str, dict]], now: datet
     if not site.get("ai", {}).get("enabled"):
         return
     if summarizer is None:
-        if not ai.credentials_available():
-            print("  summaries: skipped (no Anthropic credentials found)")
+        if not ai.credentials_available(site):
+            print("  summaries: skipped (no model available: see ai.backend in config/site.yml)")
             return
         summarizer = ai.Summarizer(site)
 

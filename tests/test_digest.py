@@ -150,7 +150,7 @@ def test_ungrounded_summaries_are_rejected():
     assert "no supporting quote" in reasons("Fees are on the agenda.", [])
     assert "number not in source: 12" in reasons("Fees will rise 12%.")
     assert "name not in source: smith" in reasons("A report from Councillor Smith covers fees.")
-    assert "outcome word not in source: approved" in reasons("Council approved the fees.")
+    assert "outcome word not in source: approv" in reasons("Council approved the fees.")
     assert "too short" in reasons("Fees are on the agenda.", ["Fees Bylaw"])
 
 

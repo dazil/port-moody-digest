@@ -13,15 +13,15 @@ _NUMBER = re.compile(r"\$?(?:\d[\d,.]*\d|\d)%?")
 _SENTENCE_END = re.compile(r"[.!?:]\s+$")
 _WORD = re.compile(r"[A-Za-z][A-Za-z'\-]*")
 
-# Words that say something was decided. A summary may use one only if the
-# source text uses it too.
-OUTCOME_WORDS = ["approved", "approve", "adopted", "passed", "carried", "defeated", "rejected",
-                 "denied", "endorsed", "postponed", "deferred", "referred", "directed", "received"]
+# Word stems that say something was decided. A summary may use one only if the
+# source text uses a word from the same family ("adopt" covers adopted, adoption).
+OUTCOME_STEMS = ["approv", "adopt", "passed", "carried", "defeat", "reject", "denied", "deny",
+                 "endors", "postpon", "deferr", "referr", "directed", "receiv", "refus", "withdr"]
 
 # Capitalized words a summary may use without the source using them: the
 # bodies and roles every council item involves, and calendar words.
 GENERIC = {"council", "city", "staff", "mayor", "councillor", "councillors", "committee", "bylaw",
-           "bylaws", "province", "provincial", "january", "february", "march", "april", "june",
+           "bylaws", "province", "provincial", "first", "nations", "nation", "indigenous", "january", "february", "march", "april", "june",
            "july", "august", "september", "october", "november", "december", "monday", "tuesday",
            "wednesday", "thursday", "friday", "saturday", "sunday"}
 
@@ -85,7 +85,7 @@ def check(written: list[str], evidence: list[str], source: str,
             reasons.append(f"name not in source: {noun}")
 
     lowered = normalize(text)
-    for word in OUTCOME_WORDS:
-        if re.search(rf"\b{word}\b", lowered) and not re.search(rf"\b{word}\b", src):
-            reasons.append(f"outcome word not in source: {word}")
+    for stem in OUTCOME_STEMS:
+        if re.search(rf"\b{stem}", lowered) and not re.search(rf"\b{stem}", src):
+            reasons.append(f"outcome word not in source: {stem}")
     return reasons
