@@ -76,6 +76,14 @@ def save_detail(meeting_id: str, detail: dict) -> None:
     _write(DATA_DIR / "meetings" / f"{meeting_id}.json", detail)
 
 
+def load_events(source_id: str) -> list[dict]:
+    return _read(DATA_DIR / "events" / f"{source_id}.json", [])
+
+
+def save_events(source_id: str, events: list[dict]) -> None:
+    _write(DATA_DIR / "events" / f"{source_id}.json", sorted(events, key=lambda e: (e["start"], e["id"])))
+
+
 def load_state(name: str) -> dict:
     return _read(DATA_DIR / "state" / f"{name}.json", {})
 

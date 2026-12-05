@@ -1,11 +1,11 @@
 """Fetch every enabled source in the registry and update data/."""
 
 import os
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 from . import config, meetings, store
-from .adapters import escribe, rss
+from .adapters import escribe, events, rss
 from .fetch import Blocked, Fetcher
 
 
@@ -29,6 +29,7 @@ def fetch_all(only: str | None = None) -> int:
     status = store.load_state("status")
     failures = 0
     highlight_text = {}
+    last_fetch = store.load_state("last_fetch")
 
     for source in sources:
         sid = source["id"]
@@ -43,6 +44,17 @@ def fetch_all(only: str | None = None) -> int:
                 meetings.update_agendas(fetcher, source, now, _warn)
             elif source["type"] == "highlights":
                 highlight_text = meetings.update_highlights(fetcher, source)
+            elif source["type"] == "events":
+                # Calendars change slowly and take several page loads; check a few times a day.
+                last = last_fetch.get(sid)
+                wait = timedelta(hours=source.get("every_hours", 6))
+                if last and now - datetime.fromisoformat(last) < wait:
+                    print(f"  {sid}: checked recently")
+                else:
+                    found = events.fetch(fetcher, source, tz, now)
+                    store.save_events(sid, found)
+                    last_fetch[sid] = now.isoformat(timespec="seconds")
+                    print(f"  {sid}: {len(found)} upcoming events")
             else:
                 content = fetcher.get(source["url"])
                 if content is None:
@@ -70,6 +82,7 @@ def fetch_all(only: str | None = None) -> int:
 
     fetcher.close()
     store.save_state("status", status)
+    store.save_state("last_fetch", last_fetch)
     if not only:
         meetings.summarize(site, highlight_text, now, _warn)
     print(f"fetched {len(sources) - failures}/{len(sources)} sources")

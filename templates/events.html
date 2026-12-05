@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% from "_macros.html" import event_list %}
+{% block title %}Events · {{ site.name }}{% endblock %}
+{% block main %}
+<h1>What's on in {{ site.municipality }}</h1>
+<p class="note">Listings come from each organizer's own calendar and link back to it; check with the organizer
+before you go. Council and committee meetings are included.
+{% if whats_on %}For a hand-picked list, see {{ whats_on.source_name }}'s column:
+<a href="{{ whats_on.url }}" rel="noopener">{{ whats_on.title }}</a>.{% endif %}</p>
+{% if event_days %}{{ event_list(event_days, root) }}{% else %}<p class="empty">No events listed.</p>{% endif %}
+<h2>Where these come from</h2>
+<ul class="sources">
+{% for s in event_sources %}
+  <li><a class="headline" href="{{ s.homepage }}" rel="noopener">{{ s.name }}</a>
+      <span class="credit">{% if s.enabled %}included{% else %}not included yet{% endif %}</span>
+      <span class="terms">{{ s.terms }}</span></li>
+{% endfor %}
+</ul>
+{% endblock %}

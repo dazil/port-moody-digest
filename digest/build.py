@@ -98,11 +98,37 @@ def build_site() -> None:
 
     sections = [{**sec, "entries": by_section.get(sec["id"], [])} for sec in site["sections"]]
 
+    # Events: organizers' listings plus council meetings, from today on, grouped by day.
+    today = now.astimezone(tz).date()
+    events = []
+    for s in sources:
+        if s["enabled"] and s["type"] == "events":
+            counts[s["id"]] = len(store.load_events(s["id"]))
+            for e in store.load_events(s["id"]):
+                start = datetime.fromisoformat(e["start"])
+                day = start.astimezone(tz).date() if not e["all_day"] else start.date()
+                last = datetime.fromisoformat(e["end"]).date() if e["all_day"] and e["end"] else day
+                if last >= today:
+                    events.append({**e, "day": max(day, today), "time": None if e["all_day"] else start.astimezone(tz),
+                                   "source_name": s["name"], "internal": False})
+    for m in upcoming:
+        events.append({"title": m["name"], "url": f"meetings/{m['id']}/index.html", "day": m["local"].date(),
+                       "time": m["local"], "tags": ["City Hall"], "source_name": "City of Port Moody",
+                       "internal": True})
+    events.sort(key=lambda e: (e["day"], e["time"] is None, e["time"] or now, e["title"]))
+    event_days = []
+    for e in events:
+        if not event_days or event_days[-1]["day"] != e["day"]:
+            event_days.append({"day": e["day"], "events": []})
+        event_days[-1]["events"].append(e)
+    whats_on = next((i for i in by_section.get("news", []) if i["title"].lower().startswith(("what’s on", "what's on"))), None)
+
     # -- render ---------------------------------------------------------------
     env = Environment(loader=FileSystemLoader(TEMPLATE_DIR),
                       autoescape=select_autoescape(["html", "xml"]),
                       trim_blocks=True, lstrip_blocks=True)
     env.filters["day"] = lambda d: f"{d:%a} {d:%b} {d.day}, {d.year}"
+    env.filters["longday"] = lambda d: f"{d:%A}, {d:%B} {d.day}"
     env.filters["time"] = lambda d: f"{d:%I:%M %p}".lstrip("0").lower()
     env.filters["rfc822"] = format_datetime
 
@@ -117,7 +143,10 @@ def build_site() -> None:
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(env.get_template(template).render(**common, **ctx), encoding="utf-8")
 
+    render("events.html", "events/index.html", root="../", event_days=event_days, whats_on=whats_on,
+           event_sources=[s for s in sources if s["type"] == "events"])
     render("index.html", "index.html", root="", alerts=alerts, upcoming=upcoming[:5],
+           event_days=event_days[:3], whats_on=whats_on,
            recent=past[:4], per_section=HOME_PER_SECTION,
            next_meeting=next((m for m in upcoming if m["entries"]), upcoming[0] if upcoming else None),
            last_decided=next((m for m in past if m["decisions"]), None))

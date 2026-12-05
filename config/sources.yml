@@ -66,6 +66,41 @@ sources:
     permission: not-required
     terms: Headline and link only; never summarized automatically.
 
+  # ---- Events ------------------------------------------------------------
+  - id: library-events
+    name: Port Moody Public Library
+    homepage: https://portmoodylibrary.ca/events
+    type: events
+    parser: pmpl
+    url: https://portmoodylibrary.ca/events
+    pages: 8
+    section: events
+    enabled: true
+    permission: not-required
+    terms: Event name, time and audience only, linked to the library's events page.
+
+  - id: pomoarts-events
+    name: PoMoArts
+    homepage: https://www.pomoarts.ca/exhibitions-events/events
+    type: events
+    parser: pomoarts
+    url: https://www.pomoarts.ca/exhibitions-events/events
+    section: events
+    enabled: true
+    permission: not-required
+    terms: Event name and date only, linked to the PoMoArts event page. No images are taken.
+
+  - id: city-calendar
+    name: City of Port Moody – Events calendar
+    homepage: https://ecalendar.portmoody.ca/
+    type: events
+    parser: pmpl
+    url: https://ecalendar.portmoody.ca/
+    section: events
+    enabled: false
+    permission: pending
+    terms: The City's calendar refuses automated readers. Not included until the City allows it.
+
   # ---- Alerts ------------------------------------------------------------
   - id: weather-alerts
     name: Environment and Climate Change Canada

@@ -90,7 +90,7 @@ def test_registry_is_valid_and_unpermitted_sources_are_off():
     # Sources whose terms forbid aggregation stay off until permission is granted.
     assert sources["tricities-dispatch"]["enabled"] is False
     assert sources["daily-hive"]["enabled"] is False
-    sections = {sec["id"] for sec in config.load_site()["sections"]} | {"alerts", "meetings"}
+    sections = {sec["id"] for sec in config.load_site()["sections"]} | {"alerts", "meetings", "events"}
     assert all(s["section"] in sections for s in sources.values())
 
 
@@ -213,3 +213,25 @@ def test_decisions_are_checked_against_the_citys_own_words():
     assert ai.Summarizer(SITE, client=client).decisions(MEETING, entries)["items"]["7"]["ok"]
     client.reply["items"][0]["decision"] = "Council defeated the 2027 Fees Bylaw."
     assert not ai.Summarizer(SITE, client=client).decisions(MEETING, entries)["items"]["7"]["ok"]
+
+
+def test_library_and_pomoarts_events_are_parsed():
+    from datetime import date
+    from digest.adapters import events
+    lib = """<div class="col-span-2"><h1 class="title">Babytime</h1><span class="rounded-lg">Babies</span>
+      <p><span>07</span><br><span>Dec</span></p><h2><span>Monday</span><span>11:00 am - 11:30 am</span></h2>
+      <span class="pmpl-event-label-box">Drop-in</span></div>
+      <div class="col-span-2"><h1 class="title">New Year Craft</h1><p><span>03</span><span>Jan</span></p>
+      <h2><span>1:00 pm - 2:30 pm</span></h2></div>"""
+    a, b = events.parse_pmpl(lib, {"id": "lib", "url": "https://lib/events"}, TZ, date(2026, 12, 5))
+    assert a["title"] == "Babytime" and a["tags"] == ["Babies", "Drop-in"]
+    assert datetime.fromisoformat(a["start"]) == datetime(2026, 12, 7, 11, 0, tzinfo=TZ)
+    assert datetime.fromisoformat(a["end"]) == datetime(2026, 12, 7, 11, 30, tzinfo=TZ)
+    assert datetime.fromisoformat(b["start"]) == datetime(2027, 1, 3, 13, 0, tzinfo=TZ)   # year rolls over
+
+    arts = """<div class="category-collection-item"><a href="/e/sip"><h3>Sip N Shop</h3></a>
+      <div class="single-day-event-date">Fri , 4 Dec 2026</div>
+      <div class="multi-day-event-date w-condition-invisible">1 Jan 2020 - 2 Jan 2020</div></div>"""
+    [e] = events.parse_pomoarts(arts, {"id": "arts", "url": "https://arts/events"}, TZ, date(2026, 12, 5))
+    assert (e["title"], e["start"], e["end"], e["all_day"]) == ("Sip N Shop", "2026-12-04", None, True)
+    assert e["url"] == "https://arts/e/sip"

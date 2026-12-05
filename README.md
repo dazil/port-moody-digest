@@ -106,9 +106,13 @@ Actions", and add the repository variable `DEPLOY_PAGES` = `true`.
   page text only, which is often thin. Ask the City for document access when requesting permission.
 - **Decisions come from the City's Council Highlights page**, which covers Regular Council meetings
   only; committee meetings have no decisions shown.
+- **Events come from the library and PoMoArts pages plus council meetings.** The City's own events
+  calendar (`ecalendar.portmoody.ca`) returns 403 to the crawler, so City-run events are missing
+  until the City allows access. Event parsers are per-site (`digest/adapters/events.py`) and will
+  break if those sites change their markup; a broken one shows as a warning in the log.
 - Built so far: headlines and links, a 12-month meeting archive with agenda items, decisions and
-  summaries. Not built yet: events, development applications, volunteer directory, newsletter,
-  summaries from staff reports or video transcripts.
+  summaries, an events calendar. Not built yet: weekly email, social posts, development
+  applications, volunteer directory, event submissions, summaries from staff reports or video.
 
 ---
 Documented: 2026-12-05
