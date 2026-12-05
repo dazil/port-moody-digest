@@ -1,4 +1,60 @@
 {
+ "decisions": {
+  "generated_at": "2026-12-05T17:17:01+00:00",
+  "input_hash": "340d5646d1b53a72",
+  "items": {
+   "33": {
+    "decision": "Council received the 2025 Port Moody Fire Rescue (PMFR) Community Report. The report describes PMFR's services and mission, gives statistics for 2025, and explains what each division does.",
+    "evidence": [
+     "Council received the 2025 Fire Rescue Community Report.",
+     "The report provides information on PMFR services, outlines the department's mission, reports out on 2025 stats, and highlights the role of each division."
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "35": {
+    "decision": "Council adopted Bylaw No. 3535. Adopting a bylaw is the final approval step. This bylaw takes money from the City's Development Cost Charge (DCC) Reserve Fund to pay the construction costs of the Inlet Park Community Fieldhouse.",
+    "evidence": [
+     "Council adopted a bylaw to allocate funds from the Development Cost Charge (DCC) Reserve Fund to pay the capital costs of construction for the Inlet Park Community Fieldhouse."
+    ],
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv"
+    ]
+   },
+   "36": {
+    "decision": "Council gave three readings to Bylaw No. 3537, an early approval step for a bylaw that comes before final adoption. The bylaw would rezone 363 Ioco Road (applicant: SAJOIQ Investments) from the Single Detached Residential zone to the Single Detached Residential – Small Lot zone.",
+    "evidence": [
+     "Council gave three readings to a bylaw to rezone the property at 363 Ioco Road from Single Detached Residential zone to Single Detached Residential – Small Lot zone."
+    ],
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv",
+     "outcome word not in source: adopt"
+    ]
+   },
+   "6": {
+    "decision": "As part of Art at Council, an artist presented Kanaka Creek Cedar, an acrylic and collage painting about Kanaka Creek in Maple Ridge. To make it, the artist handwrites environmental headlines on mulberry paper, tears the pages into strips, collages them onto the canvas, and then paints over them with see-through layers so the words still show.",
+    "evidence": [
+     "an acrylic and collage on canvas referencing Kanaka Creek in Maple Ridge",
+     "begins each painting by handwriting environmental headlines onto mulberry paper, tearing the pages into strips, and collaging them onto the canvas"
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "7": {
+    "decision": "Council heard a presentation from the Aboriginal Housing Management Association (AHMA), which asked for support for a resolution it sent to UBCM's Indigenous Relations Committee. The resolution asks the Province to set up an Indigenous-led housing alliance that brings different sectors together. Council will send UBCM a letter supporting AHMA's motion.",
+    "evidence": [
+     "calls on the Province to establish an Indigenous-led, cross-sectoral housing alliance",
+     "Council will send a letter to UBCM in support of the proposed AHMA motion."
+    ],
+    "ok": true,
+    "rejected_for": []
+   }
+  },
+  "model": "claude-opus-5-5",
+  "prompt_version": "2"
+ },
  "highlights": {
   "33": {
    "title": "2025 Port Moody Fire Rescue Community Report"
@@ -588,5 +644,272 @@
    "video_start": 6831
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T17:17:01+00:00",
+  "input_hash": "917fc827790f94c1",
+  "items": {
+   "1": {
+    "evidence": [
+     "This meeting is open to the public for in-person attendance in Council Chambers at"
+    ],
+    "headline": "Meeting opens; public can attend in person or watch online",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is the formal start of the meeting. The public can attend in person in Council Chambers at 100 Newport Drive or follow along by livestream or webinar."
+   },
+   "10": {
+    "evidence": [
+     "The February 3, 2026, Public Hearing minutes will be distributed under separate cover.",
+     "Regular Council – February 24, 2026."
+    ],
+    "headline": "Council asked to adopt minutes of three earlier meetings",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt the minutes, or official records, of the February 3, 2026 Public Hearing, the February 3, 2026 Special Council meeting, and the February 24, 2026 Regular Council meeting. The Public Hearing minutes are to be distributed separately."
+   },
+   "11": {
+    "evidence": [
+     "Council may adopt in one motion all recommendations appearing on the Consent Agenda"
+    ],
+    "headline": "Ten items bundled for a single vote on the Consent Agenda",
+    "importance": "medium",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: police"
+    ],
+    "summary": "Council is asked to approve the recommendations in ten items together in one motion. These include the tree protection bylaw, the Ioco Road and Westmount Drive land-use items, and Police funding requests. Before the vote, any councillor can ask to pull an item out for separate debate."
+   },
+   "2": {
+    "evidence": [
+     "and extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Council opens with a territorial land acknowledgement",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting includes a statement recognizing that the City does its business on the ancestral and unceded homelands of several First Nations peoples."
+   },
+   "23": {
+    "evidence": [
+     "Library Board – January 15, 2026",
+     "Climate Action Committee – January 26, 2026"
+    ],
+    "headline": "Minutes from four City committees and boards",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The agenda includes January 2026 minutes from the Library Board, Seniors Focus Committee, Transportation Committee and Climate Action Committee."
+   },
+   "24": {
+    "evidence": [
+     "April 7, 2026 – Green Shirt Day – Green"
+    ],
+    "headline": "Three lighting requests added to City's lighting calendar",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The agenda lists lighting requests added to the City's lighting schedule: Green Shirt Day on April 7, 2026, World Parkinson's Day on April 11, 2026, and National Deafblind Awareness Month on June 2, 2026."
+   },
+   "25": {
+    "evidence": [
+     "Request for Staff Inquiry Regarding Provincial Bear Smart Program Status"
+    ],
+    "headline": "Resident letter asks about status of provincial Bear Smart program",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council correspondence includes a resident's email dated February 18, 2026, asking for a staff inquiry about the status of the provincial Bear Smart program."
+   },
+   "27": {
+    "evidence": [
+     "Please go to the Council Meetings page for information on how to participate."
+    ],
+    "headline": "Second public input period",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "A second public input period is scheduled, giving members of the public another chance to address Council."
+   },
+   "29": {
+    "evidence": [
+     "Contribution to Major Incident Reserve – $150,000."
+    ],
+    "headline": "Police ask to put $150,000 of 2025 surplus into reserve",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to approve a Port Moody Police Board request to use projected 2025 surplus funds for a $150,000 contribution to a Major Incident Reserve."
+   },
+   "30": {
+    "evidence": [
+     "Policy and Internal Audit – $32,700;",
+     "Firearms Accessories – $6,700."
+    ],
+    "headline": "Police Board asks to carry forward unspent 2025 budget money",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to approve the Port Moody Police Board's requests to carry unspent 2025 funds into the new year. The amounts are $32,700 for policy and internal audit, $9,500 for Police Board expenses, and $6,700 for firearms accessories."
+   },
+   "31": {
+    "evidence": [
+     "Funding of PMPD’s building security and accessibility initiatives – $250,000"
+    ],
+    "headline": "Police request $250,000 for building security and accessibility",
+    "importance": "medium",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: department"
+    ],
+    "summary": "Council is asked to approve a Port Moody Police Board request for $250,000 to fund building security and accessibility initiatives for the Port Moody Police Department."
+   },
+   "32": {
+    "evidence": [
+     "UDI-City of Port Moody Liaison Committee Meeting Summaries"
+    ],
+    "headline": "Summaries of 2025 meetings between City and UDI",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The agenda includes summaries of the UDI-City of Port Moody Liaison Committee meetings held on April 9, June 18 and October 30, 2025."
+   },
+   "33": {
+    "evidence": [
+     "Presentation and Report: Fire Chief"
+    ],
+    "headline": "Fire Chief presents 2025 Port Moody Fire Rescue community report",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Fire Chief is scheduled to present the 2025 Port Moody Fire Rescue Community Report. Council is asked to receive it for information."
+   },
+   "34": {
+    "evidence": [
+     "Bylaw No. 3531, a bylaw to regulate and prohibit the cutting, removal and damage of trees, the issuance of permits and setting of fees, and the requirement for replacement trees and security for their provision and maintenance.",
+     "Bylaw No. 3533, a bylaw to update the Municipal Ticket Information Authorization Bylaw to align with City of Port Moody Tree Protection Bylaw, 2026, No. 3531."
+    ],
+    "headline": "New Tree Protection Bylaw, with fees and ticketing changes, up for adoption",
+    "importance": "high",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt, which is the final step that makes a bylaw law, a new Tree Protection Bylaw. It regulates and prohibits cutting, removing and damaging trees, sets permit fees, and requires replacement trees. Two companion bylaws are also up for adoption: one updates the City's Fees Bylaw and the other updates the bylaw that governs municipal tickets, so both match the new tree rules."
+   },
+   "35": {
+    "evidence": [
+     "Bylaw No. 3535, a bylaw to appropriate for expenditure from the Development Cost Charge (DCC) Reserve Fund for the purpose of paying the capital costs of the construction works for the Inlet Park Community Fieldhouse."
+    ],
+    "headline": "Bylaw to fund Inlet Park Community Fieldhouse construction up for adoption",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt, as a final step, Bylaw No. 3535. It would spend money from the City's Development Cost Charge (DCC) Reserve Fund on construction costs for the Inlet Park Community Fieldhouse."
+   },
+   "36": {
+    "evidence": [
+     "No. 2937 to allow for a small lot subdivision at 363 Ioco Road.",
+     "AND THAT Bylaw No. 3537 not be referred to a Public Hearing."
+    ],
+    "headline": "Rezoning proposed to allow small-lot subdivision at 363 Ioco Road",
+    "importance": "high",
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv",
+     "outcome word not in source: adopt"
+    ],
+    "summary": "Council is asked to give first, second and third readings, which are early approval steps before final adoption, to a rezoning bylaw that would allow a small-lot subdivision at 363 Ioco Road. The applicant is SAJOIQ Investments. Council is also asked not to send the bylaw to a public hearing."
+   },
+   "37": {
+    "evidence": [
+     "Bylaw No. 3526, a bylaw to authorize the records management system of the City of Port Moody."
+    ],
+    "headline": "Housekeeping update to City's records management bylaw",
+    "importance": "low",
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv"
+    ],
+    "summary": "Council is asked to give first, second and third readings, which are early approval steps, to a new Records Management Bylaw. It sets out the authority for the City's records management system. Staff describe it as a housekeeping update."
+   },
+   "38": {
+    "evidence": [
+     "to change the designation of 1022 Westmount Drive from Single Family Low Density to Multi-Family Residential.",
+     "No. 2937 to rezone the property at 1022 Westmount Drive from Single Detached Residential (RS1) to Semi-Detached Residential (RT)."
+    ],
+    "headline": "Final approvals proposed for semi-detached housing at 1022 Westmount Drive",
+    "importance": "high",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt, as a final step, bylaws that change 1022 Westmount Drive's Official Community Plan designation from Single Family Low Density to Multi-Family Residential and rezone it from single detached to semi-detached residential. Council is also asked to approve issuing Development Permit No. DP000059 for the project by Yan Building Design Studio Ltd."
+   },
+   "39": {
+    "evidence": [
+     "Attached document (title only): Attachment 2 - Letter from Metro Vancouver Requesting Comments dated January 20, 2026.pdf"
+    ],
+    "headline": "City comments on proposed Metro 2050 regional plan changes",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Metro Vancouver has asked for comments on proposed options to amend Metro 2050 in response to a request from the South of the Fraser mayors. Council is asked to forward the comments in a staff report to Metro Vancouver."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the Regular Council meeting of March 10, 2026, be adopted as circulated."
+    ],
+    "headline": "Council asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt, or formally accept, the agenda for this meeting as it was circulated. This is a routine procedural step."
+   },
+   "40": {
+    "evidence": [
+     "regarding 2025 Grant Tracking – Final Update be received for information."
+    ],
+    "headline": "Final 2025 update on grants the City tracked",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to receive for information a final update from Financial Services on grant tracking for 2025."
+   },
+   "6": {
+    "evidence": [
+     "Verbal Report: Councillor Kyla Knowles, Chair, Arts, Culture, and Heritage Committee"
+    ],
+    "headline": "Art at Council: verbal report from arts committee chair",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Councillor Kyla Knowles, Chair of the Arts, Culture, and Heritage Committee, is scheduled to give a verbal report."
+   },
+   "7": {
+    "evidence": [
+     "Presentation: Aboriginal Housing Management Association",
+     "2. THAT the delegation request be placed on a subsequent Council agenda for consideration."
+    ],
+    "headline": "Housing group asks City to support Indigenous-led housing alliance",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Representatives of the Aboriginal Housing Management Association are scheduled to ask for municipal support for an Indigenous-led, cross-sectoral housing alliance. Council is asked to receive the presentation for information. The recommendation lists two options for the request itself: put it on a later Council agenda, or consider it right away."
+   },
+   "8": {
+    "evidence": [
+     "Members of the public wishing to address Council during the Public Input period will be allowed two minutes to speak."
+    ],
+    "headline": "Public input period: residents can speak for two minutes",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Members of the public can speak to Council for two minutes each or send written comments. Council is asked to receive the written submissions in the on-table package dated March 10, 2026, for information."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "The items most likely to matter to residents on this March 10, 2026 agenda are the proposed final adoption of a new Tree Protection Bylaw, which includes fees and ticketing changes, and two housing-related land-use items: early approval steps for a small-lot subdivision at 363 Ioco Road, and final adoption of rezoning bylaws plus a development permit for 1022 Westmount Drive. Council is also asked to approve Port Moody Police Board funding requests, including $250,000 for building security and accessibility and $150,000 for a major incident reserve. It is also asked to adopt a bylaw that spends money from a City reserve fund on the Inlet Park Community Fieldhouse.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": "Council_2026-03-10-09-59.mp4"
 }

@@ -122,5 +122,98 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T17:17:01+00:00",
+  "input_hash": "9e043da934d7a07b",
+  "items": {
+   "1": {
+    "evidence": [
+     "view the meeting in the Parkview Room, 2nd Floor, City Hall, 100 Newport Drive, Port Moody."
+    ],
+    "headline": "Meeting opens; watch online or in person at City Hall",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting is called to order. Residents can watch the livestream, join the webinar, or attend in the Parkview Room on the 2nd floor of City Hall at 100 Newport Drive."
+   },
+   "11": {
+    "evidence": [
+     "Strategic Priorities Committee meetings of March 31, 2026, be ratified."
+    ],
+    "headline": "Committee asked to ratify the day's committee recommendations",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to ratify, meaning formally confirm, the recommendations from the City Initiatives and Planning, Finance and Strategic Priorities Committee meetings held on March 31, 2026. This agenda does not say what those recommendations are."
+   },
+   "2": {
+    "evidence": [
+     "extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Territorial land acknowledgement",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting opens by acknowledging that the City does its business on the ancestral and unceded homelands of the Kwikwetlem, Tsleil-Waututh, Musqueam, Squamish, Katzie, Kwantlen, Qayqayt and Sto:lo Peoples."
+   },
+   "4": {
+    "evidence": [
+     "be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt, meaning formally accept, the agenda for the March 31, 2026 meeting as it was circulated. This is a routine procedural step."
+   },
+   "5": {
+    "evidence": [
+     "will be allowed two minutes to speak.",
+     "be received for information."
+    ],
+    "headline": "Public input: two minutes to speak, written comments accepted",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Members of the public may speak for two minutes each, and are asked to focus on issues rather than individuals. The Committee is also asked to receive for information the written public submissions in the on-table package dated March 31, 2026. Receiving them means taking note of them; it does not mean acting on them."
+   },
+   "7": {
+    "evidence": [
+     "February 17, 2026, be adopted."
+    ],
+    "headline": "Minutes of February 17 meeting up for adoption",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt the minutes of its February 17, 2026 meeting. Adopting the minutes confirms they are an accurate record of that meeting."
+   },
+   "8": {
+    "evidence": [
+     "Draft Development Cost Charges and Amenity Cost Charges Rates",
+     "2026 Pay Parking Program Update"
+    ],
+    "headline": "Recess for committees on parking, development charges and roads",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting breaks so three committees can meet. The City Initiatives and Planning Committee will cover road pilot monitoring results, widening Barnet Highway eastbound at the CPKC rail bridge, draft Development Cost Charges and Amenity Cost Charges rates, and early input on 3102 St. George Street. The Strategic Priorities Committee will cover a notice of motion from Councillor Haven Lurbiecki about City spaces around the Rec Centre, a Farmers Market location update and a 2026 Pay Parking Program update, and the Finance Committee will cover a Pay Parking Reserve. This agenda gives only the titles; the details are in each committee's own agenda."
+   },
+   "9": {
+    "evidence": [
+     "will reconvene following the Finance Committee meeting"
+    ],
+    "headline": "Meeting resumes after the committee meetings",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Council Standing Committee meeting resumes after the Finance Committee meeting to deal with the rest of the agenda."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "At this March 31, 2026 meeting, most of the important business goes to three separate committees during a recess, and the agenda lists only their titles. The topics most likely to affect residents are draft Development Cost Charges and Amenity Cost Charges rates, a 2026 Pay Parking Program update and a Pay Parking Reserve item, and monitoring results from road improvement pilots on Barnet Highway, Ioco Road and Dewdney Trunk Road. Other topics include widening Barnet Highway eastbound at the CPKC rail bridge, early input on a development at 3102 St. George Street, and an update on where the Farmers Market will be. At the end, the Committee is asked to ratify, meaning formally confirm, the recommendations from those committee meetings.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": "Encoder_CSC_2026-03-31-08-19.mp4"
 }

@@ -146,5 +146,88 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T17:17:01+00:00",
+  "input_hash": "878b37422e38cd42",
+  "items": {
+   "1": {
+    "evidence": [
+     "You can view this meeting in the Brovold Room, City Hall, Third Floor,"
+    ],
+    "headline": "IDEA Committee meeting opens, with in-person and Zoom options",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is the start of the meeting. Residents can register to join as a Zoom webinar participant or watch in person in the Brovold Room, City Hall, Third Floor, 100 Newport Drive, Port Moody."
+   },
+   "12": {
+    "evidence": [
+     "Sidewalk and Walkway Inspection Policy",
+     "Presentation: Manager of Operations"
+    ],
+    "headline": "Staff to present the City's sidewalk and walkway inspection policy",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Manager of Operations will give a presentation to the committee on the City's Sidewalk and Walkway Inspection Policy. The agenda does not describe what the presentation covers."
+   },
+   "13": {
+    "evidence": [
+     "Presentation: Manager of Strategic Initiatives",
+     "Item 6.2 - Accessibility Plan Refresh Phase 1 Resized.pdf"
+    ],
+    "headline": "Staff to present on refreshing the City's Accessibility Plan",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Manager of Strategic Initiatives will give a presentation on the Accessibility Plan. The attached document is titled as Phase 1 of a refresh of the plan, but the agenda does not describe what it contains."
+   },
+   "14": {
+    "evidence": [
+     "Walking Group Update – Proposed Structure"
+    ],
+    "headline": "Verbal update on a proposed structure for a walking group",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Manager of Strategic Initiatives and the Legislative Services Coordinator will give a spoken update, with no written report, on a proposed structure for a walking group. The agenda gives no other details."
+   },
+   "2": {
+    "evidence": [
+     "and extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Territorial land acknowledgement",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting includes a statement recognizing that the City does its business on the ancestral and unceded homelands of several First Nations Peoples, including the Kwikwetlem, Tsleil-Waututh, Musqueam, Squamish, Katzie, Kwantlen, Qayqayt and Sto:lo."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the February 9, 2026, Inclusion, Diversity, Equity, and Accessibility (IDEA) Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is a routine procedural step. The committee is asked to adopt, or formally accept, the agenda for its February 9, 2026 meeting as it was circulated."
+   },
+   "6": {
+    "evidence": [
+     "THAT the minutes of the Inclusion, Diversity, Equity, and Accessibility (IDEA) Committee meeting held on January 12, 2026, be adopted."
+    ],
+    "headline": "Committee asked to adopt minutes from January 12 meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The committee is asked to adopt the minutes, the official record, of its January 12, 2026 meeting. This is a routine procedural step."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "This agenda is for the City's Inclusion, Diversity, Equity, and Accessibility (IDEA) Committee, an advisory committee, not a Council meeting. The items most likely to matter to residents are a staff presentation on the City's Sidewalk and Walkway Inspection Policy and one on the Accessibility Plan, with an attached document titled as Phase 1 of a refresh of the plan. The committee will also hear a verbal update on the proposed structure of a walking group.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": null
 }

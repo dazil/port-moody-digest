@@ -1,4 +1,52 @@
 {
+ "decisions": {
+  "generated_at": "2026-12-05T17:17:01+00:00",
+  "input_hash": "7e764dc6c66d46c7",
+  "items": {
+   "16": {
+    "decision": "Council received two memos on motions proposed for the Lower Mainland Local Government Association conference. Councillor Lubik's motion calls for changes to laws and regulations so municipalities can give meaningful relief to small businesses and to the arts, culture and non-profit sectors. Councillor Agtarap's motion asks for more provincial funding for libraries.",
+    "evidence": [
+     "Council received two memos outlining motions proposed for submission to the Lower Mainland Local Government Association conference.",
+     "Councillor Agtarap submitted a motion advocating for increased provincial funding for libraries."
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "30": {
+    "decision": "Council gave three readings to Bylaw No. 3535. Readings are approval steps that come before a bylaw is finally adopted. The bylaw would use money from the Development Cost Charge (DCC) Reserve Fund to pay the capital costs of building the Inlet Park Community Fieldhouse. Development cost charges are fees collected from development.",
+    "evidence": [
+     "Council gave three readings to Bylaw No. 3535 to allocate funds from the Development Cost Charge (DCC) Reserve Fund to pay the capital costs of construction for the Inlet Park Community Fieldhouse."
+    ],
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv",
+     "outcome word not in source: adopt"
+    ]
+   },
+   "31": {
+    "decision": "Council gave three readings to a new Tree Protection Bylaw (Bylaw No. 3531) and two related bylaws. Readings are approval steps that come before a bylaw is finally adopted. The new bylaw would regulate and prohibit cutting, removing or damaging trees, set up permits and fees, and require replacement trees with security to make sure they are provided and maintained. Bylaw No. 3532 updates the Fees Bylaw and Bylaw No. 3533 updates the Municipal Ticket Information Authorization Bylaw so that both match the new tree bylaw.",
+    "evidence": [
+     "Bylaw No. 3531 – to regulate and prohibit the cutting, removal, and damage of trees; the issuance of permits and setting of fees; and the requirement for replacement trees and security for their provision and maintenance",
+     "Bylaw No. 3532 – to update the Fees Bylaw to align with City of Port Moody Tree Protection Bylaw, 2026, No. 3531"
+    ],
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv",
+     "outcome word not in source: adopt"
+    ]
+   },
+   "6": {
+    "decision": "For the Art at Council segment, Councillor Knowles shared two acrylic paintings by two artists.",
+    "evidence": [
+     "Art at Council – Councillor Knowles shared two acrylic paintings by artists"
+    ],
+    "ok": true,
+    "rejected_for": []
+   }
+  },
+  "model": "claude-opus-5-5",
+  "prompt_version": "2"
+ },
  "highlights": {
   "16": {
    "title": "2026 LMLGA Advocacy Motions"
@@ -360,5 +408,179 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T17:17:01+00:00",
+  "input_hash": "695b7d8758735168",
+  "items": {
+   "1": {
+    "evidence": [
+     "This meeting is open to the public for in-person attendance in Council Chambers at"
+    ],
+    "headline": "Meeting opens at City Hall, with livestream and webinar options",
+    "importance": "low",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: hall"
+    ],
+    "summary": "This is the formal start of the meeting. The public can attend in person in Council Chambers at 100 Newport Drive, Port Moody, or follow the meeting online."
+   },
+   "10": {
+    "evidence": [
+     "Special Council (to Close) – January 30, 2026;",
+     "Regular Council – February 10, 2026."
+    ],
+    "headline": "Council asked to adopt minutes of four earlier meetings",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt, meaning formally accept as the official record, the minutes of the Special Council (to Close) meetings of January 30, February 6-7 and February 10, 2026, and of the Regular Council meeting of February 10, 2026. \"To Close\" refers to meetings that move into a session closed to the public."
+   },
+   "11": {
+    "evidence": [
+     "Council may adopt in one motion all recommendations appearing on the Consent Agenda",
+     "7.3 – Tree Protection Bylaw and Associated Bylaw Amendments – Three Readings of Bylaws No. 3531, No. 3532, and No. 3533."
+    ],
+    "headline": "Three items bundled for a single vote, including the tree bylaw",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to approve in one motion the recommendations on the Consent Agenda: committee policy housekeeping changes, the Inlet Park Community Fieldhouse spending bylaw, and the Tree Protection Bylaw readings. Before the vote, any member of Council can ask to pull an item out for separate debate."
+   },
+   "16": {
+    "evidence": [
+     "Materials will be distributed on table."
+    ],
+    "headline": "2026 advocacy motions for regional local government association",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council has a memo from the Executive Assistant to Mayor and Council on 2026 advocacy motions for the LMLGA. The materials will be handed out at the meeting and are not included in the agenda."
+   },
+   "2": {
+    "evidence": [
+     "extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Council opens with a territorial land acknowledgement",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting includes a statement recognizing that the City does its business on the ancestral and unceded homelands of several First Nations Peoples, including the Kwikwetlem, Tsleil-Waututh, Musqueam, Squamish, Katzie, Kwantlen, Qayqayt and Sto:lo."
+   },
+   "23": {
+    "evidence": [
+     "Parks and Environment Committee – November 26, 2025",
+     "Youth Focus Committee – January 14, 2026"
+    ],
+    "headline": "Minutes from four City committees included for Council",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The agenda includes minutes from the Parks and Environment Committee (November 26, 2025), Economic Development and Tourism Committee (January 7, 2026), IDEA Committee (January 12, 2026) and Youth Focus Committee (January 14, 2026)."
+   },
+   "24": {
+    "evidence": [
+     "March 26, 2026 – Purple Day (BC Epilepsy Society) – Purple"
+    ],
+    "headline": "City lights to turn purple for Purple Day on March 26",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "For information, the agenda notes that a lighting request has been added to the City's lighting schedule: purple lighting on March 26, 2026 for Purple Day, requested by the BC Epilepsy Society."
+   },
+   "25": {
+    "evidence": [
+     "Metro Vancouver Board in Brief, dated January 30, 2026"
+    ],
+    "headline": "Metro Vancouver Board summary from January 30 included",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The agenda includes the Metro Vancouver Board in Brief dated January 30, 2026, a summary from the regional board. The agenda text does not describe what it contains."
+   },
+   "27": {
+    "evidence": [
+     "Please go to the Council Meetings page for information on how to participate."
+    ],
+    "headline": "Second chance for public input near end of meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The agenda has a second public input period, where members of the public can address Council. Speakers are expected to focus on issues, not individuals, and to follow the City's respectful conduct policies."
+   },
+   "29": {
+    "evidence": [
+     "THAT the Council Committee System Policy be amended as recommended in the report dated February 24, 2026, from the Legislative Services Division"
+    ],
+    "headline": "Housekeeping changes proposed to Council's committee policy",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to amend its Council Committee System Policy as recommended in a February 24, 2026 report from the Legislative Services Division. The agenda describes these as housekeeping amendments and does not list the specific changes."
+   },
+   "30": {
+    "evidence": [
+     "a bylaw to appropriate for expenditure from the Development Cost Charge (DCC) Reserve Fund for the purpose of paying the capital costs of the construction works for the Inlet Park Community Fieldhouse."
+    ],
+    "headline": "Bylaw would fund Inlet Park Community Fieldhouse construction from reserve",
+    "importance": "medium",
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv",
+     "outcome word not in source: adopt"
+    ],
+    "summary": "Council is asked to give Bylaw No. 3535 its first, second and third readings. Readings are early approval steps before a bylaw can be finally adopted. The bylaw would set aside money from the City's Development Cost Charge (DCC) Reserve Fund to pay the capital costs of building the Inlet Park Community Fieldhouse; the agenda text does not give an amount."
+   },
+   "31": {
+    "evidence": [
+     "a bylaw to regulate and prohibit the cutting, removal and damage of trees, the issuance of permits and setting of fees, and the requirement for replacement trees and security for their provision and maintenance.",
+     "AND THAT up to $5,000 from the Development Process Reserve be allocated to support this mailout."
+    ],
+    "headline": "New Tree Protection Bylaw up for its first three readings",
+    "importance": "high",
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv",
+     "outcome word not in source: adopt"
+    ],
+    "summary": "Council is asked to give three readings, which are early approval steps before final adoption, to a new Tree Protection Bylaw. The bylaw would regulate and prohibit cutting, removing and damaging trees, set permit fees, and require replacement trees. Council is also asked to give readings to matching changes in the Fees Bylaw and the ticketing bylaw, to direct staff to send a city-wide mailout about the new rules, and to allocate up to $5,000 from the Development Process Reserve for that mailout."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the Regular Council meeting of February 24, 2026, be adopted as circulated."
+    ],
+    "headline": "Council asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt the agenda for the February 24, 2026 Regular Council meeting as circulated. This is a routine step that confirms what the meeting will cover."
+   },
+   "6": {
+    "evidence": [
+     "Verbal Report: Councillor Kyla Knowles, Chair, Arts, Culture, and Heritage Committee"
+    ],
+    "headline": "Art at Council: verbal report from arts committee chair",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Councillor Kyla Knowles, Chair of the Arts, Culture, and Heritage Committee, is scheduled to give a spoken report under the Art at Council item."
+   },
+   "8": {
+    "evidence": [
+     "Members of the public wishing to address Council during the Public Input period will be allowed two minutes to speak.",
+     "THAT Written Public Input submissions provided in the on-table package dated February 24, 2026, be received for information."
+    ],
+    "headline": "Residents can speak to Council for two minutes",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Members of the public can address Council for two minutes each during this period. Council is also asked to receive, meaning formally accept for information, the written public submissions in the on-table package dated February 24, 2026."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "The item most likely to matter to residents is a new Tree Protection Bylaw. Council is asked to give it its first three readings, along with changes to the City's fees and ticketing bylaws and up to $5,000 for a city-wide mailout about it. Council is also asked to give three readings to a bylaw that would spend money from the City's Development Cost Charge Reserve Fund on building the Inlet Park Community Fieldhouse, and to amend its Council Committee System Policy.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": "Council_2026-02-24-10-07.mp4"
 }

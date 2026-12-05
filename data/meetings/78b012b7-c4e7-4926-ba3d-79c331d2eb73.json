@@ -140,5 +140,68 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T17:17:01+00:00",
+  "input_hash": "1e8b13ddfcff8cba",
+  "items": {
+   "1": {
+    "evidence": [
+     "You can view this meeting in the Brovold Room, City Hall, Third Floor,",
+     "100 Newport Drive, Port Moody."
+    ],
+    "headline": "Meeting opens; watch in person at City Hall or online",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is the start of the meeting. Residents can watch in the Brovold Room on the third floor of City Hall at 100 Newport Drive, or sign up to join online through Zoom."
+   },
+   "12": {
+    "evidence": [
+     "Verbal Report: Staff",
+     "Attachment 2 - Draft list of priority projects.pdf"
+    ],
+    "headline": "Staff update on the Master Transportation Plan and draft priority projects",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "City staff are scheduled to give a spoken update on the Master Transportation Plan, the City's long-term plan for transportation. The attachments include a Council report on the plan update's final report and a draft list of priority projects. The agenda does not say what is in either document."
+   },
+   "2": {
+    "evidence": [
+     "extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Land acknowledgement of First Nations homelands",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting includes the City's statement that it does its business on the ancestral and unceded homelands of several First Nations, including the Kwikwetlem, Tsleil-Waututh, Musqueam, Squamish, Katzie, Kwantlen, Qayqayt and Sto:lo Peoples."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the February 18, 2026 Transportation Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt the agenda for its February 18, 2026 meeting as circulated. This is a routine step that confirms the list of topics for the meeting."
+   },
+   "6": {
+    "evidence": [
+     "THAT the minutes of the Transportation Committee meeting held on January 21, 2026 be adopted."
+    ],
+    "headline": "Committee asked to adopt minutes of January 21 meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt the minutes of its January 21, 2026 meeting. Adopting minutes accepts them as the official record of that meeting."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "The main item for residents at this February 18, 2026 Transportation Committee meeting is a verbal update from City staff on the Master Transportation Plan. A draft list of priority projects is attached to it. The other items are routine: opening the meeting, the land acknowledgement, the agenda and the minutes of the January 21, 2026 meeting.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": null
 }

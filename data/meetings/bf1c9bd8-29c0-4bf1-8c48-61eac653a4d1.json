@@ -138,5 +138,79 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T17:17:01+00:00",
+  "input_hash": "340e41f26ca6f6b3",
+  "items": {
+   "1": {
+    "evidence": [
+     "You can view this meeting in the Brovold Room, City Hall, Third Floor,",
+     "100 Newport Drive, Port Moody."
+    ],
+    "headline": "Meeting opens; watch online on Zoom or at City Hall",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting is called to order. Residents can register to watch as a Zoom webinar participant or attend in person in the Brovold Room on the third floor of City Hall."
+   },
+   "13": {
+    "evidence": [
+     "THAT the 2026 Sidewalk Accessibility Working Group be formed and comprised of:",
+     "Three members to be selected by the Seniors Focus Committee."
+    ],
+    "headline": "Proposed working group to look at sidewalk accessibility",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Staff will present on the City's Sidewalk and Walkway Inspection Policy. The slides will be handed out at the meeting. The recommendation is that a 2026 Sidewalk Accessibility Working Group be formed with three members each from the Transportation Committee; the Inclusion Diversity Equity and Accessibility Committee, which has already named its three; and the Seniors Focus Committee, which would choose its own."
+   },
+   "14": {
+    "evidence": [
+     "Climate Action Plan Refresh Update",
+     "Presentation to be distributed on-table."
+    ],
+    "headline": "Staff update on refreshing the Climate Action Plan",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Staff will give a presentation updating the Committee on the refresh of the City's Climate Action Plan. The slides will be handed out at the meeting."
+   },
+   "2": {
+    "evidence": [
+     "extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Land acknowledgement of First Nations homelands",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting opens with an acknowledgement that the City does its business on the ancestral and unceded homelands of several First Nations, including the Kwikwetlem, Tsleil-Waututh, Musqueam and Squamish Peoples."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the March 12, 2026 Transportation Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt the agenda for this meeting as circulated. This is the routine step of formally accepting the list of business for the meeting."
+   },
+   "6": {
+    "evidence": [
+     "THAT the minutes of the Transportation Committee meeting held on February 18, 2026 be adopted."
+    ],
+    "headline": "Committee asked to adopt February 18 meeting minutes",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt the minutes of its February 18, 2026 meeting. This means formally accepting them as the official record of that meeting."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "The main item for residents at this March 12, 2026 Transportation Committee meeting is a staff presentation on the City's sidewalk and walkway inspection policy. It comes with a recommendation to form a 2026 Sidewalk Accessibility Working Group drawn from three City advisory committees. Staff will also give an update on the refresh of the Climate Action Plan. The remaining items are routine procedural business.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": null
 }

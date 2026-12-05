@@ -150,5 +150,90 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T17:17:01+00:00",
+  "input_hash": "58582ac670e3fe89",
+  "items": {
+   "1": {
+    "evidence": [
+     "You can view this meeting in the Brovold Room, City Hall, Third Floor,",
+     "100 Newport Drive, Port Moody."
+    ],
+    "headline": "Meeting opens at City Hall, with online viewing on Zoom",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is the start of the meeting. People can watch in the Brovold Room on the third floor of City Hall at 100 Newport Drive or sign up to follow it online as a Zoom webinar."
+   },
+   "13": {
+    "evidence": [
+     "Update on Arts and Business Initiative",
+     "Attachment 1 - Creators Of Port Moody Event Poster.pdf"
+    ],
+    "headline": "Spoken update on the Arts and Business Initiative",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is scheduled to hear a spoken update on the Arts and Business Initiative from the Manager of Economic Development and another presenter. A poster for a \"Creators Of Port Moody\" event is attached."
+   },
+   "14": {
+    "evidence": [
+     "Presentation from the Tri-Cities Chamber of Commerce",
+     "Presentation to be distributed on-table."
+    ],
+    "headline": "Tri-Cities Chamber of Commerce to present to the Committee",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "A representative of the Tri-Cities Chamber of Commerce is scheduled to give a presentation. The slides will be handed out at the meeting, so the agenda does not say what the presentation covers."
+   },
+   "15": {
+    "evidence": [
+     "Support for Small Businesses",
+     "Verbal Report: Small Business Working Group and Manager of Economic Development"
+    ],
+    "headline": "Spoken update on support for small businesses",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is scheduled to hear a spoken report on support for small businesses from its Small Business Working Group and the Manager of Economic Development. The agenda gives no further details."
+   },
+   "2": {
+    "evidence": [
+     "extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Territorial land acknowledgement",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting opens with a statement that the City does its business on the ancestral and unceded homelands of several First Nations, including the Kwikwetlem, Tsleil-Waututh, Musqueam, Squamish, Katzie, Kwantlen, Qayqayt and Sto:lo Peoples."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the March 04, 2026 Economic Development and Tourism Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt the agenda for its March 04, 2026 meeting as circulated. Adopting the agenda is a routine step that confirms the list of topics for the meeting."
+   },
+   "6": {
+    "evidence": [
+     "THAT the minutes of the Economic Development and Tourism Committee meeting held on February 4, 2026, be adopted."
+    ],
+    "headline": "Committee asked to adopt minutes of February 4 meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt the minutes of its February 4, 2026 meeting. Adopting minutes is a routine step that accepts them as the official record of that meeting. The draft minutes are attached."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "This is the agenda for Port Moody's Economic Development and Tourism Committee meeting on March 4, 2026. Residents and local business owners will probably care most about a spoken update on support for small businesses, an update on the Arts and Business Initiative, and a presentation from the Tri-Cities Chamber of Commerce. The other items are routine meeting business.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": null
 }

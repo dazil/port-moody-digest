@@ -140,5 +140,102 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T17:17:01+00:00",
+  "input_hash": "9339d2136611e1f2",
+  "items": {
+   "1": {
+    "evidence": [
+     "Members of the public are welcome to join the open portion of the meeting; however, after Council passes a Resolution to Exclude the Public, the remainder of the meeting will be closed."
+    ],
+    "headline": "Meeting opens, and the public can attend only the start",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting is called to order. The public is welcome at the open part, but once Council passes a resolution to exclude the public, the rest of the meeting will be closed."
+   },
+   "11": {
+    "evidence": [
+     "Proposed Provision of a Municipal Service and Intergovernmental Negotiations",
+     "Closed to the public pursuant to sections 90(1)(k) and 90(2)(b) of the Community Charter."
+    ],
+    "headline": "Closed discussion on a proposed service and negotiations with other governments",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is set to discuss, in private, a matter the agenda describes as involving the proposed provision of a municipal service and negotiations with other governments. No further details are public."
+   },
+   "12": {
+    "evidence": [
+     "Personal Information, Employee Relations, and Land Disposition",
+     "Closed to the public pursuant to sections 90(1)(a), 90(1)(c), and 90(1)(e) of the Community Charter."
+    ],
+    "headline": "Closed discussion on personal information, employee relations and land disposition",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is set to discuss, in private, a matter the agenda describes as involving personal information, employee relations and land disposition. No further details are public."
+   },
+   "15": {
+    "evidence": [
+     "Land Disposition, FOIPPA S. 21, Proposed Provision of a Municipal Service, and Municipal Objectives",
+     "Closed to the public pursuant to sections 90(1)(e), 90(1)(j), 90(1)(k), and 90(1)(l) of the Community Charter."
+    ],
+    "headline": "Closed discussion on land disposition, a proposed service and City objectives",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is set to discuss, in private, a matter the agenda describes as involving land disposition (selling or otherwise disposing of land), information protected under the provincial privacy law, a proposed municipal service and municipal objectives. No further details are public."
+   },
+   "16": {
+    "evidence": [
+     "Land Disposition and Proposed Provision of a Municipal Service",
+     "Closed to the public pursuant to sections 90(1)(e) and 90(1)(k) of the Community Charter."
+    ],
+    "headline": "Closed discussion on land disposition and a proposed municipal service",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is set to discuss, in private, a matter the agenda describes as involving land disposition and the proposed provision of a municipal service. No further details are public."
+   },
+   "2": {
+    "evidence": [
+     "The City of Port Moody carries out our business on the ancestral and unceded homelands of the",
+     "and extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Council opens with a territorial land acknowledgement",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting includes a statement recognizing that the City works on the ancestral and unceded homelands of several First Nations and Indigenous Peoples, and expressing appreciation for the opportunity to work on this territory."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the Special Council (to Close) meeting of Tuesday, March 10, 2026, be adopted as circulated."
+    ],
+    "headline": "Council asked to adopt the agenda for this special meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt the agenda as circulated. This is a routine step that confirms the list of business for the meeting."
+   },
+   "5": {
+    "evidence": [
+     "THAT, pursuant to section 90 of the Community Charter, this Special Meeting of Council be closed to the public",
+     "90(1)(e) – the acquisition, disposition, or expropriation of land or improvements, if the council considers that disclosure could reasonably be expected to harm the interests of the municipality;"
+    ],
+    "headline": "Council asked to close the rest of the meeting to the public",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to close the meeting to the public under section 90 of the Community Charter, the provincial law that sets out when councils may meet in private. The reasons listed include personal information about City staff or appointees, labour or employee relations, land deals where disclosure could harm the City, early-stage talks about providing a municipal service, preparing the annual report, and confidential negotiations with other governments or First Nations."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "This special meeting exists mainly so Council can close its doors. The most notable item is the recommendation to exclude the public. After that, Council is set to discuss four confidential items in private. Their titles mention selling or disposing of City land, proposed new or changed municipal services, negotiations with other governments, and staff matters. The agenda gives no details about any of them.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": null
 }

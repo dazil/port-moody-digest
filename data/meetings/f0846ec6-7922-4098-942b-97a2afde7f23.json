@@ -205,5 +205,119 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T17:17:01+00:00",
+  "input_hash": "d51956b6c072bf2a",
+  "items": {
+   "1": {
+    "evidence": [
+     "view the meeting in the Parkview Room, 2nd Floor, City Hall, 100 Newport Drive, Port Moody."
+    ],
+    "headline": "Finance Committee meeting opens",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is the formal start of the meeting. You can watch the livestream, join the webinar, or attend in person in the Parkview Room, 2nd Floor, City Hall, 100 Newport Drive, Port Moody."
+   },
+   "10": {
+    "evidence": [
+     "be referred to the Council Standing Committee meeting of February 17, 2026, for ratification."
+    ],
+    "headline": "Committee decisions sent to Council committee for confirmation",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to refer the recommendations it approves at this meeting to the Council Standing Committee meeting on February 17, 2026 for ratification, meaning formal confirmation."
+   },
+   "12": {
+    "evidence": [
+     "regarding Contract Awards over $200,000 – November 1, 2025, to January 31, 2026, be received for information."
+    ],
+    "headline": "Report on City contracts over $200,000 awarded recently",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to receive for information a memo listing contracts over $200,000 that the City awarded between November 1, 2025 and January 31, 2026. \"Receive for information\" means taking note of the memo; no decision is requested."
+   },
+   "13": {
+    "evidence": [
+     "THAT funding of up to $14,250 be allocated from the Pay Parking Reserve for the 2026 Shoreline Shuttle"
+    ],
+    "headline": "Up to $14,250 from parking reserve for 2026 Shoreline Shuttle",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to allocate up to $14,250 from the Pay Parking Reserve, a fund built from parking revenue, to pay for the 2026 Shoreline Shuttle. The recommendation comes from the Engineering and Operations Department."
+   },
+   "14": {
+    "evidence": [
+     "a due date of July 2, 2026, with a 5% penalty; and",
+     "a second 5% penalty for all payments received after September 15, 2026; and"
+    ],
+    "headline": "2026 property taxes due July 2, with late penalties proposed",
+    "importance": "high",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to direct staff to bring forward a tax collection bylaw alongside the 2026 tax rates bylaw. It would set a July 2, 2026 due date with a 5% penalty, and add a second 5% penalty for payments received after September 15, 2026. The penalty on the Home Owner Grant portion of unpaid taxes would be waived if the homeowner applies to the Province by September 15, 2026."
+   },
+   "15": {
+    "evidence": [
+     "regarding 2025 Capital Projects Progress Report be received for information."
+    ],
+    "headline": "Progress update on the City's 2025 capital projects",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to receive for information a report and presentation from the Financial Services Division on how the City's 2025 capital projects are progressing. Capital projects are spending on long-lasting assets."
+   },
+   "16": {
+    "evidence": [
+     "AND THAT the policy be updated to reflect Council’s desire to see the Class 2 Utility rate set at the maximum allowable amount of $40.00 per $1,000 of assessed value or 3.26 the Class 6 rate;",
+     "AND THAT the policy be updated to reflect Council’s desire to see the Class 8 (recreation) rate set to match the Class 1 (residential) rate."
+    ],
+    "headline": "Tax policy update for utility and recreation property rates",
+    "importance": "high",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to receive a report on the City's 2026 revenue policies. It is also asked to update the policy so the Class 2 Utility tax rate is set at the maximum allowed, described as \"$40.00 per $1,000 of assessed value or 3.26 the Class 6 rate\". A further update would set the Class 8 (recreation) rate to match the Class 1 (residential) rate."
+   },
+   "3": {
+    "evidence": [
+     "THAT the agenda of the February 17, 2026, Finance Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is a routine step. The Committee is asked to adopt (formally accept) the agenda for the February 17, 2026 meeting as it was sent out."
+   },
+   "5": {
+    "evidence": [
+     "THAT the minutes of the Finance Committee meeting of January 20, 2026, be adopted."
+    ],
+    "headline": "Committee asked to adopt minutes from January meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt (formally accept as the official record) the minutes of its January 20, 2026 meeting."
+   },
+   "6": {
+    "evidence": [
+     "4.1 – Contract Awards over $200,000 – November 1, 2025, to January 31, 2026;",
+     "request that an item be removed from the Consent Agenda and placed in section 5 for debate or discussion"
+    ],
+    "headline": "Three routine items grouped for a single vote",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The consent agenda lets the Committee deal with several items in one vote. The recommendation asks that the recommendations on three items be approved together: contract awards over $200,000, funding for the Shoreline Shuttle Project, and the 2026 tax collection scheme. Before the vote, any member can ask to pull an item out for separate discussion."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "The items most likely to matter to residents at this February 17, 2026 Finance Committee meeting are about property taxes. One asks staff to bring forward a bylaw setting a July 2, 2026 tax due date, with penalties for late payment. Another would update the City's revenue policy on tax rates for utility and recreation properties. The Committee is also asked to put up to $14,250 from the Pay Parking Reserve toward the 2026 Shoreline Shuttle.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": "Encoder_CSC_2026-02-17-06-59.mp4"
 }

@@ -88,5 +88,67 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T17:17:01+00:00",
+  "input_hash": "ee5d33cae99e406f",
+  "items": {
+   "1": {
+    "evidence": [
+     "Members of the public are welcome to join the open portion of the meeting; however, after Council passes a Resolution to Exclude the Public, the remainder of the meeting will be closed."
+    ],
+    "headline": "Meeting opens; public can attend only the first part",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting is called to order. Members of the public may attend the open portion. The rest of the meeting will be closed once Council passes a resolution to exclude the public."
+   },
+   "15": {
+    "evidence": [
+     "THAT the Executive Support Advisor be designated as the Recording Secretary"
+    ],
+    "headline": "Staff member proposed to take minutes for February 6 sessions",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to designate the Executive Support Advisor as Recording Secretary, the person who takes the minutes, for the February 6, 2026 portion of the Special Council (to Close) and Closed Council meetings."
+   },
+   "2": {
+    "evidence": [
+     "and extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Territorial land acknowledgement",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting opens by acknowledging that the City carries out its business on the ancestral and unceded homelands of several First Nations and Indigenous Peoples, including the Kwikwetlem, Tsleil-Waututh, Musqueam, Squamish, Katzie, Kwantlen, Qayqayt and Sto:lo."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the Special Council (to Close) meeting of Friday, February 6 and Saturday, February 7, 2026, be adopted as circulated."
+    ],
+    "headline": "Council asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt (formally accept) the agenda for the Special Council (to Close) meeting of Friday, February 6 and Saturday, February 7, 2026, as circulated."
+   },
+   "5": {
+    "evidence": [
+     "90(1)(e) – the acquisition, disposition, or expropriation of land or improvements, if the council considers that disclosure could reasonably be expected to harm the interests of the municipality;",
+     "90(1)(k) – negotiations and related discussions respecting the proposed provision of a municipal service that are at their preliminary stages"
+    ],
+    "headline": "Council asked to close meeting to discuss land, legal advice, negotiations",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to close the rest of the meeting to the public under section 90 of the Community Charter, the provincial law that sets out when councils may meet privately. The reasons listed include land acquisition, disposition (sale or transfer) or expropriation; legal advice protected by solicitor-client privilege; early-stage negotiations about providing a municipal service; preparing the annual municipal report; and confidential information about negotiations involving a First Nation or a prescribed Indigenous entity. The agenda does not describe the specific matters."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "This short special meeting deals mostly with procedure before Council closes it to the public. The item most likely to matter to residents is the Resolution to Exclude the Public. It lists the general topics Council would discuss in private: land acquisition or sale, legal advice, early negotiations about providing a municipal service, the annual report, and confidential negotiations involving a First Nation or Indigenous entity.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": null
 }

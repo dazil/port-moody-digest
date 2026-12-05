@@ -218,5 +218,115 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T17:17:01+00:00",
+  "input_hash": "3255d218f4cf9a58",
+  "items": {
+   "1": {
+    "evidence": [
+     "view the meeting in the Parkview Room, 2nd Floor, City Hall, 100 Newport Drive, Port Moody."
+    ],
+    "headline": "Committee meeting opens; watch online or attend at City Hall",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is the formal start of the meeting. Residents can watch the livestream, join the webinar, or attend in person in the Parkview Room on the 2nd floor of City Hall, 100 Newport Drive."
+   },
+   "11": {
+    "evidence": [
+     "Housing and Transportation Cost Burden Study: 2025 Update",
+     "THAT the presentation from Metro Vancouver staff regarding Housing and Transportation Cost Burden Study be received for information and the presenters thanked for their presentation."
+    ],
+    "headline": "Metro Vancouver presents study on combined housing and transportation costs",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "A senior planner from Metro Vancouver is scheduled to present the 2025 update of the Housing and Transportation Cost Burden Study. The committee is asked to receive the presentation for information, which means taking note of it without making a decision, and to thank the presenters."
+   },
+   "12": {
+    "evidence": [
+     "Metro Vancouver Affordable Housing Gap Analysis",
+     "THAT the presentation from Metro Vancouver staff regarding Affordable Housing Gap Analysis be received for information and the presenters thanked for their presentation."
+    ],
+    "headline": "Metro Vancouver presents analysis of regional affordable housing gaps",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "A senior planner from Metro Vancouver is scheduled to present the Metro Vancouver Affordable Housing Gap Analysis. The committee is asked to receive the presentation for information (take note of it without making a decision) and to thank the presenters."
+   },
+   "13": {
+    "evidence": [
+     "Consultation on Proposed Metro 2050 Amendment Options in Response to South of the Fraser Mayors",
+     "be received for information and the presenters thanked for their presentation."
+    ],
+    "headline": "Metro Vancouver consults on possible change to Metro 2050 regional plan",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Metro Vancouver staff are scheduled to present options for amending Metro 2050, the regional growth plan, in response to a request from the South of the Fraser mayors. A City memo on the topic is also included. The committee is asked to receive the memo and presentation for information (take note of them without making a decision) and to thank the presenters."
+   },
+   "14": {
+    "evidence": [
+     "THAT Council endorse the update to Chapter 6: Family- and Age-Friendly Homes in the Social Well-being Design Guidelines",
+     "Sustainability Report Card: Multi-Family Projects."
+    ],
+    "headline": "Council asked to endorse updated family- and age-friendly housing guidelines",
+    "importance": "high",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: cards"
+    ],
+    "summary": "Council is asked to endorse an update to Chapter 6, Family- and Age-Friendly Homes, in the City's Social Well-being Design Guidelines. To endorse means to formally support. The recommendation would also direct staff to update the related worksheets and the Sustainability Report Cards for mixed-use and multi-family projects to match."
+   },
+   "15": {
+    "evidence": [
+     "THAT staff be directed to bring the draft Tree Protection Bylaw and related amendments to the Fees Bylaw and the Municipal Ticket Information Authorization Bylaw to the February 24, 2026, Regular Council meeting for consideration of first, second, and third readings"
+    ],
+    "headline": "New Tree Protection Bylaw could go to Council February 24",
+    "importance": "high",
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv",
+     "outcome word not in source: adopt"
+    ],
+    "summary": "The committee is asked to direct staff to bring a draft Tree Protection Bylaw to the February 24, 2026 Regular Council meeting. Related changes to the Fees Bylaw and the Municipal Ticket Information Authorization Bylaw would go with it. At that meeting Council would consider first, second and third readings, which are early approval steps for a bylaw before final adoption."
+   },
+   "3": {
+    "evidence": [
+     "THAT the agenda of the February 17, 2026, City Initiatives and Planning Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is a routine step. The committee is asked to adopt (formally accept) the agenda for the February 17, 2026 meeting as it was circulated."
+   },
+   "5": {
+    "evidence": [
+     "THAT the minutes of the City Initiatives and Planning Committee meeting of October 21, 2025, be adopted."
+    ],
+    "headline": "Committee asked to adopt minutes from October 2025 meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is a routine step. The committee is asked to adopt the minutes of its October 21, 2025 meeting, which makes them the official record of that meeting."
+   },
+   "8": {
+    "evidence": [
+     "be referred to the Council Standing Committee meeting of February 17, 2026, for ratification."
+    ],
+    "headline": "Committee recommendations to be referred for ratification",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is a routine step. The recommendations from this meeting would be referred to the Council Standing Committee meeting of February 17, 2026, for ratification, which means formal confirmation."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "The items most likely to matter to residents are the Tree Protection Bylaw update and the proposed update to the family- and age-friendly homes chapter of the City's Social Well-being Design Guidelines. On trees, the committee is asked to have staff bring a draft bylaw and related fee and ticketing changes to Council on February 24, 2026. On housing, Council is asked to endorse guidelines for family- and age-friendly homes. The committee will also hear three Metro Vancouver presentations: one on housing and transportation costs, one on gaps in affordable housing, and one on a proposed change to the regional growth plan, Metro 2050.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": "Encoder_CSC_2026-02-17-06-59.mp4"
 }

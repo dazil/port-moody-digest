@@ -1,4 +1,67 @@
 {
+ "decisions": {
+  "generated_at": "2026-12-05T17:17:01+00:00",
+  "input_hash": "3c66909cee0a12a0",
+  "items": {
+   "16": {
+    "decision": "Councillor Callan Morrison brought a motion asking for a policy on podium heights. A podium is the lower base section of a taller building. Council referred the matter to the City Manager, asking staff to report back on a policy and criteria for podium heights in TOA areas along the St. Johns Street corridor.",
+    "evidence": [
+     "Council referred to the City Manager for a staff report back on a policy and criteria surrounding podium heights in TOA areas along the St. Johns Street corridor."
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "29": {
+    "decision": "The Village of Anmore asked Port Moody for comments on its draft updates to its OCP (Official Community Plan, a municipality's long-term plan for land use and growth). Council directed staff to send Anmore a letter with comments on the draft.",
+    "evidence": [
+     "Council directed staff to send a letter to the Village of Anmore with comments on Anmore’s draft OCP updates."
+    ],
+    "ok": false,
+    "rejected_for": [
+     "name not in source: community",
+     "name not in source: official",
+     "name not in source: plan"
+    ]
+   },
+   "30": {
+    "decision": "Council approved this year's work plans for four civic committees: Climate Action, Parks and Environment, Seniors Focus, and Transportation.",
+    "evidence": [
+     "Council approved this year's work plans for the following civic committees:"
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "34": {
+    "decision": "Council approved a change to the development permit for Phase A of the Coronation Park project in the Inlet District, by Wesgroup Properties. The change lets the planned office building in Phase A become a residential building, as the zoning allows, and makes minor changes to the foundation, the parkade (parking garage) plans and the rooftop mechanical areas.",
+    "evidence": [
+     "Council approved an amended development permit to allow the conversion of the office building in Phase A to a residential building in accordance with the zoning",
+     "to allow minor changes to the foundation, parkade plans, and rooftop mechanical areas"
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "35": {
+    "decision": "For 60 Williams Street and 3006-3022 Spring Street (PCI Developments), Council approved changes to the City's community plan and zoning rules, a development agreement, and an overall development permit. Together these allow a high-density mixed-use project in the Moody Centre Transit-Oriented Development (TOD) area. Council also directed staff to provide a timeline for creating the Moody Centre TOD Framework.",
+    "evidence": [
+     "Council approved the bylaw amendments, the development agreement, and the overarching development permit to facilitate the development of a high-density mixed-use development in the Moody Centre Transit-Oriented Development (TOD) area.",
+     "Council also directed staff to provide a timeline for the creation of the Moody Centre TOD Framework."
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "6": {
+    "decision": "As part of the Art at Council series, a painter showed Council an untitled watercolour. The artist describes the work as exploring \"underwater\" as an inner state rather than a real place, as a way of showing how emotions and memories are carried with us without always being visible.",
+    "evidence": [
+     "shared her untitled watercolour painting",
+     "This work explores the idea of “underwater” not as a physical place, but as an internal state."
+    ],
+    "ok": true,
+    "rejected_for": []
+   }
+  },
+  "model": "claude-opus-5-5",
+  "prompt_version": "2"
+ },
  "highlights": {
   "16": {
    "title": "Request for Podium Heights Policy and Criteria in TOA Areas, and the St. Johns Street Corridor – Motion Served by Councillor Callan Morrison"
@@ -522,5 +585,245 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T17:17:01+00:00",
+  "input_hash": "daa95094d24f0a96",
+  "items": {
+   "1": {
+    "evidence": [
+     "This meeting is open to the public for in-person attendance in Council Chambers at"
+    ],
+    "headline": "Meeting opens; public can attend in person or watch online",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is the formal start of the meeting. The public can attend in person in Council Chambers at 100 Newport Drive, Port Moody, or follow along by livestream or webinar."
+   },
+   "10": {
+    "evidence": [
+     "THAT the minutes of the following meetings be adopted:"
+    ],
+    "headline": "Council to adopt minutes of three earlier meetings",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt the minutes, the official record, of three January 2026 meetings: Special Council (to Close) on January 27, Regular Council on January 27, and Special Council (to Close) on January 29."
+   },
+   "11": {
+    "evidence": [
+     "Note: Council may adopt in one motion all recommendations appearing on the Consent Agenda"
+    ],
+    "headline": "Seven routine items grouped for a single vote",
+    "importance": "low",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: community",
+     "name not in source: official"
+    ],
+    "summary": "The consent agenda groups seven items so Council can deal with them all in one motion. They are comments on Anmore's draft Official Community Plan, four committee work plans, a development permit amendment for Coronation Park Phase A, and a letter of support for PoMoArts. Any councillor can ask before the vote to pull an item out for separate debate."
+   },
+   "16": {
+    "evidence": [
+     "THAT staff report back on a policy and criteria surrounding podium heights (including low rise buildings connected to towers) in TOA areas and along the St. Johns Street corridor."
+    ],
+    "headline": "Motion seeks rules on podium heights near transit and St. Johns",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Councillor Callan Morrison's motion asks staff to report back on a policy and criteria for podium heights, including low-rise buildings connected to towers, in TOA areas and along the St. Johns Street corridor. Council has three options: receive the motion for information, refer it to staff for a response, or refer it to the City Manager for possible inclusion in the Strategic Priorities Intake process."
+   },
+   "2": {
+    "evidence": [
+     "extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Territorial land acknowledgement",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council acknowledges that the City does its business on the ancestral and unceded homelands of several First Nations, including the Kwikwetlem, Tsleil-Waututh, Musqueam, Squamish, Katzie, Kwantlen, Qayqayt and Sto:lo Peoples."
+   },
+   "23": {
+    "evidence": [
+     "Youth Focus Committee – October 8, 2025"
+    ],
+    "headline": "Minutes from five City committees included for information",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The agenda includes the minutes of five City advisory committees: Youth Focus (October 8, 2025), Seniors Focus (November 6, 2025), IDEA (November 10, 2025), Transportation (November 19, 2025) and Climate Action (November 24, 2025)."
+   },
+   "24": {
+    "evidence": [
+     "May 17, 2026 – World NF Awareness Day – Blue and Green"
+    ],
+    "headline": "Lighting for World NF Awareness Day on May 17",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The agenda notes that a lighting request has been added to the City's lighting schedule: May 17, 2026, for World NF Awareness Day, in blue and green."
+   },
+   "26": {
+    "evidence": [
+     "AND THAT the project budget be increased to $13,050,000 with additional funding of $1,300,000 from the DCC Parks Reserve Fund and $750,000 from the Rotary Sponsorship Agreement."
+    ],
+    "headline": "Inlet Park Fieldhouse budget increase made public",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The agenda makes public a resolution from a July 22, 2025, closed Council meeting. It directed staff to move the Inlet Park Fieldhouse Project to the tender phase, where contractors are invited to bid. It also raised the project budget to $13,050,000, with additional funding of $1,300,000 from the DCC Parks Reserve Fund and $750,000 from the Rotary Sponsorship Agreement."
+   },
+   "27": {
+    "evidence": [
+     "Please go to the Council Meetings page for information on how to participate."
+    ],
+    "headline": "Second public input period",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "There is a second chance near the end of the meeting for members of the public to address Council. Details on how to take part are on the City's Council Meetings page."
+   },
+   "29": {
+    "evidence": [
+     "AND THAT a letter be provided to the Village of Anmore with comments on Anmore’s draft OCP updates"
+    ],
+    "headline": "Port Moody to comment on Anmore's draft community plan updates",
+    "importance": "medium",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: official"
+    ],
+    "summary": "Anmore has asked Port Moody to comment on updates to Anmore's draft Official Community Plan (OCP), the long-range plan that guides land use. Council is asked to receive a Policy Planning Division report on the request for information, and to send Anmore a letter with the comments set out in that report."
+   },
+   "30": {
+    "evidence": [
+     "THAT the 2026 Climate Action Committee Work Plan be approved"
+    ],
+    "headline": "Climate Action Committee's 2026 work plan",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to approve the Climate Action Committee's 2026 work plan as recommended in a staff report. The agenda does not list what is in the plan."
+   },
+   "31": {
+    "evidence": [
+     "THAT the 2026 Parks and Environment Committee Work Plan be approved"
+    ],
+    "headline": "Parks and Environment Committee's 2026 work plan",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to approve the Parks and Environment Committee's 2026 work plan as recommended in a report from the Recreation Services Division. The agenda does not list what is in the plan."
+   },
+   "32": {
+    "evidence": [
+     "THAT the 2026 Seniors Focus Committee Work Plan be approved"
+    ],
+    "headline": "Seniors Focus Committee's 2026 work plan",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to approve the Seniors Focus Committee's 2026 work plan as recommended in a report from the Recreation Services Division. The agenda does not list what is in the plan."
+   },
+   "33": {
+    "evidence": [
+     "THAT the 2026 Transportation Committee Work Plan be approved"
+    ],
+    "headline": "Transportation Committee's 2026 work plan",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to approve the Transportation Committee's 2026 work plan as recommended in an engineering report. The agenda does not list what is in the plan."
+   },
+   "34": {
+    "evidence": [
+     "THAT Development Permit No. DP000086 be approved for issuance",
+     "Attachment 4 - Previously Approved Development Permit No. DP000062.pdf"
+    ],
+    "headline": "Amended development permit for Coronation Park Phase A",
+    "importance": "high",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: properties'"
+    ],
+    "summary": "Council is asked to approve issuing Development Permit No. DP000086, an amendment for Phase A of Wesgroup Properties' Coronation Park (Inlet District) project, and to authorize the Mayor and Corporate Officer to sign the legal documents needed. The attachments include architectural and landscape drawings and the earlier permit, DP000062. The agenda does not say what the amendment changes."
+   },
+   "35": {
+    "evidence": [
+     "AND THAT City of Port Moody Zoning Bylaw, 2018, No. 2937, Amendment Bylaw No. 100, 2024, No. 3477 (60 Williams Street and 3006-3022 Spring Street) (CD93 and P1) be now adopted;",
+     "AND THAT Development Permit No. DP000090 be authorized for issuance;"
+    ],
+    "headline": "Final approval step for Williams and Spring Street development bylaws",
+    "importance": "high",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: developments'"
+    ],
+    "summary": "Council is asked to adopt, the final step that makes a bylaw take effect, two bylaws for PCI Developments' project at 60 Williams Street and 3006-3022 Spring Street. One amends the Official Community Plan (the City's long-range land-use plan) and the other rezones the site (CD93 and P1). Council is also asked to authorize issuing overarching Development Permit No. DP000090 and to let the Mayor and Corporate Officer sign the Development Agreement and other legal documents."
+   },
+   "36": {
+    "evidence": [
+     "be referred to staff to bring a report back."
+    ],
+    "headline": "Seniors Focus Committee recommendation on hybrid meetings",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Seniors Focus Committee has sent Council a recommendation about hybrid meetings, meaning meetings people can join in person or online. Council's options are to receive it for information, refer it to staff for a report back, or take some other action. The agenda does not give the details of the recommendation."
+   },
+   "38": {
+    "evidence": [
+     "THAT Council receive the request for a letter of support for information.",
+     "THAT the Mayor be authorized to sign the letter of support"
+    ],
+    "headline": "Possible letter supporting PoMoArts' visitor centre for 2026-2029",
+    "importance": "medium",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: pomoarts'"
+    ],
+    "summary": "The Port Moody Arts Centre Society (PoMoArts) has asked for a letter of support for its Visitor Centre for 2026-2029. Council has two options: receive the request for information, or authorize the Mayor to sign the draft letter of support."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the Regular Council meeting of February 10, 2026, be adopted as circulated."
+    ],
+    "headline": "Council to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt the agenda for this meeting as circulated. This is a routine step that confirms what the meeting will cover."
+   },
+   "6": {
+    "evidence": [
+     "Verbal Report: Councillor Kyla Knowles, Chair, Arts, Culture, and Heritage Committee"
+    ],
+    "headline": "Art at Council: spoken update from arts committee chair",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Councillor Kyla Knowles, Chair of the Arts, Culture, and Heritage Committee, is scheduled to give a spoken (verbal) report. The agenda does not describe what it will cover."
+   },
+   "8": {
+    "evidence": [
+     "Members of the public wishing to address Council during the Public Input period will be allowed two minutes to speak.",
+     "THAT Written Public Input submissions provided in the on-table package dated February 10, 2026, be received for information."
+    ],
+    "headline": "Public input: residents can speak or send written comments",
+    "importance": "low",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: on-table'"
+    ],
+    "summary": "Members of the public can speak to Council for two minutes each. Council is also asked to receive, for information, the written public input in the on-table package dated February 10, 2026. 'On-table' means the submissions are handed to Council at the meeting."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "The item most likely to matter to residents is final adoption of the bylaws for PCI Developments' project at 60 Williams Street and 3006-3022 Spring Street. These bylaws would change the Official Community Plan and the zoning for the site. Council is also asked to approve issuing an amended development permit for Phase A of Wesgroup's Coronation Park (Inlet District) project, and to decide what to do with a councillor's motion asking for a policy on podium heights in TOA areas and along St. Johns Street. Separately, the agenda makes public a July 2025 closed-meeting decision that raised the Inlet Park Fieldhouse budget to $13,050,000.",
+  "overview_ok": false,
+  "overview_rejected_for": [
+   "name not in source: developments'"
+  ],
+  "prompt_version": "2"
+ },
  "video_file": "Council_2026-02-10-09-58.mp4"
 }

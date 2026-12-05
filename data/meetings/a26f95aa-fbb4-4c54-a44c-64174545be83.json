@@ -127,5 +127,67 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T17:17:01+00:00",
+  "input_hash": "11c613f082b789a4",
+  "items": {
+   "1": {
+    "evidence": [
+     "You can view this meeting in the Brovold Room, City Hall, Third Floor,",
+     "100 Newport Drive, Port Moody."
+    ],
+    "headline": "Meeting opens, with in-person and Zoom options",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is the formal start of the meeting. The public can watch in the Brovold Room on the third floor of City Hall at 100 Newport Drive, or sign up to join as a Zoom Video Webinar participant."
+   },
+   "12": {
+    "evidence": [
+     "Verbal Report: Chair, Mayor's Youth Summit Working Group, and Recreation Coordinator"
+    ],
+    "headline": "Spoken update on the Mayor's Youth Summit",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The committee is scheduled to hear a spoken report on the Mayor's Youth Summit. It will come from the chair of the Mayor's Youth Summit Working Group and a Recreation Coordinator. The agenda does not describe what the update will cover."
+   },
+   "2": {
+    "evidence": [
+     "and extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Land acknowledgement recognizing local First Nations",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting includes a statement recognizing that the City of Port Moody does its business on the ancestral and unceded homelands of several First Nations. Unceded means the land was never given up by treaty. The statement also thanks these Nations for the chance to work on this territory."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the February 11, 2026, Youth Focus Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The committee is asked to adopt the agenda for its February 11, 2026, meeting as circulated. Adopting the agenda is a routine step that confirms the list of items to be discussed."
+   },
+   "6": {
+    "evidence": [
+     "THAT the minutes of the Youth Focus Committee meeting held on January 14, 2026, be adopted."
+    ],
+    "headline": "Committee asked to adopt January 14 meeting minutes",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The committee is asked to adopt the minutes of its January 14, 2026, meeting. Adopting minutes means accepting them as the official record of that earlier meeting."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "This is a short agenda for the Youth Focus Committee, an advisory committee of the City, not a full Council meeting. The main item for residents is a spoken update on the Mayor's Youth Summit. The other items are routine meeting steps. Nothing on this agenda would directly change what residents pay, what can be built or what services they get.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": null
 }

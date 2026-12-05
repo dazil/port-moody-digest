@@ -122,5 +122,98 @@
    "video_start": 23067
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T17:17:01+00:00",
+  "input_hash": "e5a574613e3dd7a2",
+  "items": {
+   "1": {
+    "evidence": [
+     "Parkview Room, 2nd Floor, City Hall, 100 Newport Drive, Port Moody"
+    ],
+    "headline": "Meeting opens; residents can watch online or attend at City Hall",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is the formal start of the meeting. Residents can watch the livestream, join the webinar or attend in person in the Parkview Room at City Hall, 100 Newport Drive."
+   },
+   "11": {
+    "evidence": [
+     "THAT the recommendations approved at the City Initiatives and Planning Committee, Finance Committee, Strategic Priorities Committee, and Governance and Legislation Committee meetings of February 17, 2026, be ratified."
+    ],
+    "headline": "Council asked to ratify recommendations from four committees",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The committee is asked to ratify, meaning formally confirm, the recommendations from the four committee meetings held on February 17, 2026. Those were the City Initiatives and Planning, Finance, Strategic Priorities, and Governance and Legislation committees."
+   },
+   "2": {
+    "evidence": [
+     "extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Acknowledgement of First Nations territory",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting opens by acknowledging that the City does its business on the ancestral and unceded homelands of several First Nations Peoples, including the Kwikwetlem, Tsleil-Waututh, Musqueam, Squamish, Katzie, Kwantlen, Qayqayt and Sto:lo."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the February 17, 2026, Council Standing Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The committee is asked to adopt the agenda for the February 17, 2026 meeting as circulated. Adopting the agenda is a routine step that confirms the list of business for the meeting."
+   },
+   "5": {
+    "evidence": [
+     "will be allowed two minutes to speak.",
+     "THAT Written Public Input submissions provided in the on-table package dated February 17, 2026, be received for information."
+    ],
+    "headline": "Public input: two-minute talks and written submissions",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Members of the public may speak to Council for two minutes each, and are expected to follow the City's conduct policies. The committee is also asked to receive for information the written public submissions in the on-table package dated February 17, 2026. That means formally accepting them for the record without taking any action on them."
+   },
+   "7": {
+    "evidence": [
+     "Recommendation: THAT the minutes of the Council Standing Committee meeting of"
+    ],
+    "headline": "Committee asked to adopt January 20, 2026 meeting minutes",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The committee is asked to adopt the minutes of its January 20, 2026 meeting. Adopting minutes confirms them as the official record of that meeting."
+   },
+   "8": {
+    "evidence": [
+     "2026 Alternative Municipal Tax Collection Scheme;",
+     "Tree Protection Bylaw Update."
+    ],
+    "headline": "Break for committee meetings on trees, taxes, housing and recreation",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting is scheduled to break so that four committees can meet: City Initiatives and Planning, Finance, Strategic Priorities, and Governance and Legislation. Their listed topics include Metro Vancouver housing presentations, a Tree Protection Bylaw Update, the 2026 Alternative Municipal Tax Collection Scheme, a 2026 Revenue Policy Disclosure, the funding source for the Shoreline Shuttle Project, a Recreation Facilities Study and a Corporate Policy Review Project. The full details of each topic are on those committees' own agendas."
+   },
+   "9": {
+    "evidence": [
+     "reconvene following the Governance and Legislation Committee meeting"
+    ],
+    "headline": "Meeting resumes after the committee meetings",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Council Standing Committee is scheduled to reconvene after the Governance and Legislation Committee meeting to deal with the rest of its agenda."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "This February 17, 2026 Council Standing Committee agenda is mostly procedural. The main business happens in four separate committee meetings held during a break in this one. The agenda lists the topics they will take up, and several could matter to residents: a Tree Protection Bylaw Update, the 2026 Alternative Municipal Tax Collection Scheme, a 2026 Revenue Policy Disclosure, the funding source for the Shoreline Shuttle Project and a Recreation Facilities Study. At the end of the meeting, Council is asked to ratify, meaning formally confirm, the recommendations from those committee meetings.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": "Encoder_CSC_2026-02-17-06-59.mp4"
 }

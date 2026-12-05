@@ -141,5 +141,79 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T17:17:01+00:00",
+  "input_hash": "d8817266fc647b65",
+  "items": {
+   "1": {
+    "evidence": [
+     "You can view this meeting in the Brovold Room, City Hall, Third Floor,",
+     "You can register as a Zoom Video Webinar participant at this link."
+    ],
+    "headline": "Meeting opens, with in-person and Zoom viewing options",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is the formal start of the meeting. Residents can watch in the Brovold Room, City Hall, Third Floor, 100 Newport Drive, Port Moody, or register to join as a Zoom Video Webinar participant."
+   },
+   "13": {
+    "evidence": [
+     "Presentation: Director of Environment and Parks",
+     "Item 6.1 - People Dogs and Public Spaces Strategy.pdf"
+    ],
+    "headline": "Staff presentation on a strategy for dogs in public spaces",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Director of Environment and Parks is scheduled to give a presentation on a Dog Management Strategy. The attached document is titled \"People Dogs and Public Spaces Strategy\", but the agenda does not describe what it contains."
+   },
+   "14": {
+    "evidence": [
+     "Recreation Leisure Access Review",
+     "Presentation to be distributed on-table."
+    ],
+    "headline": "Staff presentation on a review of recreation leisure access",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Manager of Recreation is scheduled to give a presentation on a Recreation Leisure Access Review. The presentation will be handed out at the meeting, and the agenda gives no details about what it covers."
+   },
+   "2": {
+    "evidence": [
+     "extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Acknowledgement of the First Nations whose lands the City is on",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting includes a statement recognizing that the City does its business on the ancestral and unceded homelands of several First Nations, including the Kwikwetlem, Tsleil-Waututh, Musqueam, Squamish, Katzie, Kwantlen, Qayqayt and Sto:lo Peoples."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the April 8, 2026, Parks and Environment Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt the agenda for its April 8, 2026 meeting as circulated. This is a routine step that confirms the list of items it will cover."
+   },
+   "6": {
+    "evidence": [
+     "THAT the minutes of the Parks and Environment Committee meeting held on March 11, 2026, be adopted."
+    ],
+    "headline": "Committee asked to adopt minutes of its March 11 meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt the minutes of its March 11, 2026 meeting. Adopting minutes confirms them as the official record of that meeting."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "The main items on this Parks and Environment Committee agenda for April 8, 2026 are two staff presentations. One is on a Dog Management Strategy, with an attached document titled \"People Dogs and Public Spaces Strategy\". The other is a Recreation Leisure Access Review. The rest of the agenda is routine business.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": null
 }

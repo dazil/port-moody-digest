@@ -175,5 +175,89 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T17:17:01+00:00",
+  "input_hash": "7c28c6a3da3e3770",
+  "items": {
+   "1": {
+    "evidence": [
+     "You can view this meeting in the Brovold Room, City Hall, Third Floor,",
+     "100 Newport Drive, Port Moody."
+    ],
+    "headline": "Meeting opens, with in-person and Zoom viewing options",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This item formally opens the meeting. Residents can register to join as a Zoom Video Webinar participant or watch in person in the Brovold Room, City Hall, Third Floor, 100 Newport Drive, Port Moody."
+   },
+   "10": {
+    "evidence": [
+     "Workplan: Attached for information"
+    ],
+    "headline": "Staff updates and the Committee's 2026 work plan",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Staff are scheduled to give updates. The Committee's 2026 work plan is attached for information only."
+   },
+   "13": {
+    "evidence": [
+     "Dementia Friendly Communities ASBC workshop",
+     "Link: First Link Dementia Helpline"
+    ],
+    "headline": "Alzheimer Society BC presents on its Dementia Friendly Communities workshop",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Alzheimer Society BC is scheduled to give a presentation on its Dementia Friendly Communities workshop. The agenda also links to the First Link Dementia Helpline."
+   },
+   "18": {
+    "evidence": [
+     "THAT Council allocate up to $6,000 from the Committee Contingency fund to support Seniors Week, Seniors Try It, and the Intergenerational",
+     "Memo: Recreation Coordinator"
+    ],
+    "headline": "Committee considers asking Council for $6,000 for seniors events",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to recommend that Council allocate up to $6,000 from the Committee Contingency fund for Seniors Week, Seniors Try It, and an intergenerational \"TEDx\" event. This is only a recommendation to Council: Council would have to make the decision itself. The request is based on a memo from the Recreation Coordinator dated February 23, 2026."
+   },
+   "2": {
+    "evidence": [
+     "and extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Territorial land acknowledgement",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting is scheduled to begin by recognizing that the City carries out its business on the ancestral and unceded homelands of several First Nations, including the Kwikwetlem, Tsleil-Waututh, Musqueam, Squamish, Katzie, Kwantlen, Qayqayt and Sto:lo Peoples."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the March 5, 2026, Seniors Focus Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt the agenda for its March 5, 2026 meeting as circulated. Adopting the agenda is a routine step that confirms the list of items the meeting will cover."
+   },
+   "6": {
+    "evidence": [
+     "THAT the minutes of the Seniors Focus Committee meeting held on February 5, 2026, be adopted."
+    ],
+    "headline": "Committee asked to adopt February 5 meeting minutes",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt the minutes of its February 5, 2026 meeting. Adopting minutes is a routine step that accepts them as the official record of that meeting."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "This is an agenda for the City's Seniors Focus Committee, an advisory group, not a Council meeting. The item most likely to matter to residents is a proposal for the Committee to recommend that Council spend up to $6,000 from the Committee Contingency fund on Seniors Week, Seniors Try It, and an intergenerational \"TEDx\" event. The Committee is also scheduled to hear a presentation from the Alzheimer Society BC about its Dementia Friendly Communities workshop.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": null
 }

@@ -135,5 +135,66 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T17:17:01+00:00",
+  "input_hash": "78cda58b9dab18a9",
+  "items": {
+   "1": {
+    "evidence": [
+     "view the meeting in the Parkview Room, 2nd Floor, City Hall, 100 Newport Drive, Port Moody."
+    ],
+    "headline": "Finance Committee meeting opens; you can watch online or in person",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is the formal start of the meeting. People can watch the livestream, join the webinar, or attend in the Parkview Room, 2nd Floor, City Hall, 100 Newport Drive, Port Moody."
+   },
+   "10": {
+    "evidence": [
+     "be referred to the Council Standing Committee meeting of March 31, 2026, for ratification."
+    ],
+    "headline": "Committee recommendations to be sent on for formal confirmation",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to refer the recommendations from this meeting to the Council Standing Committee meeting of March 31, 2026, for ratification. Ratification means that committee formally confirms them."
+   },
+   "12": {
+    "evidence": [
+     "THAT the Pay Parking Reserve Guidelines be approved as an appendix to the Pay Parking Management policy"
+    ],
+    "headline": "New guidelines proposed for the City's pay parking reserve fund",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "A report from the Financial Services Division asks the Committee to approve Pay Parking Reserve Guidelines. These would be added as an appendix to the City's Pay Parking Management policy. A reserve is money the City sets aside for a particular purpose, and the agenda text does not say what the guidelines contain."
+   },
+   "3": {
+    "evidence": [
+     "THAT the agenda of the March 31, 2026, Finance Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt the agenda for its March 31, 2026 meeting as circulated. Adopting the agenda is a routine step that confirms the list of items to be discussed."
+   },
+   "5": {
+    "evidence": [
+     "THAT the minutes of the Finance Committee meeting of February 17, 2026, be adopted."
+    ],
+    "headline": "Committee asked to adopt minutes from February 17 meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt the minutes of its February 17, 2026 meeting. Adopting minutes is a routine step that accepts them as the official record of that meeting."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "The main item on this March 31, 2026 Finance Committee agenda is a staff report that asks the Committee to approve guidelines for the City's Pay Parking Reserve. A reserve is money the City sets aside for a particular purpose. The other items are routine: adopting the agenda and earlier minutes, and sending the Committee's recommendations to the Council Standing Committee to be ratified (formally confirmed).",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": "Encoder_CSC_2026-03-31-08-19.mp4"
 }

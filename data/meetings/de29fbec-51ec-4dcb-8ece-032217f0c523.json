@@ -195,5 +195,101 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T17:17:01+00:00",
+  "input_hash": "b712ceaef8963511",
+  "items": {
+   "1": {
+    "evidence": [
+     "view the meeting in the Parkview Room, 2nd Floor, City Hall, 100 Newport Drive, Port Moody"
+    ],
+    "headline": "Meeting opens; residents can watch online or in person",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is the formal start of the meeting. Residents can watch the livestream, join the webinar, or attend in person at City Hall."
+   },
+   "10": {
+    "evidence": [
+     "Encourage Townhouse Development - Strategic Priority Level 2 project,",
+     "AND THAT $5,000 be approved for the Grocery Store Policy Approach project, using the Development Process Reserve as a funding source"
+    ],
+    "headline": "New City projects proposed on townhouses, tenant protection and grocery stores",
+    "importance": "high",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The committee is asked to approve four projects for the City's Corporate Project Plan (its list of planned work), each at a recommended priority level: Encourage Townhouse Development, Tenant Protection Bylaw Update, and Affordable Housing Reserve Guidelines Update as Strategic Priority Level 2 projects, and Grocery Store Policy Approach as an Operational project. It is also asked to approve $5,000 for the grocery store project, paid from the Development Process Reserve."
+   },
+   "11": {
+    "evidence": [
+     "The partial closure of Knowle Street, on either a temporary or permanent basis, for uses such as for additional parking, community events such as the Farmer's Market, and/or outdoor recreation;",
+     "Reconfiguration of the existing recreation complex parking to better meet current demand"
+    ],
+    "headline": "Councillor's motion on using City land around the Rec Centre",
+    "importance": "medium",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: farmers"
+    ],
+    "summary": "Councillor Haven Lurbiecki has put forward a motion asking staff to look at whether Knowle Street could be partly closed, temporarily or permanently, for uses such as more parking, the Farmers Market or outdoor recreation. The motion also asks staff to look at reorganizing the recreation complex parking and to suggest other ways to make better use of City land near City Hall. The committee can receive it for information, refer it to staff for a response, or refer it to the City Manager for possible inclusion in the Strategic Priorities Intake process."
+   },
+   "12": {
+    "evidence": [
+     "AND THAT staff initiate an amendment to City of Port Moody Fees Bylaw, 2025, No. 3435 with the recommended on-season and off-season pay parking rates."
+    ],
+    "headline": "New pay parking rates proposed, including on-season and off-season prices",
+    "importance": "high",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The committee is asked to have staff proceed with a recommended pay parking fee structure described in a staff report, and to start an amendment (a change) to the City's Fees Bylaw, 2025, No. 3435 to add recommended on-season and off-season pay parking rates. The rates and locations are in attachments, and the agenda text does not list them."
+   },
+   "13": {
+    "evidence": [
+     "support to ready the Old Fire Hall site to support a new location for the Port Moody Farmers Market be endorsed",
+     "AND THAT $90,000 funding for this project be allocated from the New Initiatives Reserve Fund."
+    ],
+    "headline": "$90,000 proposed to prepare Old Fire Hall for Farmers Market",
+    "importance": "high",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The committee is asked to receive a staff report for information and to endorse (formally support) a project to prepare the Old Fire Hall site as a new location for the Port Moody Farmers Market. It is also asked to allocate $90,000 for the project from the New Initiatives Reserve Fund."
+   },
+   "3": {
+    "evidence": [
+     "THAT the agenda of the March 31, 2026, Strategic Priorities Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The committee is asked to adopt the agenda for the March 31, 2026 meeting as circulated. Adopting the agenda is a routine step that confirms the list of items to be discussed."
+   },
+   "5": {
+    "evidence": [
+     "THAT the minutes of the Strategic Priorities Committee meeting of February 17, 2026, be adopted."
+    ],
+    "headline": "Committee asked to adopt minutes from February 17 meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The committee is asked to adopt the minutes of its February 17, 2026 meeting. Adopting minutes is a routine step that confirms the official record of an earlier meeting."
+   },
+   "8": {
+    "evidence": [
+     "be referred to the Council Standing Committee meeting of March 31, 2026, for ratification."
+    ],
+    "headline": "Committee decisions to be sent to Council for ratification",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The committee is asked to send the recommendations it passes at this meeting to the Council Standing Committee meeting of March 31, 2026, for ratification. Ratification means formal confirmation. This is a routine procedural step."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "The items most likely to matter to residents are the 2026 pay parking update, which would change the City's fees bylaw to add recommended on-season and off-season parking rates, and a proposal to spend $90,000 to prepare the Old Fire Hall site as a new home for the Port Moody Farmers Market. The committee is also asked to approve housing-related projects for the City's work plan, including encouraging townhouse development and updating the tenant protection bylaw. It will also consider a councillor's motion on how to use City land around the Rec Centre, including a possible partial closure of Knowle Street.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": "Encoder_CSC_2026-03-31-08-19.mp4"
 }

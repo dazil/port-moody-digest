@@ -1,4 +1,68 @@
 {
+ "decisions": {
+  "generated_at": "2026-12-05T17:17:01+00:00",
+  "input_hash": "efa81b87cf6201a5",
+  "items": {
+   "18": {
+    "decision": "Council approved a request from the Elizabeth Fry Society of Greater Vancouver for commemorative lighting to mark Elizabeth Fry Week. The society is a non-profit, community-based organization that supports women, girls and children at risk, involved in or affected by the justice system.",
+    "evidence": [
+     "Council approved a lighting request from the Elizabeth Fry Society of Greater Vancouver in recognition of Elizabeth Fry Week."
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "29": {
+    "decision": "Council heard from the New Westminster & District Labour Council, which represents over 71,000 affiliated union members across the Lower Mainland. The group asked Council to hold a moment of silence at the April 28 Regular Council Meeting to mark the National Day of Mourning for Workers Killed and Injured on the Job. The entry does not say how Council responded.",
+    "evidence": [
+     "who represent over 71,000 affiliated union members across the Lower Mainland",
+     "requested that Council observe a moment of silence in Council Chambers at the April 28 Regular Council Meeting in recognition of the National Day of Mourning for Workers Killed and Injured on the Job"
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "33": {
+    "decision": "Council gave three readings to a rezoning bylaw for the Anthem project at 2914-2934 St. Johns Street, 85-87 Williams Street and 2911-2925 Spring Street in the Moody Centre TOD area. Three readings is an early approval step: the bylaw is not yet final until Council adopts it. The proposal is a purpose-built rental project with one 26-storey tower, one six-storey mixed-use low-rise building, and two storeys for commercial use and offices, plus a landscaped open space and walkway, open to the public, between St. Johns Street and Spring Street.",
+    "evidence": [
+     "Council gave three readings to a rezoning bylaw to facilitate the development of a high-density mixed-use development in the Moody Centre TOD area.",
+     "a purpose-built rental project including one 26-storey tower, one six-storey mixed-use low-rise building, and two storeys for commercial use and offices"
+    ],
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv",
+     "outcome word not in source: adopt"
+    ]
+   },
+   "34": {
+    "decision": "Council received a report and presentation from the City's contracted Arts and Business Specialist. It covered arts-and-business work that has been completed, is underway or is planned from August 2025 through October 2026. The goal of this work is to strengthen Port Moody's identity as City of the Arts.",
+    "evidence": [
+     "Council received a report and presentation from the contracted Arts and Business Specialist regarding the initiatives completed, underway, and planned from August 2025 through October 2026.",
+     "This work seeks to strengthen Port Moody’s identity as City of the Arts"
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "6": {
+    "decision": "As part of Art at Council, a ceramic artist showed Council a vase from a collection called Sand Dunes. The artist uses 3D printing to shape flowing, natural forms that still look handmade, and the vase's curves and earthy colours are meant to call to mind wind-swept desert dunes.",
+    "evidence": [
+     "The form of the vase captures the soft, flowing curves of wind-swept dunes, while the earthy colour palette reflects the warmth and natural tones of the desert.",
+     "uses 3D printing technology to sculpt organic forms that blend machine precision with a handmade character"
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "7": {
+    "decision": "Council heard a presentation from Inlet Theatre Music about the success of the first four years of its music series, which has featured Juno and Grammy Award winning artists. The group asked the City to keep supporting the series for two more years. The entry does not say whether Council made a decision on that request.",
+    "evidence": [
+     "Council heard from Inlet Theatre Music about the success of their first four years of their music series.",
+     "The delegation requested a two-year extension of support from the City."
+    ],
+    "ok": true,
+    "rejected_for": []
+   }
+  },
+  "model": "claude-opus-5-5",
+  "prompt_version": "2"
+ },
  "highlights": {
   "18": {
    "title": "Commemorative Lighting Request – Elizabeth Fry Society of Greater Vancouver"
@@ -524,5 +588,232 @@
    "video_start": 8282
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T17:17:01+00:00",
+  "input_hash": "50baa2cc808fa8f7",
+  "items": {
+   "1": {
+    "evidence": [
+     "This meeting is open to the public for in-person attendance in Council Chambers at"
+    ],
+    "headline": "Meeting opens; public can attend in person or online",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is the formal opening of the meeting. The public can attend in person in Council Chambers at 100 Newport Drive, Port Moody, or follow by livestream or webinar."
+   },
+   "10": {
+    "evidence": [
+     "THAT the minutes of the following meetings be adopted:"
+    ],
+    "headline": "Council asked to adopt minutes of four earlier meetings",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt the minutes (the official record) of the Special Council (to Close) meetings of February 24, March 10 and March 31, 2026, and the Regular Council meeting of March 10, 2026."
+   },
+   "11": {
+    "evidence": [
+     "Council may adopt in one motion all recommendations appearing on the Consent Agenda"
+    ],
+    "headline": "Three routine items grouped for a single vote",
+    "importance": "low",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: ubcm"
+    ],
+    "summary": "The consent agenda groups routine items so Council can deal with them in one vote. Here Council is asked to approve the recommendations on the Records Management Bylaw, a covenant discharge at 112 James Road, and the City's 2026 UBCM membership. Any councillor can ask to pull an item out for separate debate before the vote."
+   },
+   "18": {
+    "evidence": [
+     "THAT the commemorative lighting request be approved as requested and the City Hall theme lighting illuminated Blue on May 8, 2026, in recognition of Elizabeth Fry Week."
+    ],
+    "headline": "Request to light City Hall blue for Elizabeth Fry Week",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Elizabeth Fry Society of Greater Vancouver has asked for City Hall's theme lighting to be blue on May 8, 2026, for Elizabeth Fry Week. Under City policy, lighting requests that are not health-related need Council approval, so Council is asked to approve this one as requested."
+   },
+   "2": {
+    "evidence": [
+     "The City of Port Moody carries out our business on the ancestral and unceded homelands of the"
+    ],
+    "headline": "Territorial land acknowledgement",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council opens with a statement recognizing the First Nations on whose ancestral and unceded homelands the City carries out its business."
+   },
+   "23": {
+    "evidence": [
+     "Parks and Environment Committee – January 14, 2026",
+     "Library Board – February 19, 2026"
+    ],
+    "headline": "Minutes from five City committees and the Library Board",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Minutes are provided from the Parks and Environment, Seniors Focus, IDEA and Youth Focus Committees and the Library Board, from meetings held in January and February 2026."
+   },
+   "24": {
+    "evidence": [
+     "May 16, 2026 – International Celiac Disease Awareness Day – Green",
+     "September 13, 2026 – World Sepsis Day – Pink"
+    ],
+    "headline": "Two lighting requests added to the City's schedule",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This item lists lighting requests added to the City's lighting schedule: green on May 16, 2026, for International Celiac Disease Awareness Day, and pink on September 13, 2026, for World Sepsis Day."
+   },
+   "25": {
+    "evidence": [
+     "Metro Vancouver Board in Brief, dated February 27, 2026"
+    ],
+    "headline": "Metro Vancouver Board summaries for February and March",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Two Metro Vancouver Board in Brief summaries are provided for information, dated February 27, 2026, and March 27, 2026."
+   },
+   "26": {
+    "evidence": [
+     "Letter dated March 27, 2026, from Beedie Living re project viability impacts of proposed DCC and ACC rates",
+     "Letter dated March 30, 2026, from Edgar Development re proposed DCC increases"
+    ],
+    "headline": "Five developers send letters on draft DCC and ACC rates",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Letters from Beedie Living, Wesgroup, Edgar Development, HAVAN and AP Group about the City's draft or proposed DCC and ACC rates are provided for information. One letter is described as being about project viability impacts, and another about proposed DCC increases."
+   },
+   "27": {
+    "evidence": [
+     "Please go to the Council Meetings page for information on how to participate."
+    ],
+    "headline": "Second public input period",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "There is a second opportunity for members of the public to speak to Council. Details on how to take part are on the City's Council Meetings page."
+   },
+   "29": {
+    "evidence": [
+     "THAT Council observe one minute of silence in the Council Chambers at the beginning of the April 28, 2026, Regular Council meeting",
+     "The City of Port Moody already recognizes National Day of Mourning each year on April 28."
+    ],
+    "headline": "Proposed minute of silence for workers' Day of Mourning",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "A representative of the New Westminster & District Labour Council is scheduled to present. Council is asked to hold one minute of silence at the start of its April 28, 2026, meeting for the Day of Mourning for Workers Killed and Injured on the Job. The agenda notes that the City already recognizes National Day of Mourning every year on April 28."
+   },
+   "30": {
+    "evidence": [
+     "Bylaw No. 3526, a bylaw to authorize the records management system of the City of Port Moody.",
+     "THAT City of Port Moody Records Management Bylaw, 2026, No. 3526 be now adopted"
+    ],
+    "headline": "Final adoption step for new Records Management Bylaw",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt Bylaw No. 3526, which authorizes the City's records management system. Adoption is the final step that makes a bylaw take effect. The attachments include a memo Council considered at its March 10, 2026, meeting."
+   },
+   "31": {
+    "evidence": [
+     "THAT Council discharge Section 219 Covenant No. BP84434",
+     "AND THAT the Mayor and Corporate Officer be authorized to execute the associated necessary legal documents."
+    ],
+    "headline": "Request to remove a legal covenant from 112 James Road",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to discharge Section 219 Covenant No. BP84434 for 112 James Road. A Section 219 covenant is a legal agreement registered on a property's title, and discharging it means removing it. Council is also asked to authorize the Mayor and Corporate Officer to sign the necessary legal documents. The attachments refer to 3121-3127 St. Johns Street and 110-118 James Road."
+   },
+   "32": {
+    "evidence": [
+     "remit the 2026 annual UBCM dues of $16,269.38"
+    ],
+    "headline": "City's 2026 UBCM membership and dues of $16,269.38",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to renew the City's membership in the Union of BC Municipalities (UBCM) and pay the 2026 annual dues of $16,269.38."
+   },
+   "33": {
+    "evidence": [
+     "be read a first, second, and third time as recommended in the report dated",
+     "from General Commercial (C3) to Comprehensive Development Zone 99 (CD99) to allow for the development of a high-density mixed-use project."
+    ],
+    "headline": "New rezoning bylaw for Anthem high-density project in Moody Centre",
+    "importance": "high",
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv",
+     "outcome word not in source: adopt"
+    ],
+    "summary": "Council is asked to cancel first reading of the earlier rezoning bylaw No. 3525 and abandon it. It is then asked to give first, second and third readings to a new bylaw, No. 3538. Readings are the early approval steps a bylaw goes through before final adoption. The new bylaw would rezone land at 2914-2934 St. Johns Street, 85-87 Williams Street and 2911-2925 Spring Street from General Commercial (C3) to Comprehensive Development Zone 99 (CD99), allowing a high-density mixed-use project. Council is also asked to endorse a draft term sheet that will form the basis of a development agreement covering the applicant's obligations, including public amenity contributions and their timing."
+   },
+   "34": {
+    "evidence": [
+     "regarding Arts and Business Initiative Update and related presentation be received for information."
+    ],
+    "headline": "Progress update on the Arts and Business Initiative",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "A consultant from Creative City Consulting is scheduled to present, along with a report from the Economic Development Office on the Arts and Business Initiative. Council is asked to receive the report and presentation for information, which means taking note of them without making a decision."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the Regular Council meeting of Tuesday, April 14, 2026, be adopted as circulated."
+    ],
+    "headline": "Council asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is a routine step: Council is asked to adopt the agenda for this meeting as circulated, which means formally accepting it as the plan for the meeting."
+   },
+   "6": {
+    "evidence": [
+     "Verbal Report: Councillor Kyla Knowles, Chair, Arts, Culture, and Heritage Committee"
+    ],
+    "headline": "Art at Council verbal report",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Councillor Kyla Knowles, Chair of the Arts, Culture, and Heritage Committee, is scheduled to give a spoken report for the Art at Council segment."
+   },
+   "7": {
+    "evidence": [
+     "THAT the delegation request be placed on a subsequent Council agenda for consideration.",
+     "THAT the delegation request be considered immediately."
+    ],
+    "headline": "Inlet Music Series team to present a request to Council",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Representatives of the Inlet Music Series team are scheduled to present to Council. The agenda does not describe their request. Council can receive the presentation for information, place the request on a later agenda, or consider it right away."
+   },
+   "8": {
+    "evidence": [
+     "Members of the public wishing to address Council during the Public Input period will be allowed two minutes to speak.",
+     "THAT Written Public Input submissions provided in the on-table package dated Tuesday, April 14, 2026, be received for information."
+    ],
+    "headline": "Public input period: two minutes per speaker",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Members of the public may speak to Council for two minutes each. Council is also asked to receive, for information, the written public input submissions in the on-table package dated April 14, 2026."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "The item most likely to matter to residents is the Anthem rezoning in the Moody Centre transit-oriented development area (around St. Johns, Williams and Spring Streets). Council is asked to drop an earlier version of the bylaw, give early approval to a new version for a high-density mixed-use project, and endorse a draft term sheet that sets out the developer's public amenity contributions. The agenda also includes letters from several developers about draft DCC and ACC rates, a request to discharge a covenant on 112 James Road, and the final adoption of a new Records Management Bylaw.",
+  "overview_ok": false,
+  "overview_rejected_for": [
+   "name not in source: streets"
+  ],
+  "prompt_version": "2"
+ },
  "video_file": "Council_2026-04-14-09-58.mp4"
 }

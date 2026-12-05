@@ -137,5 +137,78 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T17:17:01+00:00",
+  "input_hash": "b52aa3b182549694",
+  "items": {
+   "1": {
+    "evidence": [
+     "You can view this meeting in the Brovold Room, City Hall, Third Floor,",
+     "You can register as a Zoom Video Webinar participant at this link."
+    ],
+    "headline": "Committee meeting opens; watch online or at City Hall",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is the formal start of the meeting. Residents can sign up to watch on Zoom as webinar participants or watch in person in the Brovold Room on the third floor of City Hall, 100 Newport Drive."
+   },
+   "12": {
+    "evidence": [
+     "Climate Action Plan Refresh - Shortlist",
+     "Presentation: Sustainability and Energy Coordinator"
+    ],
+    "headline": "Presentation on a shortlist for refreshing the Climate Action Plan",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Sustainability and Energy Coordinator is set to give a presentation to the Committee on a shortlist for the Climate Action Plan refresh. The agenda gives no details about what is on the shortlist."
+   },
+   "13": {
+    "evidence": [
+     "Sustainability Report Card Update"
+    ],
+    "headline": "Update on the City's Sustainability Report Card",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Sustainability and Energy Coordinator is set to present an update on the Sustainability Report Card. The agenda does not describe what the update contains."
+   },
+   "2": {
+    "evidence": [
+     "extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Land acknowledgement recognizing local First Nations",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting is set to open by recognizing that the City does its business on the ancestral and unceded homelands of several First Nations, including the Kwikwetlem, Tsleil-Waututh, Musqueam, Squamish, Katzie, Kwantlen, Qayqayt and Sto:lo Peoples."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the February 23, 2026, Climate Action Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt the agenda for its February 23, 2026 meeting as circulated. This is a routine step that confirms the list of items it will discuss."
+   },
+   "6": {
+    "evidence": [
+     "THAT the minutes of the Climate Action Committee meeting held on January 26, 2026, be adopted."
+    ],
+    "headline": "Committee asked to adopt January 26 meeting minutes",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt the minutes of its January 26, 2026 meeting. Adopting minutes means accepting them as the official record of that earlier meeting."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "This is a Climate Action Committee meeting, not a full Council meeting. The items most likely to interest residents are two presentations from the Sustainability and Energy Coordinator: a shortlist for refreshing the City's Climate Action Plan, and an update on the Sustainability Report Card. The other items are routine meeting business.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": null
 }
