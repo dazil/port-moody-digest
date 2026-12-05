@@ -411,20 +411,18 @@
   }
  ],
  "preview": {
-  "generated_at": "2026-12-05T14:48:07+00:00",
-  "input_hash": "91fd57780f6100b5",
+  "generated_at": "2026-12-05T14:49:54+00:00",
+  "input_hash": "ca9af257c0f09ffe",
   "items": {
    "11": {
     "evidence": [
      "Council may adopt in one motion all recommendations appearing on the Consent Agenda"
     ],
-    "headline": "Council may approve eight routine items in a single vote",
+    "headline": "Eight routine items grouped for a single vote",
     "importance": "low",
-    "ok": false,
-    "rejected_for": [
-     "outcome word not in source: approve"
-    ],
-    "summary": "The consent agenda lets Council approve several routine items with one vote. This one covers the final adoption of a Council Procedure Bylaw amendment and seven committee annual reports. Before the vote, any member of Council can ask to pull an item out so it can be debated separately."
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to approve in one vote the recommendations for items 7.1 to 7.8. These are the final vote on the Council Procedure Bylaw amendment and seven committee annual reports. Before the vote, any member of Council can ask to pull an item out for separate discussion."
    },
    "2": {
     "evidence": [
@@ -432,12 +430,9 @@
     ],
     "headline": "Meeting opens with a territorial land acknowledgement",
     "importance": "low",
-    "ok": false,
-    "rejected_for": [
-     "name not in source: first",
-     "name not in source: nations"
-    ],
-    "summary": "The meeting opens by acknowledging that the City does its business on the ancestral and unceded homelands of eight First Nations Peoples, including the Kwikwetlem, Tsleil-Waututh and Musqueam."
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting opens by recognizing that the City does its business on the ancestral and unceded homelands of eight named First Nations Peoples, including the Kwikwetlem, Tsleil-Waututh, Musqueam and Squamish."
    },
    "27": {
     "evidence": [
@@ -447,7 +442,7 @@
     "importance": "low",
     "ok": true,
     "rejected_for": [],
-    "summary": "The agenda includes a second public input period where members of the public can speak to Council. The Council Meetings page explains how to take part, and speakers are asked to keep their comments respectful and focused on issues."
+    "summary": "There is a second chance for the public to speak to Council later in the meeting. Speakers are reminded to focus on issues rather than individuals and to follow the City's respectful communications rules."
    },
    "29": {
     "evidence": [
@@ -455,130 +450,128 @@
     ],
     "headline": "Final vote on changes to Council's meeting rules bylaw",
     "importance": "medium",
-    "ok": true,
-    "rejected_for": [],
-    "summary": "Council is asked to give final approval (\"adoption\", the last step that makes a bylaw take effect) to Bylaw No. 3563, which amends the Council Procedure Bylaw, 2025, No. 3510. The agenda does not describe what the changes are. The attachments include a memo on the bylaw review that was considered at the November 24, 2026 meeting."
+    "ok": false,
+    "rejected_for": [
+     "name not in source: review'"
+    ],
+    "summary": "Council is asked to adopt Bylaw No. 3563, which amends the Council Procedure Bylaw, the bylaw that sets the rules for how Council meetings are run. Adoption is the last step before a bylaw takes effect. The agenda text does not say what the amendment changes, but the attachments include a memo titled 'Council Procedure Bylaw Review' from the November 24, 2026 meeting."
    },
    "30": {
     "evidence": [
-     "2026 Annual Report – Arts, Culture, and Heritage Committee be received for information."
+     "be received for information."
     ],
-    "headline": "Arts, Culture, and Heritage Committee's 2026 annual report",
+    "headline": "Arts, Culture, and Heritage Committee's 2026 year-end report",
     "importance": "low",
     "ok": true,
     "rejected_for": [],
-    "summary": "Council is asked to receive the Arts, Culture, and Heritage Committee's 2026 annual report for information. The report covers the committee's resolutions, key activities and progress on its work plan."
+    "summary": "Council is asked to receive this committee's 2026 annual report for information. That means taking note of it without making any decision. The report covers the committee's resolutions, key activities and the status of its work plan for the year."
    },
    "31": {
     "evidence": [
-     "2026 Annual Report – Climate Action Committee be received for information."
+     "2026 Climate Action Committee Key Activities and Status of Work Plan Items.pdf"
     ],
-    "headline": "Climate Action Committee's 2026 annual report",
+    "headline": "Climate Action Committee's 2026 year-end report",
     "importance": "low",
     "ok": true,
     "rejected_for": [],
-    "summary": "Council is asked to receive the Climate Action Committee's 2026 annual report for information. The report covers the committee's resolutions, key activities and progress on its work plan."
+    "summary": "Council is asked to receive this committee's 2026 annual report for information. That means taking note of it without making any decision. The report covers the committee's resolutions, key activities and the status of its work plan for the year."
    },
    "32": {
     "evidence": [
-     "2026 Annual Report – Economic Development and Tourism Committee be received for information."
+     "2026 Economic Development and Tourism Committee Key Activities and Status of Work Plan Items.pdf"
     ],
-    "headline": "Economic Development and Tourism Committee's 2026 annual report",
+    "headline": "Economic Development and Tourism Committee's 2026 year-end report",
     "importance": "low",
     "ok": true,
     "rejected_for": [],
-    "summary": "Council is asked to receive the Economic Development and Tourism Committee's 2026 annual report for information. The report covers the committee's resolutions, key activities and progress on its work plan."
+    "summary": "Council is asked to receive this committee's 2026 annual report for information. That means taking note of it without making any decision. The report covers the committee's resolutions, key activities and the status of its work plan for the year."
    },
    "33": {
     "evidence": [
-     "2026 Annual Report – Inclusion, Diversity, Equity, and Accessibility Committee be received for information."
+     "Inclusion, Diversity, Equity, and Accessibility Committee Key Activities and Status of Work Plan Items.pdf"
     ],
-    "headline": "Inclusion, Diversity, Equity, and Accessibility Committee's 2026 annual report",
+    "headline": "Inclusion, Diversity, Equity, and Accessibility Committee's 2026 year-end report",
     "importance": "low",
     "ok": true,
     "rejected_for": [],
-    "summary": "Council is asked to receive the Inclusion, Diversity, Equity, and Accessibility (IDEA) Committee's 2026 annual report for information. The report covers the committee's resolutions, key activities and progress on its work plan."
+    "summary": "Council is asked to receive this committee's 2026 annual report for information. That means taking note of it without making any decision. The report covers the committee's resolutions, key activities and the status of its work plan for the year."
    },
    "34": {
     "evidence": [
-     "2026 Annual Report – Parks and Environment Committee be received for information."
+     "2026 Parks and Environment Committee Key Activities and Status of Work Plan Items.pdf"
     ],
-    "headline": "Parks and Environment Committee's 2026 annual report",
+    "headline": "Parks and Environment Committee's 2026 year-end report",
     "importance": "low",
     "ok": true,
     "rejected_for": [],
-    "summary": "Council is asked to receive the Parks and Environment Committee's 2026 annual report for information. The report covers the committee's resolutions, key activities and progress on its work plan."
+    "summary": "Council is asked to receive this committee's 2026 annual report for information. That means taking note of it without making any decision. The report covers the committee's resolutions, key activities and the status of its work plan for the year."
    },
    "35": {
     "evidence": [
-     "2026 Annual Report – Seniors Focus Committee be received for information."
+     "Seniors Focus Committee Key Activities and Status of Work Plan Items.pdf"
     ],
-    "headline": "Seniors Focus Committee's 2026 annual report",
+    "headline": "Seniors Focus Committee's 2026 year-end report",
     "importance": "low",
     "ok": true,
     "rejected_for": [],
-    "summary": "Council is asked to receive the Seniors Focus Committee's 2026 annual report for information. The report covers the committee's resolutions, key activities and progress on its work plan."
+    "summary": "Council is asked to receive this committee's 2026 annual report for information. That means taking note of it without making any decision. The report covers the committee's resolutions, key activities and the status of its work plan for the year."
    },
    "36": {
     "evidence": [
-     "2026 Annual Report – Transportation Committee be received for information."
+     "2026 Transportation Committee Key Activities and Status of Work Plan Items.pdf"
     ],
-    "headline": "Transportation Committee's 2026 annual report",
+    "headline": "Transportation Committee's 2026 year-end report",
     "importance": "low",
     "ok": true,
     "rejected_for": [],
-    "summary": "Council is asked to receive the Transportation Committee's 2026 annual report for information. The report covers the committee's resolutions, key activities and progress on its work plan."
+    "summary": "Council is asked to receive this committee's 2026 annual report for information. That means taking note of it without making any decision. The report covers the committee's resolutions, key activities and the status of its work plan for the year."
    },
    "39": {
     "evidence": [
      "THAT the 2027 Acting Mayor Schedule be approved."
     ],
-    "headline": "Council to consider the 2027 Acting Mayor Schedule",
+    "headline": "Council asked to approve 2027 Acting Mayor schedule",
     "importance": "low",
-    "ok": false,
-    "rejected_for": [
-     "outcome word not in source: approve"
-    ],
-    "summary": "Mayor Lurbiecki will give a verbal report, and Council is asked to approve the Acting Mayor Schedule for 2027. The agenda does not include the schedule itself."
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Mayor Lurbiecki gives a verbal report, and Council is asked to approve the 2027 Acting Mayor Schedule. This sets which Council members take turns standing in as Acting Mayor next year. The agenda does not list the schedule itself."
    },
    "4": {
     "evidence": [
-     "be adopted as circulated"
+     "THAT the agenda of the Regular Council meeting of December 8, 2026, be adopted as circulated;"
     ],
-    "headline": "Council to approve the meeting agenda and late materials",
+    "headline": "Council asked to adopt the meeting agenda",
     "importance": "low",
-    "ok": false,
-    "rejected_for": [
-     "outcome word not in source: approve"
-    ],
-    "summary": "Council is asked to adopt the agenda for the December 8, 2026 meeting. It is also asked to accept the \"on-table package\", which is material handed out at the meeting itself, and add it to the matching agenda items."
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt the agenda as circulated, which is a routine step. It is also asked to receive the on-table package, meaning extra materials handed out at the meeting, and add those materials to the items they relate to."
    },
    "6": {
     "evidence": [
      "40 students from the 101-member grade 4 and 5 Aspenwood Elementary School Choir will perform a selection of songs."
     ],
-    "headline": "Aspenwood Elementary School choir to perform at Council",
+    "headline": "Aspenwood Elementary choir to perform at Council",
     "importance": "low",
     "ok": true,
     "rejected_for": [],
-    "summary": "Mayor Lurbiecki will introduce a performance by 40 students from Aspenwood Elementary School's grade 4 and 5 choir at the last Regular Council meeting of 2026. A teacher and a pianist will be with them."
+    "summary": "Mayor Lurbiecki introduces a performance by 40 students from the Aspenwood Elementary School Choir, a grade 4 and 5 choir, with their teacher and a pianist. The performance takes place at the last Regular Council meeting of 2026."
    },
    "8": {
     "evidence": [
      "Members of the public wishing to address Council during the Public Input period will be allowed two minutes to speak."
     ],
-    "headline": "Residents can speak to Council for two minutes each",
+    "headline": "Public input: residents may speak for two minutes",
     "importance": "low",
     "ok": true,
     "rejected_for": [],
-    "summary": "This is a public input period where members of the public can speak to Council for up to two minutes each, or send in written comments. The Council Meetings page explains how to take part. The agenda asks speakers to keep their comments on issues rather than individuals and to follow the City's respectful communications policies."
+    "summary": "Members of the public can speak to Council for two minutes each or send written comments, which will be handed out at the meeting. Speakers are reminded to focus on issues rather than individuals and to follow the City's respectful communications rules."
    }
   },
   "model": "claude-opus-5-5",
-  "overview": "This is a light final meeting of 2026, and nothing on the agenda directly changes taxes, building rules or City services. The item most worth watching is the final vote on an amendment to Council's Procedure Bylaw, the rules for how Council meetings are run. Council will also look at 2026 annual reports from seven citizen advisory committees, consider the 2027 Acting Mayor Schedule, and hold two public input periods where residents can speak.",
+  "overview": "This is a light final meeting of 2026, with no items that change taxes, building rules or services. The item most likely to matter to residents is the final vote on an amendment to the Council Procedure Bylaw, the rules for how Council meetings are run. Council will also receive year-end reports from seven citizen advisory committees, covering topics such as climate action, parks, seniors and transportation, and is asked to approve the 2027 Acting Mayor schedule.",
   "overview_ok": true,
   "overview_rejected_for": [],
-  "prompt_version": "1"
+  "prompt_version": "2"
  },
  "video_file": null
 }

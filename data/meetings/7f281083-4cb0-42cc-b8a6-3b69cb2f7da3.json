@@ -1,4 +1,47 @@
 {
+ "decisions": {
+  "generated_at": "2026-12-05T14:49:54+00:00",
+  "input_hash": "75f03aaf911f496c",
+  "items": {
+   "30": {
+    "decision": "The Deputy City Manager presented an update on the 2022-2026 Council Strategic Plan. The update covered projects completed during Council's four-year term and how they affected the community. More details are in the on-table package, the set of documents handed out at the meeting.",
+    "evidence": [
+     "The Deputy City Manager presented the 2022-2026 Council Strategic Plan Update, sharing project accomplishments and their impacts on the community"
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "31": {
+    "decision": "Council adopted 2027 Permissive Tax Exemption Bylaw No. 3560. Adopting a bylaw is the final approval step. This bylaw exempts certain lands and buildings from property taxes for 2027. The full list of exempted properties is in the bylaw.",
+    "evidence": [
+     "Council adopted the bylaw that exempts certain lands and buildings from taxation in the year 2027."
+    ],
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv"
+    ]
+   },
+   "33": {
+    "decision": "Members of the Port Moody Legion Branch #119 gave their annual poppy presentation to Council ahead of Remembrance Day.",
+    "evidence": [
+     "Members of the Port Moody Legion Branch #119 gave a presentation to Council in advance of Remembrance Day."
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "6": {
+    "decision": "For Art at Council, Councillor Knowles showed the Centennial Stone. The Tri-Cities Lapidary Society gave the City this gemstone in 2013 to mark Port Moody's centennial. A long-time club member custom designed it with exactly 100 facets, one for each year of the City's existence. The stone is on permanent display in the Galleria at City Hall.",
+    "evidence": [
+     "Councillor Knowles shared the Centennial Stone, a gemstone that was gifted to the City from the Tri-Cities Lapidary Society in 2013 in honour of Port Moody's centennial.",
+     "a permanent piece of local history for all to view in the Galleria at City Hall"
+    ],
+    "ok": true,
+    "rejected_for": []
+   }
+  },
+  "model": "claude-opus-5-5",
+  "prompt_version": "2"
+ },
  "highlights": {
   "30": {
    "title": "2022-2026 Council Strategic Plan Update"
@@ -316,5 +359,145 @@
    "video_start": 3849
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T14:49:54+00:00",
+  "input_hash": "3e4fb90d2caaf22a",
+  "items": {
+   "1": {
+    "evidence": [
+     "This meeting is open to the public for in-person attendance in Council Chambers at"
+    ],
+    "headline": "Meeting opens, with livestream and in-person options",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This item opens the meeting. Residents can watch online or attend in person in Council Chambers at 100 Newport Drive, Port Moody."
+   },
+   "10": {
+    "evidence": [
+     "Regular Council – October 13, 2026.",
+     "Governance and Legislation Committee – June 16, 2026;"
+    ],
+    "headline": "Council asked to adopt minutes of seven earlier meetings",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt the minutes, or official records, of seven earlier meetings held between June 16 and October 13, 2026. These include the Regular Council meeting of October 13, 2026. This is a routine step."
+   },
+   "11": {
+    "evidence": [
+     "7.1 – Adoption of 2027 Permissive Tax Exemption Bylaw No. 3560.",
+     "Council may adopt in one motion all recommendations appearing on the Consent Agenda"
+    ],
+    "headline": "Consent agenda includes the 2027 tax exemption bylaw",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council may pass all items on the consent agenda in a single vote. Before that vote, any member can ask to pull an item out for separate debate. Council is asked to approve the recommendation in item 7.1, the adoption of 2027 Permissive Tax Exemption Bylaw No. 3560."
+   },
+   "2": {
+    "evidence": [
+     "extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Territorial land acknowledgement",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting includes a statement recognizing that the City does its business on the ancestral and unceded homelands of several First Nations, including the Kwikwetlem, Tsleil-Waututh, Musqueam, Squamish, Katzie, Kwantlen, Qayqayt and Sto:lo Peoples."
+   },
+   "23": {
+    "evidence": [
+     "Transportation Committee – July 15, 2026",
+     "Library Board – September 10, 2026"
+    ],
+    "headline": "Minutes from five City committees and the Library Board",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The agenda includes minutes from the Transportation Committee, Economic Development and Tourism Committee, Youth Focus Committee, Land Use Committee and Library Board. Their meetings were held between July and September 2026."
+   },
+   "27": {
+    "evidence": [
+     "Please go to the Council Meetings page for information on how to participate."
+    ],
+    "headline": "Second public input period",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The agenda includes a second period in which members of the public can address Council. Details on how to take part are on the City's Council Meetings page."
+   },
+   "30": {
+    "evidence": [
+     "Note: Materials will be distributed in the on-table package.",
+     "Presentation: City Manager"
+    ],
+    "headline": "City Manager to update Council on 2022-2026 Strategic Plan",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The City Manager is scheduled to give a presentation on the 2022-2026 Council Strategic Plan, and Council is asked to receive it for information. The presentation materials will be handed out at the meeting, so the agenda does not describe what they contain."
+   },
+   "31": {
+    "evidence": [
+     "THAT City of Port Moody Permissive Tax Exemption Bylaw, 2026, No. 3560 be now adopted"
+    ],
+    "headline": "Final adoption of 2027 Permissive Tax Exemption Bylaw",
+    "importance": "medium",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: regular"
+    ],
+    "summary": "Council is asked to adopt City of Port Moody Permissive Tax Exemption Bylaw, 2026, No. 3560. Adoption is the final vote that makes a bylaw take effect. The memo from the Legislative Services Division attaches the staff report Council considered at its October 13, 2026 Regular Council meeting."
+   },
+   "33": {
+    "evidence": [
+     "Members of the Port Moody Legion Branch #119"
+    ],
+    "headline": "Port Moody Legion presents annual poppy to Council",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Members of the Port Moody Legion Branch #119 are scheduled to give the annual poppy presentation."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the Regular Council meeting of October 27, 2026, be adopted as circulated."
+    ],
+    "headline": "Council asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt the agenda for the October 27, 2026 Regular Council meeting as circulated. Adopting the agenda is a routine step that sets the meeting's order of business."
+   },
+   "6": {
+    "evidence": [
+     "Verbal Report: Councillor Kyla Knowles, Chair, Arts, Culture, and Heritage Committee"
+    ],
+    "headline": "Art at Council verbal report",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Councillor Kyla Knowles, Chair of the Arts, Culture, and Heritage Committee, is scheduled to give a spoken report for the Art at Council item."
+   },
+   "8": {
+    "evidence": [
+     "will be allowed two minutes to speak.",
+     "THAT Written Public Input submissions provided in the on-table package dated October 27, 2026, be received for information."
+    ],
+    "headline": "Residents can speak or write to Council",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Members of the public may speak to Council for two minutes each during this public input period. Council is also asked to receive for information the written submissions in the on-table package dated October 27, 2026. Receiving them for information means accepting them as information without taking any action on them."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "The item on this October 27, 2026 Regular Council agenda most likely to matter to residents is the final adoption of the 2027 Permissive Tax Exemption Bylaw No. 3560. It is on the consent agenda, which means it can be passed together with other items in a single vote unless a Council member asks to discuss it separately. Council is also scheduled to hear the City Manager's update on the 2022-2026 Council Strategic Plan, and residents can speak to Council during the public input periods.",
+  "overview_ok": false,
+  "overview_rejected_for": [
+   "outcome word not in source: passed"
+  ],
+  "prompt_version": "2"
+ },
  "video_file": "Council_2026-10-27-09-57.mp4"
 }

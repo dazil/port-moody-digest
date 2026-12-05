@@ -158,5 +158,128 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T14:49:54+00:00",
+  "input_hash": "1bc518de2547ec15",
+  "items": {
+   "1": {
+    "evidence": [
+     "after Council passes a Resolution to Exclude the Public, the remainder of the meeting will be closed."
+    ],
+    "headline": "Meeting opens, and the public can watch only the first part",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting is called to order. Members of the public can join the open part of the meeting, but the rest of the meeting will be closed if Council passes a resolution to exclude the public."
+   },
+   "10": {
+    "evidence": [
+     "Closed to the public pursuant to section 90(1)(e) of the Community Charter."
+    ],
+    "headline": "Closed item: City land disposition",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This item will be discussed in private. The agenda says only that it concerns a land disposition, meaning the City selling or otherwise giving up land. It does not say which land."
+   },
+   "11": {
+    "evidence": [
+     "Closed to the public pursuant to sections 90(1)(k) and 90(2)(b) of the Community Charter."
+    ],
+    "headline": "Closed item: a proposed municipal service and talks with other governments",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This item will be discussed in private. The agenda says only that it involves a proposed municipal service and negotiations between governments. It gives no other details."
+   },
+   "12": {
+    "evidence": [
+     "Closed to the public pursuant to sections 90(1)(a), 90(1)(c), and 90(1)(e) of the Community Charter."
+    ],
+    "headline": "Closed item: personnel matters and a land disposition",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This item will be discussed in private. The agenda says only that it involves personal information, employee relations and a land disposition, meaning the City selling or otherwise giving up land. It gives no other details."
+   },
+   "15": {
+    "evidence": [
+     "Closed to the public pursuant to sections 90(1)(j) and 90(1)(k) of the Community Charter."
+    ],
+    "headline": "Closed item: a proposed municipal service and protected information",
+    "importance": "medium",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: freedom",
+     "name not in source: information",
+     "name not in source: privacy",
+     "name not in source: protection"
+    ],
+    "summary": "This item will be discussed in private. The agenda says only that it involves information protected under section 21 of the Freedom of Information and Protection of Privacy Act (FOIPPA) and a proposed municipal service. It gives no other details."
+   },
+   "16": {
+    "evidence": [
+     "Closed to the public pursuant to sections 90(1)(j) and 90(1)(m) of the Community Charter."
+    ],
+    "headline": "Closed item: information protected under provincial privacy law",
+    "importance": "medium",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: freedom",
+     "name not in source: information",
+     "name not in source: privacy",
+     "name not in source: protection"
+    ],
+    "summary": "This item will be discussed in private. The agenda says only that it involves information covered by sections 21 and 12(3)(a) of the Freedom of Information and Protection of Privacy Act (FOIPPA). It gives no other details."
+   },
+   "17": {
+    "evidence": [
+     "Closed to the public pursuant to section 90(1)(i) of the Community Charter."
+    ],
+    "headline": "Closed item: confidential legal advice",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This item will be discussed in private. The agenda says only that it involves legal advice protected by solicitor-client privilege, meaning confidential communication with the City's lawyers. It gives no other details."
+   },
+   "2": {
+    "evidence": [
+     "extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Land acknowledgement recognizing First Nations' homelands",
+    "importance": "low",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: nations'"
+    ],
+    "summary": "The meeting includes a statement that the City does its business on the ancestral and unceded homelands of several First Nations, including the Kwikwetlem, Tsleil-Waututh, Musqueam, Squamish, Katzie, Kwantlen, Qayqayt and Sto:lo Peoples."
+   },
+   "4": {
+    "evidence": [
+     "be adopted as circulated."
+    ],
+    "headline": "Council asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt the agenda for the Special Council (to Close) meeting of Tuesday, September 29, 2026, as circulated. This is a routine step that sets the meeting's list of business."
+   },
+   "5": {
+    "evidence": [
+     "this Special Meeting of Council be closed to the public"
+    ],
+    "headline": "Council asked to close the rest of the meeting to the public",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to close the meeting to the public under section 90 of the Community Charter, the provincial law that sets out when councils may meet privately. The reasons listed include personal and employee matters, land deals, legal advice, a proposed municipal service, and negotiations with other governments or First Nations."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "This is a short special meeting where Council is asked to close almost everything to the public. Once the meeting opens, Council is asked to pass a resolution to exclude the public. The closed items cover selling or otherwise disposing of City land, a proposed municipal service, talks with other governments, legal advice and staff matters. The agenda gives no details about any of them, but the land and municipal service items are the ones most likely to affect residents later.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": null
 }

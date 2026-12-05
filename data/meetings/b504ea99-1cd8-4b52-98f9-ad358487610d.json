@@ -127,5 +127,70 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T14:49:54+00:00",
+  "input_hash": "a6ae8398725c4517",
+  "items": {
+   "1": {
+    "evidence": [
+     "You can view this meeting in the Brovold Room, City Hall, Third Floor,",
+     "100 Newport Drive, Port Moody."
+    ],
+    "headline": "Youth Focus Committee meeting starts; watch online or at City Hall",
+    "importance": "low",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: focus"
+    ],
+    "summary": "This item opens the meeting. People can register to join as Zoom webinar participants or watch in person in the Brovold Room, City Hall, Third Floor, 100 Newport Drive, Port Moody."
+   },
+   "12": {
+    "evidence": [
+     "The National Day of National Truth and Reconciliation/Orange Shirt Day - Update and Collage",
+     "Verbal Report: Recreation Coordinator & Chair"
+    ],
+    "headline": "Spoken update on Orange Shirt Day, with a collage",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Recreation Coordinator and the Committee Chair are scheduled to give a spoken update on the National Day for Truth and Reconciliation, also called Orange Shirt Day. The agenda also mentions a collage. It gives no other details."
+   },
+   "2": {
+    "evidence": [
+     "The City of Port Moody carries out our business on the ancestral and unceded homelands"
+    ],
+    "headline": "Meeting opens by acknowledging First Nations homelands",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting opens with a statement that the City does its business on the ancestral and unceded homelands of several First Nations, including the Kwikwetlem, Tsleil-Waututh, Musqueam, Squamish, Katzie, Kwantlen, Qayqayt and Sto:lo Peoples."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the October 14, 2026, Youth Focus Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt the agenda for its October 14, 2026 meeting as circulated. Adopting the agenda is a routine step that confirms the list of items it will discuss."
+   },
+   "6": {
+    "evidence": [
+     "THAT the minutes of the Youth Focus Committee meeting held on September 9, 2026, be adopted."
+    ],
+    "headline": "Committee asked to adopt minutes of its September meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt the minutes of its September 9, 2026 meeting. Adopting minutes means accepting them as the official record of that meeting. A draft of the minutes is attached."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "This is a short, mostly procedural agenda for the Youth Focus Committee, an advisory committee rather than City Council itself. The main item for residents is a spoken update from the Recreation Coordinator and the Committee Chair on Orange Shirt Day, the National Day for Truth and Reconciliation, including a collage. None of the items would change what residents pay, what can be built, or what services they get.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": null
 }

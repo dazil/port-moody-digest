@@ -170,5 +170,65 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T14:49:54+00:00",
+  "input_hash": "53e9a3f01f1d95f1",
+  "items": {
+   "13": {
+    "evidence": [
+     "The Land Use Committee recommends that the proposed land use for application 2524-2528 St. Johns Street – OCP Amendment and Rezoning (Mara + Natha Architecture) is appropriate / not appropriate for the following reasons:",
+     "Presentation and Report: Development Planner"
+    ],
+    "headline": "Committee to give views on St. Johns Street plan and zoning change",
+    "importance": "high",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: community",
+     "name not in source: official"
+    ],
+    "summary": "A Development Planner will present a report on an application from Mara + Natha Architecture Ltd. for 2524-2528 St. Johns Street. The application asks to change the Official Community Plan (the City's long-term land use plan) and to rezone the site. The committee is asked to say whether the proposed land use is appropriate or not appropriate, and to give its reasons."
+   },
+   "2": {
+    "evidence": [
+     "The City of Port Moody carries out our business on the ancestral and unceded homelands of the kʷikʷəƛ̓əm (Kwikwetlem), səlilwətaɬ (Tsleil-Waututh),"
+    ],
+    "headline": "Meeting opens by acknowledging First Nations' homelands",
+    "importance": "low",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: nations'"
+    ],
+    "summary": "The meeting begins with a statement that the City does its business on the ancestral and unceded homelands of several First Nations. It thanks them for the chance to work on this territory."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the November 23, 2026, Land Use Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The committee is asked to adopt the agenda for its November 23, 2026 meeting as circulated. This is a routine step that confirms the order of business."
+   },
+   "6": {
+    "evidence": [
+     "THAT the minutes of the Land Use Committee meeting held on October 5, 2026, be adopted."
+    ],
+    "headline": "Committee asked to adopt minutes from October 5 meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The committee is asked to adopt the minutes of its October 5, 2026 meeting, which confirms them as the official record of that meeting. A draft of the minutes is attached."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "The main item at this Land Use Committee meeting is a proposal for 2524-2528 St. Johns Street. It would need a change to the Official Community Plan (the City's long-term land use plan) and a rezoning. The committee is asked to say whether the proposed land use is appropriate. The rest of the agenda is routine: the land acknowledgement, the agenda and the minutes of the last meeting.",
+  "overview_ok": false,
+  "overview_rejected_for": [
+   "name not in source: community",
+   "name not in source: official"
+  ],
+  "prompt_version": "2"
+ },
  "video_file": null
 }

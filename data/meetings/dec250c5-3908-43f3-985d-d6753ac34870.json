@@ -138,5 +138,58 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T14:49:54+00:00",
+  "input_hash": "028d915fd10fc357",
+  "items": {
+   "10": {
+    "evidence": [
+     "reclassification and reformatting of Corporate Policies into preliminary drafts Council Policies; and",
+     "AND THAT staff be directed to report back, as soon as practicable, with the preliminary draft of each Council Policy for review at a future Regular Council meeting."
+    ],
+    "headline": "Plan to reorganize City policies into formal Council Policies",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "In a report from the Legislative Services Division, the committee is asked to approve continuing to put the City's Policy Framework into practice. Staff would also be directed to finish \"housekeeping\" work: reclassifying and reformatting existing Corporate Policies as preliminary draft Council Policies, and merging related policy content into the right Council policies. Staff would then report back with a preliminary draft of each Council Policy for review at a future Regular Council meeting."
+   },
+   "13": {
+    "evidence": [
+     "bring forward the updates in a new Council Procedure Bylaw for consideration at an upcoming Council meeting."
+    ],
+    "headline": "Review of the rules governing how Council meetings run",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "In a memo from the Legislative Services Division, the committee is asked to direct staff to look into the committee's feedback and requests on the Council Procedure Bylaw, which sets the rules for how Council meetings are run. Staff would then bring those updates forward in a new Council Procedure Bylaw for Council to consider at an upcoming meeting."
+   },
+   "3": {
+    "evidence": [
+     "THAT the agenda of the Governance and Legislation Committee meeting of November 17, 2026, be adopted as circulated;",
+     "AND THAT the on-table package dated November 17, 2026, be received and added to their items accordingly."
+    ],
+    "headline": "Committee to adopt its meeting agenda and receive late materials",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The committee is asked to adopt the agenda for its November 17, 2026 meeting as circulated, meaning it would accept the list of items to discuss. It is also asked to receive an \"on-table package\" (materials handed out at the meeting) and add those materials to the matching items."
+   },
+   "8": {
+    "evidence": [
+     "be referred to the Council Standing Committee meeting of November 17, 2026, for ratification."
+    ],
+    "headline": "Committee recommendations to be sent to Council for ratification",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is a routine procedural step. The committee is asked to refer the recommendations it approves at this meeting to the Council Standing Committee meeting of November 17, 2026, for ratification, which means formal confirmation."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "This Governance and Legislation Committee agenda deals mostly with how the City runs itself. The two items residents may care about most are a staff plan to reorganize and reclassify City policies into \"Council Policies\" and a review of the bylaw that sets the rules for how Council meetings are run. The other items are routine steps: adopting the agenda and sending the committee's recommendations on to Council.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": "Encoder_CSC_2026-11-17-06-16.mp4"
 }

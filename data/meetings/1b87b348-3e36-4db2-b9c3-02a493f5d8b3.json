@@ -163,5 +163,91 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T14:49:54+00:00",
+  "input_hash": "a029725917797a90",
+  "items": {
+   "1": {
+    "evidence": [
+     "You can register as a Zoom Video Webinar participant at this link.",
+     "100 Newport Drive, Port Moody."
+    ],
+    "headline": "Meeting opens, with in-person and Zoom viewing options",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is the formal start of the meeting. Residents can watch in person in the Brovold Room on the third floor of City Hall, 100 Newport Drive, or sign up to join as a Zoom webinar participant."
+   },
+   "14": {
+    "evidence": [
+     "THAT the 2026 Climate Action Committee Annual Report be endorsed.",
+     "Annual Report: Senior Sustainability and Energy Coordinator"
+    ],
+    "headline": "Committee asked to endorse its 2026 annual report",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Senior Sustainability and Energy Coordinator is presenting the Climate Action Committee's 2026 Annual Report, and the committee is asked to endorse it, meaning to formally express its support. The agenda gives only the report's title, so its contents are not described here."
+   },
+   "15": {
+    "evidence": [
+     "Recommendation: THAT, pursuant to section 90 of the Community Charter, this portion of the Regular Meeting of the Arts, Culture, and Heritage Committee be closed to the public as the subject matter being considered relates to the following:"
+    ],
+    "headline": "Motion to close part of the meeting to the public",
+    "importance": "low",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: action",
+     "name not in source: climate"
+    ],
+    "summary": "Members are asked to close the next part of the meeting to the public under section 90 of the Community Charter, the provincial law that sets out when local government meetings may be held in private. The stated reason is personal information about someone being considered for a municipal award or honour, or someone who has offered the City a gift on condition of anonymity. The wording of the motion refers to the Arts, Culture, and Heritage Committee rather than the Climate Action Committee."
+   },
+   "16": {
+    "evidence": [
+     "Closed to the public pursuant to section 90(1)(b) of the Community Charter."
+    ],
+    "headline": "Closed-session item on personal information",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This item will be discussed in private under section 90(1)(b) of the Community Charter, which covers personal information. The agenda gives no other details."
+   },
+   "2": {
+    "evidence": [
+     "and extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Territorial land acknowledgement",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting opens by acknowledging that the City does its business on the ancestral and unceded homelands of the Kwikwetlem, Tsleil-Waututh, Musqueam, Squamish, Katzie, Kwantlen, Qayqayt and Sto:lo Peoples."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the September 28, 2026, Climate Action Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is a routine step. The committee is asked to adopt the agenda for its September 28, 2026 meeting as circulated, which means accepting the list of items it will cover."
+   },
+   "6": {
+    "evidence": [
+     "THAT the minutes of the Climate Action Committee meeting held on July 27, 2026, be adopted."
+    ],
+    "headline": "Committee asked to adopt minutes from its July 27 meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is a routine step. The committee is asked to adopt the minutes of its July 27, 2026 meeting, which means accepting them as the official record of that meeting."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "This is a short Climate Action Committee agenda. The main item is the committee's 2026 Annual Report, which members are asked to endorse. The meeting ends with a closed session about personal information on someone being considered for a municipal award or honour, or someone who has offered the City a gift on condition of anonymity.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": null
 }

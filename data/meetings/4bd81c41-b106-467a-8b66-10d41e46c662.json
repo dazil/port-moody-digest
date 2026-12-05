@@ -159,5 +159,69 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T14:49:54+00:00",
+  "input_hash": "91f63a388ef27f36",
+  "items": {
+   "10": {
+    "evidence": [
+     "be referred to the Council Standing Committee meeting of November 20, 2026, for ratification."
+    ],
+    "headline": "Committee's recommendations to go to Council for confirmation",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is a routine step. The Committee is asked to send the recommendations from this meeting to the Council Standing Committee meeting of November 20, 2026, for ratification, which means formal confirmation."
+   },
+   "12": {
+    "evidence": [
+     "THAT the memo dated November 20, 2026, from the Financial Services Division regarding 2027-2031 Five-Year Financial Plan Workshop – Board Presentations and Capital Plan be received for information.",
+     "Attachment 1 - Draft 2027-2031 Financial Plan - Capital Budget.pdf"
+    ],
+    "headline": "Staff present draft 2027-2031 capital budget at budget workshop",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Financial Services Division will give a presentation for a workshop on the City's 2027-2031 Five-Year Financial Plan, covering board presentations and the capital plan. A draft 2027-2031 capital budget is attached. The Committee is asked to receive the memo for information, which means acknowledging it without making a decision."
+   },
+   "13": {
+    "evidence": [
+     "THAT the Port Moody Public Library Board’s 2027-2031 Operating Financial Plan be received for information and included in the Finance Committee budget deliberations",
+     "Attachment 2 - Library Budget Drivers - 2027.pdf"
+    ],
+    "headline": "Library Board presents its 2027-2031 operating budget plan",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Port Moody Public Library Board will present its 2027-2031 Operating Financial Plan, which covers the library's day-to-day running costs. Attachments include a budget summary and the library's 2027 budget drivers, meaning the main reasons its costs are changing. The Committee is asked to receive the plan for information and include it in its budget discussions."
+   },
+   "14": {
+    "evidence": [
+     "THAT the Port Moody Police Board’s 2027-2031 Financial Plan be received for information and included in the Finance Committee budget deliberations as recommended in the memo dated"
+    ],
+    "headline": "Police Board presents its 2027-2031 financial plan",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Port Moody Police Board will present its 2027-2031 Financial Plan. The Committee is asked to receive the plan for information and include it in its budget discussions, as the Police Board recommended in a memo dated November 3, 2026."
+   },
+   "3": {
+    "evidence": [
+     "THAT the agenda of the Finance Committee meeting of November 20, 2026, be adopted as circulated;",
+     "Item 5.1 – Presentation – 2027-2031 Five-Year Financial Plan Workshop – Board Presentations and Capital Plan."
+    ],
+    "headline": "Committee asked to adopt agenda and accept late presentation materials",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt the agenda, which means accepting it as the plan for the meeting. It is also asked to receive an \"on-table package\" of materials handed out at the meeting and add it to the item on the 2027-2031 Five-Year Financial Plan Workshop. That package is a presentation on board presentations and the capital plan."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "This Finance Committee meeting is an early step in the City's planning for the 2027-2031 budget. The items residents are likely to care about most are a staff presentation on the draft capital budget, which covers spending on long-term assets, and the proposed financial plans from the Port Moody Police Board and the Port Moody Public Library Board. The Committee is asked to receive these plans for information and include the two board plans in its budget discussions. No budget is set at this stage.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": "Committee_2026-11-20-10-02.mp4"
 }

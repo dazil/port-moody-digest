@@ -1,4 +1,48 @@
 {
+ "decisions": {
+  "generated_at": "2026-12-05T14:49:54+00:00",
+  "input_hash": "2cb850109ee04e33",
+  "items": {
+   "33": {
+    "decision": "Council adopted (gave final approval to) two bylaws. The Development Approval Procedures Bylaw (No. 3552) sets out how the City processes land use and development applications. The Fees Bylaw (No. 3553) sets the City's fees for Small-Scale, Multi-Unit Housing (SSMUH) applications and makes minor housekeeping updates to some community development fees.",
+    "evidence": [
+     "establish procedures for processing land use and development applications",
+     "establish the fees charged by the City for Small-Scale, Multi-Unit Housing (SSMUH) applications"
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "36": {
+    "decision": "Council gave three readings, which are early approval steps before final adoption, to changes to the Building Bylaw. The changes would protect development projects that are already well along in the approval process from stricter BC Energy Step Code requirements planned to take effect in January 2027. Council approved repealing the related corporate policy once the bylaw changes are adopted. It also directed staff to report back before the end of the year on Port Moody's Step Code deadlines, taking into account possible provincial changes to the BC Energy Step Code and BC Building Code.",
+    "evidence": [
+     "Council gave three readings to bylaw amendments that provide in-stream protection for BC Zero Carbon Step Code and BC Energy Step Code requirements.",
+     "Council also directed that staff report back before the end of the year with information regarding Port Moody"
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "6": {
+    "decision": "As part of the Art at Council segment, Council viewed a photograph called The Trees by a self-taught artist who works mainly in photography. Her images turn everyday places into dreamlike landscapes.",
+    "evidence": [
+     "a self-taught lens-based artist presented her photograph The Trees",
+     "Working primarily with photography"
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "7": {
+    "decision": "Council heard a presentation from the Lower Fraser Floodplains Coalition (LFFC). The coalition presented a joint statement calling for action to make floodplains in the Lower Mainland better able to cope with flooding. Council put the delegation's request on the agenda of a later Council meeting for consideration.",
+    "evidence": [
+     "presented a joint statement calling for action on floodplain resilience in the Lower Mainland",
+     "Council placed the delegation request on a subsequent Council meeting agenda for consideration."
+    ],
+    "ok": true,
+    "rejected_for": []
+   }
+  },
+  "model": "claude-opus-5-5",
+  "prompt_version": "2"
+ },
  "highlights": {
   "33": {
    "title": "Adoption of Development Approval Procedures Bylaw (No. 3552) and Fees Bylaw (No. 3553)"
@@ -349,5 +393,144 @@
    "video_start": 8930
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T14:49:54+00:00",
+  "input_hash": "42182cd010b2bddc",
+  "items": {
+   "10": {
+    "evidence": [
+     "THAT the minutes of the October 27, 2026, Regular Council meeting be adopted."
+    ],
+    "headline": "Council to adopt minutes of October 27 meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt, meaning formally accept as the official record, the minutes of its October 27, 2026 Regular Council meeting."
+   },
+   "11": {
+    "evidence": [
+     "7.3 – 2027 Fees Bylaw, No. 3562 – Three Readings."
+    ],
+    "headline": "Three items bundled for a single vote, including fee bylaws",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The consent agenda groups items that Council can approve together in one vote: final adoption of the development procedures and housing fees bylaws, the 2026 election results report, and the first three readings of the 2027 Fees Bylaw. Before the vote, any member of Council can pull an item out for separate debate."
+   },
+   "2": {
+    "evidence": [
+     "extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Meeting opens with a territorial land acknowledgement",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting is scheduled to open by acknowledging that the City does its business on the ancestral and unceded homelands of the kʷikʷəƛ̓əm (Kwikwetlem), səlilwətaɬ (Tsleil-Waututh), and other First Nations named in the acknowledgement."
+   },
+   "27": {
+    "evidence": [
+     "Please go to the Council Meetings page for information on how to participate."
+    ],
+    "headline": "Second public input period",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The agenda includes a second public input period where members of the public can address Council, subject to the City's expectations for respectful conduct."
+   },
+   "31": {
+    "evidence": [
+     "This commemorative lighting request falls outside of the parameters set out in the Commemorative Lighting Requests policy; therefore, Council direction is requested."
+    ],
+    "headline": "Request to light City landmarks blue and orange November 14",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Canadian Association of Medical Radiation Technologists British Columbia has asked for blue and orange commemorative lighting on November 14. Because the request falls outside the City's commemorative lighting policy, Council is asked either to receive it for information or to approve it as requested."
+   },
+   "33": {
+    "evidence": [
+     "Bylaw No. 3552, a bylaw to establish procedures for processing Land Use and Development Applications.",
+     "Recommendation: THAT City of Port Moody Development Approval Procedures Bylaw, 2026, No. 3552 be now adopted as recommended in the memo dated"
+    ],
+    "headline": "Final adoption of housing application procedures and fees bylaws",
+    "importance": "high",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt, the final step that makes a bylaw law, two bylaws. Bylaw No. 3552 sets procedures for processing land use and development applications. Bylaw No. 3553 sets the fees for small-scale, multi-unit housing (SSMUH) applications and makes minor housekeeping updates to some Community Development fees."
+   },
+   "34": {
+    "evidence": [
+     "THAT the report dated November 10, 2026, from the Chief Election Officer regarding 2026 General Local Election Results be received for information."
+    ],
+    "headline": "Report on the 2026 local election results",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to receive, for information, a report from the Chief Election Officer on the results of the 2026 General Local Election."
+   },
+   "35": {
+    "evidence": [
+     "Bylaw No. 3562, a bylaw to establish the 2027 Fees charged by the City of",
+     "THAT City of Port Moody Fees Bylaw, 2026, No. 3562 be read a first, second, and third time as recommended in the report dated November 10, 2026, from the Financial Services Division regarding 2027 Fees Bylaw, No. 3562 – Three Readings."
+    ],
+    "headline": "City's 2027 fees bylaw up for first three readings",
+    "importance": "high",
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv"
+    ],
+    "summary": "Council is asked to give Bylaw No. 3562 its first, second and third readings. These are early approval steps, and a bylaw needs a further vote before it takes effect. The bylaw sets the fees the City of Port Moody will charge in 2027."
+   },
+   "36": {
+    "evidence": [
+     "Bylaw No. 3561, a bylaw to amend City of Port Moody Building Bylaw, 2019, No. 3200 to amend instream protection for BC Zero Carbon Step Code and BC Energy Step Code requirements.",
+     "AND THAT Corporate Policy – 13-6870-2019-03 – BC Energy Step Code and Zero Carbon Step Code Rezoning Applications be repealed upon adoption of Bylaw No. 3561."
+    ],
+    "headline": "Changes proposed to energy-efficiency building rules for projects already underway",
+    "importance": "high",
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv"
+    ],
+    "summary": "Council is asked to give the first three readings, which are early approval steps, to Bylaw No. 3561. This bylaw would change the \"in-stream protection\" rules for the BC Energy Step Code and BC Zero Carbon Step Code requirements, which deal with energy efficiency and carbon emissions in buildings. Council is also asked to repeal a related City policy on Step Code rezoning applications once the bylaw is adopted."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the Regular Council meeting of November 10, 2026, be adopted as circulated;"
+    ],
+    "headline": "Council to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt the agenda for the November 10, 2026 meeting as circulated and to receive, for information, the extra documents handed out at the meeting (the \"on-table package\")."
+   },
+   "7": {
+    "evidence": [
+     "THAT the delegation request be placed on a subsequent Council agenda for consideration.",
+     "THAT the delegation request be considered immediately."
+    ],
+    "headline": "Lower Fraser Floodplains Coalition to present to Council",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "A representative of the Lower Fraser Floodplains Coalition is scheduled to make a presentation and a request to Council. The agenda gives Council three options: receive the presentation for information, put the request on a later agenda, or consider the request right away. The agenda text does not say what the request is."
+   },
+   "8": {
+    "evidence": [
+     "Members of the public wishing to address Council during the Public Input period will be allowed two minutes to speak."
+    ],
+    "headline": "Residents can speak to Council for two minutes",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is a public input period where members of the public can speak to Council for up to two minutes each. Written submissions are handed to Council at the meeting under the City's public input policy."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "The items most likely to matter to residents on this November 10, 2026 agenda are the 2027 Fees Bylaw, which sets the fees the City will charge next year and is up for its first three readings; the final adoption of two bylaws covering development application procedures and fees for small-scale, multi-unit housing; and proposed changes to the Building Bylaw on how energy-efficiency and zero-carbon building rules apply to projects. Council is also set to receive the Chief Election Officer's report on the 2026 general local election results and hear from the Lower Fraser Floodplains Coalition.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": "Council_2026-11-10-07-54.mp4"
 }

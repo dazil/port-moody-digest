@@ -189,5 +189,151 @@
    "video_start": 4397
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T14:49:54+00:00",
+  "input_hash": "2b973899c8f3d0b9",
+  "items": {
+   "10": {
+    "evidence": [
+     "Mayor-Elect Haven Lurbiecki",
+     "Councillor-Elect Peter Thomasen"
+    ],
+    "headline": "New Mayor and Councillors to be sworn in",
+    "importance": "low",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: councillors-elect"
+    ],
+    "summary": "A judge is scheduled to give the oath of office to Mayor-Elect Haven Lurbiecki and Councillors-Elect Alexandra Chan, Kyla Knowles, Paul Lambert, Amy Lubik, Callan Morrison and Peter Thomasen. Taking this oath is the formal step that lets elected officials start their term."
+   },
+   "12": {
+    "evidence": [
+     "TransLink Mayors Council on Regional Transportation:",
+     "Municipal Insurance Association of BC Board of Directors:"
+    ],
+    "headline": "Council to pick representatives for TransLink, Metro Vancouver and insurer",
+    "importance": "medium",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: mayors'"
+    ],
+    "summary": "In a verbal report, Mayor Lurbiecki is expected to recommend which Council members should be appointed for the 2026-2030 term. The positions are a representative on TransLink's Mayors' Council on Regional Transportation, a representative and an alternate on the Metro Vancouver Board of Directors, and three voting designates for the Municipal Insurance Association of BC Board of Directors. The agenda leaves the names blank."
+   },
+   "15": {
+    "evidence": [
+     "THAT the 2027 Council Meeting Schedule be approved"
+    ],
+    "headline": "Proposed dates for 2027 Council meetings",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Legislative Services Division recommends that Council approve the 2027 Council meeting schedule. A draft schedule is attached to the report, and this item sets when residents can attend or watch Council meetings next year. The agenda text does not list the dates."
+   },
+   "17": {
+    "evidence": [
+     "approved on March 12, 2024 (RC24/056), be rescinded",
+     "the signing officers for all City of Port Moody bank accounts be any two of the following:"
+    ],
+    "headline": "Council asked to name who can sign for City bank accounts",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Financial Services Division recommends that Council rescind (cancel) the signing-officer resolution from March 12, 2024 (RC24/056). In its place, starting November 3, 2026, any two of the listed people could sign for all City bank accounts. The list is the Mayor (or, if the Mayor is away, the Acting Mayor or Second Acting Mayor), the City Manager, the General Manager of Finance and Technology/Chief Financial Officer, the Deputy Chief Financial Officer and the Manager of Financial Reporting."
+   },
+   "18": {
+    "evidence": [
+     "THAT the Acting Mayor Schedule for November and December 2026 be approved."
+    ],
+    "headline": "Acting Mayor rotation for November and December 2026",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "In a verbal report, Mayor Lurbiecki is expected to recommend that Council approve the schedule of Councillors who will serve as Acting Mayor (filling in when the Mayor is away) for the rest of 2026."
+   },
+   "19": {
+    "evidence": [
+     "appointments to the Land Use Committee be approved for the term November 3, 2026, to December 31, 2027"
+    ],
+    "headline": "Councillors to be named to Land Use Committee and Library Board",
+    "importance": "medium",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: councillors'"
+    ],
+    "summary": "In a verbal report, Mayor Lurbiecki is expected to recommend that Council approve a Chair and Vice-Chair for the Land Use Committee, plus a liaison and an alternate liaison to the Port Moody Public Library Board. The term would run from November 3, 2026, to December 31, 2027. The agenda leaves the Councillors' names blank."
+   },
+   "2": {
+    "evidence": [
+     "extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Land acknowledgement opens the meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting opens by acknowledging that the City does its business on the ancestral and unceded homelands of several First Nations, including the Kwikwetlem, Tsleil-Waututh, Musqueam, Squamish, Katzie, Kwantlen, Qayqayt and Sto:lo Peoples."
+   },
+   "20": {
+    "evidence": [
+     "be appointed Council Representative on the Port Moody Police Board for the 2026-2030 Council term."
+    ],
+    "headline": "Council's representative on the Police Board to be named",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "In a verbal report, Mayor Lurbiecki is expected to recommend a Council member to be appointed as Council's representative on the Port Moody Police Board for the 2026-2030 term. The agenda leaves the name blank."
+   },
+   "5": {
+    "evidence": [
+     "You can watch the livestream of this meeting here or join the webinar here."
+    ],
+    "headline": "How to watch the meeting online",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The agenda says residents can watch a livestream of the meeting or join it as an online webinar."
+   },
+   "6": {
+    "evidence": [
+     "Councillor Alexandra Chan",
+     "Councillor Amy Lubik"
+    ],
+    "headline": "New Councillors to give opening speeches",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Councillors Alexandra Chan, Paul Lambert, Peter Thomasen, Kyla Knowles, Callan Morrison and Amy Lubik are each listed to give an inaugural address, a first speech at the start of the new term."
+   },
+   "8": {
+    "evidence": [
+     "First Nations Traditional Welcome"
+    ],
+    "headline": "Traditional welcome from a Tsleil-Waututh Nation Knowledge Keeper",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "A Knowledge Keeper of the Tsleil-Waututh Nation is scheduled to give a First Nations traditional welcome."
+   },
+   "9": {
+    "evidence": [
+     "Art at Council",
+     "Port Moody singer-songwriter"
+    ],
+    "headline": "Local singer-songwriter to perform at Council",
+    "importance": "low",
+    "ok": false,
+    "rejected_for": [
+     "quote too short to verify: 'Art at Council'"
+    ],
+    "summary": "As part of the \"Art at Council\" program, a Port Moody singer-songwriter is scheduled to perform. The agenda describes the performer's background in piano, jazz studies at Capilano University and songwriting."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "This is the special meeting that starts the 2026-2030 Council term. The newly elected Mayor and Councillors are set to take the oath of office and give opening speeches. For residents, the items to watch are the proposed 2027 Council meeting schedule and the appointments of Council members to regional bodies such as TransLink's Mayors' Council and the Metro Vancouver Board, and to the Port Moody Police Board. The agenda also asks Council to name who can sign for the City's bank accounts.",
+  "overview_ok": false,
+  "overview_rejected_for": [
+   "name not in source: mayors'"
+  ],
+  "prompt_version": "2"
+ },
  "video_file": "Stream.mp4"
 }

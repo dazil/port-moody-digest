@@ -150,5 +150,89 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T14:49:54+00:00",
+  "input_hash": "107a3f231cc40801",
+  "items": {
+   "1": {
+    "evidence": [
+     "You can view this meeting in the Brovold Room, City Hall, Third Floor,"
+    ],
+    "headline": "Youth Focus Committee meeting opens, in person and on Zoom",
+    "importance": "low",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: focus"
+    ],
+    "summary": "This is the start of the meeting. Residents can watch on Zoom by registering as a webinar participant, or attend in the Brovold Room at City Hall, 100 Newport Drive."
+   },
+   "12": {
+    "evidence": [
+     "Verbal Report: Chair, Working Group, and Recreation Coordinator"
+    ],
+    "headline": "Update on Orange Shirt Day / Truth and Reconciliation Day",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The committee chair, a working group and the City's Recreation Coordinator are scheduled to give a spoken update about the National Day for Truth and Reconciliation, also called Orange Shirt Day. The agenda gives no further details."
+   },
+   "13": {
+    "evidence": [
+     "Remembrance Day Event Update"
+    ],
+    "headline": "Update on the committee's Remembrance Day event",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The committee vice-chair and a working group are scheduled to give a spoken update about a Remembrance Day event. The agenda gives no further details."
+   },
+   "15": {
+    "evidence": [
+     "Report: Recreation Coordinator and Chair",
+     "Item 6.4 - 2026 Mayor's Youth Summit - Final Report.pdf"
+    ],
+    "headline": "Final report on the 2026 Mayor's Youth Summit",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The City's Recreation Coordinator and the committee chair are scheduled to present a report on the Mayor's Youth Summit. The attached document is titled as the final report for the 2026 summit, but its contents are not included in the agenda text."
+   },
+   "2": {
+    "evidence": [
+     "and extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Meeting opens with a territorial land acknowledgement",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting includes an acknowledgement that the City carries out its business on the ancestral and unceded homelands of several First Nations Peoples, including the Kwikwetlem, Tsleil-Waututh, Musqueam and Squamish."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the November 12, 2026, Youth Focus Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is a routine step. The committee is asked to adopt, meaning formally accept, the agenda for its November 12, 2026 meeting as it was circulated."
+   },
+   "6": {
+    "evidence": [
+     "THAT the minutes of the Youth Focus Committee meeting held on October 14, 2026, be adopted."
+    ],
+    "headline": "Committee asked to adopt minutes from October meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The committee is asked to adopt the minutes, which are the official written record of its October 14, 2026 meeting. Adopting them confirms they are accurate."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "This is a short agenda for the City's Youth Focus Committee, an advisory committee, not a Council meeting. The item residents are most likely to care about is the final report on the 2026 Mayor's Youth Summit. The committee is also due to hear verbal updates on its Orange Shirt Day and Remembrance Day activities.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": null
 }

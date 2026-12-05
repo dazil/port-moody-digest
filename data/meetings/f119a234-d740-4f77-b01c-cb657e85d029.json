@@ -1,4 +1,73 @@
 {
+ "decisions": {
+  "generated_at": "2026-12-05T14:49:54+00:00",
+  "input_hash": "ceda161aef2b2924",
+  "items": {
+   "30": {
+    "decision": "Council made changes to the Youth Focus Committee's 2026-2027 work plan to include results from the Mayor's Youth Summit, then approved the plan with those changes.",
+    "evidence": [
+     "Council provided amendments to the Youth Focus Committee's 2026-2027 work plan to integrate results from the Mayor's Youth Summit, and approved the work plan as amended."
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "31": {
+    "decision": "Council directed staff to pause short-term work on a Neighbourhood Energy Utility (NEU), which is a shared system that supplies energy to buildings in an area. New developments in the Moody Centre TOD area must still meet requirements so they are ready to connect if an NEU is built in the long term. Council also directed staff to revisit the idea if the business case, costs or technologies change, and approved $30,000 from the Green Municipal Fund to write the City's own NEU connection guidelines and set up a connection policy or service area bylaw.",
+    "evidence": [
+     "Council directed staff to pause further short-term work on the Neighbourhood Energy Utility (NEU)",
+     "approved the allocation of $30,000 from the Green Municipal Fund"
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "32": {
+    "decision": "Council looked at options for possibly adjusting the population projection in the Official Community Plan, the City's long-term plan for growth and land use. Council chose Option #1 and directed staff to report back in Q2 2027 with updated census data and in Q4 2027 with more information on development trends and updates to regional growth projections.",
+    "evidence": [
+     "Council then directed staff to report back in Q2 2027 with updated census data and in Q4 2027 with additional information on development trends and regional growth projection updates (Option #1)."
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "33": {
+    "decision": "Council received the 2025 annual report on the Climate Action Plan, which sets greenhouse gas reduction targets and actions for both City operations and the wider community. According to Province of British Columbia data from 2024, emissions across the community have fallen by 36% since 2007.",
+    "evidence": [
+     "Council received a report on the implementation of the Climate Action Plan",
+     "community-wide emissions have decreased by 36% since 2007"
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "34": {
+    "decision": "Council endorsed the final report on the arts and business initiative and approved recommendations for a 2026/2027 program. This includes $75,000 from the Arts Reserve to keep working toward an independent (\"arms-length\") Arts and Business Council. The next steps will include consultation with the arts community and the general public.",
+    "evidence": [
+     "Council endorsed a report on the arts and business initiative and approved the recommendations for a 2026/2027 program, including $75,000 in funding from the Arts Reserve",
+     "Consultation with the arts community and general public will be included in the next steps."
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "6": {
+    "decision": "For the Art at Council segment, a Polish-Canadian artist presented his piece \"Side Table Straw Marquetry Frog\", a table made of rye straw with a steel base finished in antique bronze. In March 2026 he was part of the group exhibition \"Polish - Canadian Art Fusion Exhibition\" at the Inlet Theatre Gallery in Port Moody.",
+    "evidence": [
+     "a table made of rye straw with a base made from steel and patinated with antique bronze",
+     "In March 2026, he participated in the group exhibition \"Polish - Canadian Art Fusion Exhibition\" at the Inlet Theatre Gallery in Port Moody."
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "7": {
+    "decision": "The Fire Chief gave Council an update on wildfire resilience and public education. Council received the information and directed staff to report back on how FireSmart assessment principles could be built into the Tree Protection Bylaw. (FireSmart is an approach for lowering wildfire risk around properties. The Tree Protection Bylaw is the City's rule for protecting trees.)",
+    "evidence": [
+     "Council received information from the Fire Chief about wildfire resilience and public education",
+     "directed staff to report back on the integration of firesmart assessment principles into the Tree Protection Bylaw"
+    ],
+    "ok": true,
+    "rejected_for": []
+   }
+  },
+  "model": "claude-opus-5-5",
+  "prompt_version": "2"
+ },
  "highlights": {
   "30": {
    "title": "2026-2027 Youth Focus Committee Work Plan"
@@ -434,5 +503,205 @@
    "video_start": 12995
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T14:49:54+00:00",
+  "input_hash": "98df2d34114cebae",
+  "items": {
+   "1": {
+    "evidence": [
+     "This meeting is open to the public for in-person attendance in Council Chambers at"
+    ],
+    "headline": "Meeting opens at City Hall and online",
+    "importance": "low",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: hall"
+    ],
+    "summary": "This is the formal start of the meeting. The public can watch the livestream, join online, or attend in person in Council Chambers at 100 Newport Drive."
+   },
+   "10": {
+    "evidence": [
+     "Special Council (to Close) – July 28, 2026;"
+    ],
+    "headline": "Council asked to adopt minutes from July 28 meetings",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt, or formally confirm as the official record, the minutes of the July 28, 2026 Special Council (to Close) meeting and the July 28, 2026 Regular Council meeting."
+   },
+   "11": {
+    "evidence": [
+     "7.1 – Affordable Housing Reserve Fund Funding Request for House of Omeed at 2340 Clarke Street; and"
+    ],
+    "headline": "Two items grouped for a single vote on the Consent Agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council may approve all Consent Agenda recommendations in one vote. This time they are a housing fund request for 2340 Clarke Street and the Youth Focus Committee work plan. Any member can ask to pull an item out for separate debate before the vote."
+   },
+   "2": {
+    "evidence": [
+     "extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Council opens with a territorial land acknowledgement",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting opens by recognizing that the City works on the ancestral and unceded homelands of eight First Nations and Peoples, including the Kwikwetlem and Tsleil-Waututh."
+   },
+   "23": {
+    "evidence": [
+     "Library Board – July 16, 2026"
+    ],
+    "headline": "Library Board minutes from July 16 included",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The agenda includes minutes from the July 16, 2026 Library Board meeting."
+   },
+   "24": {
+    "evidence": [
+     "re Regional Park Acquisitions and Expansions"
+    ],
+    "headline": "Resident's email about regional park acquisitions and expansions",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The agenda includes a July 20, 2026 email that a resident sent to Council about buying and expanding regional parks."
+   },
+   "25": {
+    "evidence": [
+     "Metro Vancouver Board in Brief, dated July 24, 2026"
+    ],
+    "headline": "Metro Vancouver Board summary from July 24",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The agenda includes Metro Vancouver's \"Board in Brief\" dated July 24, 2026. It is a summary of the regional board's business."
+   },
+   "27": {
+    "evidence": [
+     "During this time, the public is welcome to email Council at"
+    ],
+    "headline": "No closing public input period before the election",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "As at the start of the meeting, provincial election advertising rules mean there is no standing public input item between July 20 and the October 17 Local General Election. Residents can email Council instead."
+   },
+   "29": {
+    "evidence": [
+     "THAT up to $4,400 be allocated from the Affordable Housing Reserve Fund to support legal costs associated with the provision of nine (9) non-market residential units"
+    ],
+    "headline": "Up to $4,400 proposed for legal costs on nine affordable homes",
+    "importance": "high",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: agenda",
+     "name not in source: consent"
+    ],
+    "summary": "Council is asked to allocate up to $4,400 from the Affordable Housing Reserve Fund for House of Omeed at 2340 Clarke Street. The money would cover legal costs related to providing nine non-market residential units, which are homes priced below market rates. This item is on the Consent Agenda."
+   },
+   "30": {
+    "evidence": [
+     "THAT the 2026-2027 Youth Focus Committee Work Plan be approved"
+    ],
+    "headline": "Youth Focus Committee's 2026-2027 work plan up for approval",
+    "importance": "low",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: agenda",
+     "name not in source: consent"
+    ],
+    "summary": "Council is asked to approve the 2026-2027 work plan for the Youth Focus Committee. The Recreation Services Division recommends it. This item is on the Consent Agenda."
+   },
+   "31": {
+    "evidence": [
+     "cease further work regarding Neighbourhood Energy Utility (NEU) in the short-term;",
+     "AND THAT a maximum of $30,000 from the Green Municipal Fund, if awarded, be allocated"
+    ],
+    "headline": "Staff recommend pausing plans for a neighbourhood energy utility",
+    "importance": "high",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "A Neighbourhood Energy Utility (NEU) is a shared heating system serving many buildings. Council is asked to direct staff to stop work on it for now, while keeping rules that new developments in the Moody Centre TOD area be ready to connect if one is built later, and to revisit the idea if costs or technologies change. It is also asked to allocate up to $30,000 from the Green Municipal Fund, if that money is awarded, to write connection guidelines and a connection policy or service-area bylaw."
+   },
+   "32": {
+    "evidence": [
+     "THAT staff be directed to report back in Q2 2027 with updated Census data and in Q4 2027 with additional information on development trends and regional growth projection updates (Option #1)"
+    ],
+    "headline": "Council weighs whether to update long-term population projections",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Official Community Plan (OCP) is the City's long-range land-use plan. This report looks at whether to recalibrate the plan's 2050 population projection. Council is asked to direct staff to report back in Q2 2027 with updated Census data, and in Q4 2027 with more information on development trends and regional growth projections. The report calls this Option #1."
+   },
+   "33": {
+    "evidence": [
+     "regarding Climate Action Plan Implementation – 2025 Annual Report be received for information."
+    ],
+    "headline": "Climate Action Plan's 2025 annual report comes to Council",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Policy Planning Division is to present the 2025 annual report on putting the City's Climate Action Plan into practice. Council is asked to receive it for information, which means take note of it without making a decision."
+   },
+   "34": {
+    "evidence": [
+     "AND THAT up to $75,000 in 2027 funding be pre-approved from the Arts Reserve to continue the work and planning toward a sustainable arms-length Arts and Business Council with an established mandate."
+    ],
+    "headline": "Up to $75,000 proposed to keep building an Arts and Business Council",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to endorse, or formally support, a consultant report from BAM Inc. on arts and business research and pilot projects from 2025/26. It is also asked to pre-approve up to $75,000 in 2027 funding from the Arts Reserve to keep working toward an independent (arms-length) Arts and Business Council with an established mandate."
+   },
+   "4": {
+    "evidence": [
+     "be adopted as circulated."
+    ],
+    "headline": "Council asked to adopt tonight's agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is a routine step. Council is asked to adopt, or formally accept, the agenda for the September 29, 2026 meeting as circulated."
+   },
+   "6": {
+    "evidence": [
+     "two side tables made of straw marquetry, with bases made from steel and patinated with antique bronze"
+    ],
+    "headline": "Art at Council features straw marquetry side tables",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Councillor Kyla Knowles, Chair of the Arts, Culture, and Heritage Committee, is to present the evening's artwork. It is two side tables made of straw marquetry, a decorative inlay technique, on steel bases. A Polish-Canadian artist made them."
+   },
+   "7": {
+    "evidence": [
+     "regarding Community Wildfire Resilience and Public Education Update be received for information."
+    ],
+    "headline": "Fire Chief to update Council on wildfire resilience and public education",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Fire Chief is to give a presentation on community wildfire resilience and public education. Council is asked to receive it for information, which means take note of it without making a decision."
+   },
+   "8": {
+    "evidence": [
+     "there will not be a standing public input agenda item at Council meetings conducted between July 20 and the October 17 Local General Election."
+    ],
+    "headline": "No public input period before the October 17 election",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Provincial election advertising rules apply between July 20 and the October 17 Local General Election. During that time, Council meetings have no standing public input item. Residents can email Council instead."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "The items most likely to matter to residents at this September 29, 2026 meeting: a recommendation that staff stop work on a Neighbourhood Energy Utility for now; a report on whether to update the population estimates in the Official Community Plan 2050; and a request for up to $75,000 from the Arts Reserve for 2027. The Consent Agenda also includes up to $4,400 from the Affordable Housing Reserve Fund for legal costs tied to nine non-market homes at 2340 Clarke Street. Council will also hear about wildfire resilience and receive the Climate Action Plan's 2025 annual report.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": "Meeting-Stream.mp4"
 }

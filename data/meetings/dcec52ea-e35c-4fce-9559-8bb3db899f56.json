@@ -120,5 +120,91 @@
    "video_start": 13239
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T14:49:54+00:00",
+  "input_hash": "3883f0edaa07feff",
+  "items": {
+   "10": {
+    "evidence": [
+     "Motion Served by Councillor Morrison – Single-Egress Stairwell Restriction Review",
+     "Provisional 2027 Capital Plan Approval"
+    ],
+    "headline": "Committees to take up stairwell rule review and 2027 capital plan",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting will pause so Council can hold its other scheduled committee meetings. Council in Committee will take up a motion from Councillor Morrison on a \"Single-Egress Stairwell Restriction Review\", and Finance Committee will consider the \"Provisional 2027 Capital Plan Approval\". This agenda does not give details of either item; they are on the separate committee agendas."
+   },
+   "11": {
+    "evidence": [
+     "The Council Standing Committee meeting will reconvene following the Council in Committee meeting to consider the remainder of the agenda."
+    ],
+    "headline": "Meeting resumes after the other committee meetings",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Council Standing Committee meeting will resume after the Council in Committee meeting to deal with the rest of its agenda."
+   },
+   "13": {
+    "evidence": [
+     "THAT the recommendations approved at the Finance Committee and Council in Committee meetings of December 1, 2026, be ratified."
+    ],
+    "headline": "Council asked to confirm December 1 committee recommendations",
+    "importance": "medium",
+    "ok": false,
+    "rejected_for": [
+     "number not in source: 2027"
+    ],
+    "summary": "Council is asked to ratify, or formally confirm, the recommendations approved earlier that day at the Finance Committee and Council in Committee meetings. Those meetings include the stairwell restriction motion and the provisional 2027 capital plan."
+   },
+   "2": {
+    "evidence": [
+     "extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Meeting opens by acknowledging First Nations' traditional territory",
+    "importance": "low",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: nations'"
+    ],
+    "summary": "The meeting opens with a statement that the City does its business on the ancestral and unceded homelands of several First Nations, including the Kwikwetlem, Tsleil-Waututh, Musqueam, Squamish, Katzie, Kwantlen, Qayqayt and Sto:lo Peoples."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the Council Standing Committee meeting of December 1, 2026, be adopted as circulated;"
+    ],
+    "headline": "Council asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt the agenda as circulated, which is a routine step to set the order of business. It is also asked to receive for information the package of extra documents handed out at the meeting, called the \"on-table package\", dated December 1, 2026."
+   },
+   "5": {
+    "evidence": [
+     "Members of the public wishing to address Council during the Public Input period will be allowed two minutes to speak."
+    ],
+    "headline": "Residents can speak to Council for two minutes each",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Members of the public may address Council during the Public Input period for two minutes each. Written submissions will be provided at the meeting under the City's policy on written public input. The item also reminds the public that comments should focus on issues rather than individuals and follow the City's respectful communications and workplace policies."
+   },
+   "9": {
+    "evidence": [
+     "Council Standing Committee - Minutes - 2026 11 17 - DRAFT.pdf"
+    ],
+    "headline": "Council asked to adopt minutes of November 17 meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt the minutes of its November 17, 2026 Council Standing Committee meeting. Adopting minutes is a routine step that accepts them as the official record of that meeting."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "The items most likely to matter to residents appear in other committee meetings that take place during this one. They are a motion from Councillor Morrison asking for a review of the \"Single-Egress Stairwell Restriction\" and the \"Provisional 2027 Capital Plan Approval\" at Finance Committee. At the end of the meeting, Council is asked to ratify, or formally confirm, the recommendations from those meetings. Residents can also speak for two minutes each during Public Input.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": "Encoder_CSC_2026-12-01-06-36.mp4"
 }
