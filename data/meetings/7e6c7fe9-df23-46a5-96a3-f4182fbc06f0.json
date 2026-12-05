@@ -177,5 +177,110 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T15:17:01+00:00",
+  "input_hash": "ab66bcb9aa23346d",
+  "items": {
+   "1": {
+    "evidence": [
+     "view the meeting in the Parkview Room, 2nd Floor, City Hall, 100 Newport Drive, Port Moody."
+    ],
+    "headline": "Finance Committee meeting opens",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is the formal start of the meeting. Residents can watch the livestream, join the webinar, or attend in the Parkview Room, 2nd Floor, City Hall, 100 Newport Drive, Port Moody."
+   },
+   "10": {
+    "evidence": [
+     "be referred to the Council Standing Committee meeting of July 21, 2026, for ratification."
+    ],
+    "headline": "Committee decisions to be sent onward for ratification",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to refer the recommendations it approves at this meeting to the Council Standing Committee meeting of July 21, 2026, for ratification. Ratification means formal confirmation by that committee."
+   },
+   "12": {
+    "evidence": [
+     "THAT the report dated July 21, 2026, from the Finance and Technology Department – Financial Services Division regarding 2026 Financial Plan Forecast be received for information."
+    ],
+    "headline": "Staff report on how the City's 2026 budget is tracking",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is set to hear a presentation and is asked to receive, for information, a report from the Financial Services Division. The report is the forecast for the City's 2026 Financial Plan."
+   },
+   "13": {
+    "evidence": [
+     "THAT a maximum of $30,000 from the awarded Tire Stewardship BC (TSBC) Grant be allocated to complete the required work on the Art Wilkinson Playground project",
+     "AND THAT Council approve an additional $25,500 to be sourced from the Asset Reserve – Parks Envelope to support swing set upgrades and swing surface replacement at the Art Wilkinson Playground."
+    ],
+    "headline": "Grant money and reserve funds proposed for Art Wilkinson Playground",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to allocate up to $30,000 from a Tire Stewardship BC grant to finish required work on the Art Wilkinson Playground project. It is also asked to have Council approve an additional $25,500 from the City's Asset Reserve – Parks Envelope for swing set upgrades and new surfacing under the swings."
+   },
+   "14": {
+    "evidence": [
+     "regarding Contract Awards over $200,000 – June 1, 2026, to June 30, 2026, be received for information."
+    ],
+    "headline": "List of City contracts over $200,000 awarded in June",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to receive, for information, a memo from the Corporate Purchasing and Risk Management Division. The memo lists contracts over $200,000 awarded from June 1, 2026 to June 30, 2026."
+   },
+   "15": {
+    "evidence": [
+     "THAT the letter dated June 11, 2026, from the Port Moody Police Board regarding Budget Amendment request for IT Server Replacement Project be received for information."
+    ],
+    "headline": "Police Board letter asks for budget change to replace IT servers",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to receive, for information, a letter dated June 11, 2026 from the Port Moody Police Board. The letter is about a request to amend the budget for a project to replace IT servers. Receiving a letter for information means noting it without making a decision on it."
+   },
+   "3": {
+    "evidence": [
+     "THAT the agenda of the July 21, 2026, Finance Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt the agenda for the July 21, 2026 meeting as circulated. This means formally accepting the list of items it will deal with."
+   },
+   "5": {
+    "evidence": [
+     "THAT the minutes of the Finance Committee meeting of June 16, 2026, be adopted."
+    ],
+    "headline": "Committee to adopt minutes of June 16 meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt the minutes of its June 16, 2026 meeting. This makes the draft record of that meeting the official one."
+   },
+   "6": {
+    "evidence": [
+     "The Committee may adopt in one motion all recommendations appearing on the Consent Agenda",
+     "4.2 – Art Wilkinson Tire Stewardship British Columbia Grant Allocation and Request for Additional Funds; and"
+    ],
+    "headline": "Three routine finance items grouped for a single vote",
+    "importance": "low",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: playground"
+    ],
+    "summary": "The Committee is asked to approve, in one motion, the recommendations on three items. They are a police budget amendment letter, the Art Wilkinson Playground grant and funding request, and a list of contract awards over $200,000. Before the vote, any member can ask to pull an item out for separate discussion."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "At its July 21, 2026 meeting, the Finance Committee is asked to consider spending on the Art Wilkinson Playground. The plan is up to $30,000 from a Tire Stewardship BC grant plus an extra $25,500 from City reserves for swing upgrades. The Committee is also set to get a staff report on the forecast for the City's 2026 Financial Plan, a letter from the Port Moody Police Board asking for a budget change to replace police IT servers, and a list of contracts over $200,000 awarded in June 2026.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": "Encoder_CSC_2026-07-21-07-57.mp4"
 }

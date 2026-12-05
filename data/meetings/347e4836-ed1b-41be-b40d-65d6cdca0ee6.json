@@ -132,5 +132,81 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T15:17:01+00:00",
+  "input_hash": "8e43902fa5fb9cc4",
+  "items": {
+   "1": {
+    "evidence": [
+     "You can view this meeting in the Brovold Room, City Hall, Third Floor,",
+     "100 Newport Drive, Port Moody."
+    ],
+    "headline": "Meeting opens; watch in person or on Zoom",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is the formal start of the meeting. Residents can register to watch on Zoom or attend in person in the Brovold Room, City Hall, Third Floor, 100 Newport Drive, Port Moody."
+   },
+   "13": {
+    "evidence": [
+     "HUB Presentation",
+     "Presentation to be distributed on-table"
+    ],
+    "headline": "Committee to hear a presentation from HUB",
+    "importance": "medium",
+    "ok": false,
+    "rejected_for": [
+     "quote too short to verify: 'HUB Presentation'"
+    ],
+    "summary": "The Committee is scheduled to hear a presentation from HUB. The presentation will be handed out at the meeting, so the agenda does not describe what it covers."
+   },
+   "14": {
+    "evidence": [
+     "School Traffic Safety Program Update",
+     "Attached document (title only): Seaview Active School Travel Plan Draft.pdf"
+    ],
+    "headline": "Staff update on school traffic safety; draft Seaview travel plan",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "City staff are scheduled to give a spoken update on the School Traffic Safety Program. A draft Seaview Active School Travel Plan is attached, but the agenda includes only its title."
+   },
+   "2": {
+    "evidence": [
+     "extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Territorial land acknowledgement",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting is scheduled to open with a statement recognizing that the City carries out its business on the ancestral and unceded homelands of several First Nations, including the Kwikwetlem, Tsleil-Waututh, Musqueam, Squamish, Katzie, Kwantlen, Qayqayt and Sto:lo Peoples."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the July 17, 2026, Transportation Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt the agenda as circulated, meaning it would formally accept the list of items for this meeting. The recommendation refers to the \"July 17, 2026\" meeting, but this agenda is listed for June 17, 2026."
+   },
+   "6": {
+    "evidence": [
+     "THAT the minutes of the Transportation Committee meeting held on May 20, 2026, be adopted."
+    ],
+    "headline": "Committee asked to adopt minutes from May 20 meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt the minutes of its May 20, 2026 meeting. Adopting minutes means accepting them as the official record of that meeting. A draft of the minutes is attached."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "This Transportation Committee agenda has two items most likely to interest residents. City staff are scheduled to give a spoken update on the School Traffic Safety Program, with a draft Seaview Active School Travel Plan attached. HUB is also scheduled to give a presentation. The other items are routine meeting business.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": null
 }

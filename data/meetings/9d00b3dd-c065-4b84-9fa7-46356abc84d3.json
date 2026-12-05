@@ -1,4 +1,88 @@
 {
+ "decisions": {
+  "generated_at": "2026-12-05T15:17:01+00:00",
+  "input_hash": "c0d63ca4adaeb4d4",
+  "items": {
+   "30": {
+    "decision": "Council adopted (gave final approval to) a zoning change for 3055 Murray Street (Mosaic Moody Yards). Building 3 can now have general commercial uses, such as shops or businesses, on its ground floor.",
+    "evidence": [
+     "Council adopted a Zoning Amendment Bylaw to expand the permitted principal uses for Building 3 to permit general commercial on the ground floor."
+    ],
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv"
+    ]
+   },
+   "32": {
+    "decision": "Council adopted a rezoning bylaw for 2914 St. Johns Street (Anthem Moody Centre TOD, by Anthem Properties) to allow a high-density building with a mix of uses in the Moody Centre TOD area. TOD means transit-oriented development, building near transit. Council also adopted the related Housing Agreement Bylaw and approved the next steps toward issuing the Development Permit and Development Agreement.",
+    "evidence": [
+     "Council adopted a rezoning bylaw to facilitate the development of a high-density mixed-use development in the Moody Centre TOD area.",
+     "Council also adopted the related Housing Agreement Bylaw, and authorized next steps to issue the Development Permit and Development Agreement"
+    ],
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv"
+    ]
+   },
+   "35": {
+    "decision": "Council received a summary of what people said in the first round of public consultation on the People, Dogs, and Public Spaces Strategy. The strategy will guide decisions on parks and trails, off-leash areas, dog-friendly amenities, bylaw enforcement and community education, and a second round of consultation is expected in early 2027.",
+    "evidence": [
+     "Council received a summary of feedback received during the first phase of engagement for the People, Dogs, and Public Spaces Strategy.",
+     "Watch for Phase 2 public engagement in early 2027."
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "36": {
+    "decision": "Council adopted a new Invasive Species Management Strategy (ISMS). It builds on the City's existing program for managing invasive species, identifies gaps, and sets out a citywide framework to guide work across City departments to restore natural areas.",
+    "evidence": [
+     "Council adopted the new ISMS strategy to build on the City’s existing invasive species management program, identify gaps, and establish a comprehensive framework to guide ecological restoration initiatives across City departments."
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "40": {
+    "decision": "Council received a summary of feedback from the public and from interested groups on a new Amenity Cost Charges (ACC) program. ACCs are fees on development, regulated by the province, that help pay for amenities in growing areas. Council gave three readings to the new ACC Bylaw and to an updated DCC Reduction Bylaw that would allow eligible developments to pay reduced ACCs. Three readings are early approval steps that come before a bylaw's final adoption.",
+    "evidence": [
+     "gave three readings to the new ACC Bylaw",
+     "Council also gave three readings to an updated DCC Reduction Bylaw, to allow for reductions in ACCs for eligible developments."
+    ],
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv",
+     "outcome word not in source: adopt"
+    ]
+   },
+   "41": {
+    "decision": "Council gave the Port Moody Legion (Branch 119) a commemorative plaque to mark the 100th anniversary of the Royal Canadian Legion.",
+    "evidence": [
+     "Council presented the Port Moody Legion (Branch 119) with a commemorative plaque in recognition of the 100th anniversary of the Royal Canadian Legion."
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "6": {
+    "decision": "For the Art at Council feature, a member of the Tri-Cities Pride Youth Committee presented \"Nourish to Flourish,\" a multimedia tree painted on canvas. People at Port Moody Youth Pride helped make it by painting leaves or writing messages on ribbons tied to the roots, sharing their experiences of identity, community and support.",
+    "evidence": [
+     "presented Nourish to Flourish, a co-created multimedia tree on canvas",
+     "Attendees of Port Moody Youth Pride were invited to paint a leaf for the tree and/or write a message on a ribbon attached to the roots"
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "7": {
+    "decision": "Council and the Chair of the Youth Focus Committee gave the 2026 Youth Scholarship Award to a Coquitlam resident who graduated from Port Moody Secondary School (PMSS) in June.",
+    "evidence": [
+     "with the 2026 Youth Scholarship Award",
+     "who graduated from Port Moody Secondary School (PMSS) in June"
+    ],
+    "ok": true,
+    "rejected_for": []
+   }
+  },
+  "model": "claude-opus-5-5",
+  "prompt_version": "2"
+ },
  "highlights": {
   "30": {
    "title": "Adoption of Bylaw No. 3544 – Rezoning Text Amendment"
@@ -604,5 +688,271 @@
    "video_start": 8576
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T15:17:01+00:00",
+  "input_hash": "2f834975c5543bca",
+  "items": {
+   "1": {
+    "evidence": [
+     "This meeting is open to the public for in-person attendance in Council Chambers at"
+    ],
+    "headline": "Meeting opens; public can attend in person or watch online",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting is called to order. The public can attend in person in Council Chambers at 100 Newport Drive, or watch the livestream or join the webinar."
+   },
+   "10": {
+    "evidence": [
+     "THAT the minutes of the following meetings be adopted:"
+    ],
+    "headline": "Council to adopt minutes of five June meetings",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt the minutes of five meetings held between June 16 and June 25, 2026, including several closed meetings. Adopting minutes confirms them as the official record."
+   },
+   "11": {
+    "evidence": [
+     "Council may adopt in one motion all recommendations appearing on the Consent Agenda"
+    ],
+    "headline": "Eleven routine items grouped for a single vote",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Consent Agenda groups items 7.1 to 7.11 so that Council can deal with them all in one motion. Any member can ask for an item to be removed for separate debate. Council is asked to approve the recommendations in all of these items together."
+   },
+   "18": {
+    "evidence": [
+     "the City Hall theme lighting illuminated Blue on July 25, 2026, in recognition of World Drowning Prevention Day."
+    ],
+    "headline": "City Hall may light up blue for World Drowning Prevention Day",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Lifesaving Society – BC and Yukon Branch has asked for commemorative lighting. Council is asked to receive the request and to approve lighting City Hall blue on July 25, 2026, for World Drowning Prevention Day."
+   },
+   "2": {
+    "evidence": [
+     "extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Territorial land acknowledgement",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting opens by acknowledging that the City does its business on the ancestral and unceded homelands of the Kwikwetlem, Tsleil-Waututh, Musqueam, Squamish, Katzie, Kwantlen, Qayqayt and Sto:lo Peoples."
+   },
+   "23": {
+    "evidence": [
+     "Library Board – May 21, 2026"
+    ],
+    "headline": "Minutes from Climate Action Committee and Library Board meetings",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The agenda includes minutes from Climate Action Committee meetings on March 30 and April 27, 2026, and from the Library Board meeting on May 21, 2026."
+   },
+   "25": {
+    "evidence": [
+     "Metro Vancouver Board in Brief, dated June 26, 2026"
+    ],
+    "headline": "Metro Vancouver Board in Brief from June 26, 2026",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The agenda includes the Metro Vancouver Board in Brief dated June 26, 2026, which is a summary from the regional board."
+   },
+   "27": {
+    "evidence": [
+     "Please go to the Council Meetings page for information on how to participate."
+    ],
+    "headline": "Second public input period",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "There is a second chance for members of the public to address Council. Information on how to take part is on the Council Meetings page."
+   },
+   "29": {
+    "evidence": [
+     "update the process for submission of Council Motions"
+    ],
+    "headline": "Changes proposed to how Council meetings are run",
+    "importance": "low",
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv",
+     "outcome word not in source: adopt"
+    ],
+    "summary": "Council is asked to give first, second and third reading to Bylaw No. 3536, which amends the Council Procedure Bylaw. These three readings are early approval steps, and the bylaw would still need final adoption later. The changes are described as housekeeping changes and an update to the process for submitting Council Motions."
+   },
+   "30": {
+    "evidence": [
+     "to further facilitate the rezoning of 3055 Murray Street (CD82)."
+    ],
+    "headline": "Final adoption proposed for zoning change at 3055 Murray Street",
+    "importance": "high",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt Bylaw No. 3544, a text amendment to the zoning for 3055 Murray Street (Mosaic Moody Yards, zone CD82). Adoption is the final step that makes a bylaw take effect. The agenda says only that the bylaw is meant to further facilitate the rezoning of the site."
+   },
+   "31": {
+    "evidence": [
+     "for the purpose of conducting the 2026 General Local Election"
+    ],
+    "headline": "Deputy election officers to be appointed for 2026 local election",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to appoint three City staff members as Deputy Chief Election Officers to help run the 2026 General Local Election in Port Moody."
+   },
+   "32": {
+    "evidence": [
+     "from General Commercial (C3) to Comprehensive Development Zone 99 (CD99) to allow for the development of a high-density mixed-use project.",
+     "AND THAT Development Permit No. DP000106 be authorized for issuance;"
+    ],
+    "headline": "Final approvals proposed for Anthem high-density project at 2914 St. Johns",
+    "importance": "high",
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv"
+    ],
+    "summary": "Council is asked to adopt Bylaw No. 3538, which rezones a lot in the Moody Centre Transit-Oriented Development Area from General Commercial (C3) to CD99 to allow a high-density mixed-use project. Council is also asked to adopt Housing Agreement Bylaw No. 3545 (Market Rental) and to authorize issuing Development Permit No. DP000106. Adoption is the final step that makes a bylaw take effect."
+   },
+   "33": {
+    "evidence": [
+     "AND THAT the 2026-2027 Youth Focus Committee be asked to review this report and bring forward its annual Work Plan in Fall 2026."
+    ],
+    "headline": "Youth Focus Committee annual report for 2025-2026",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to receive the Youth Focus Committee's 2025-2026 annual report for information, meaning it formally accepts the report without taking further action. Council is also asked to have the 2026-2027 committee review the report and bring forward its work plan in Fall 2026."
+   },
+   "34": {
+    "evidence": [
+     "regarding Metro Vancouver’s Draft Solid Waste Management Plan 2026 be received for information."
+    ],
+    "headline": "Report on Metro Vancouver's draft regional garbage and recycling plan",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to receive for information a staff report on Metro Vancouver's Draft Solid Waste Management Plan 2026. Receiving the report means formally accepting it without taking further action."
+   },
+   "35": {
+    "evidence": [
+     "regarding People, Dogs, and Public Spaces Strategy Phase One Engagement Summary be received for information."
+    ],
+    "headline": "First-round public feedback on the dogs and public spaces strategy",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to receive for information a Parks Division report summarizing Phase One public engagement on the People, Dogs, and Public Spaces Strategy. Receiving the report means formally accepting it without taking further action."
+   },
+   "36": {
+    "evidence": [
+     "THAT the City of Port Moody Invasive Species Management Strategy be approved"
+    ],
+    "headline": "Final Invasive Species Management Strategy up for approval",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to approve the City's Invasive Species Management Strategy, presented by the Environment Division. A draft version went to the June 16, 2026 Committee meeting."
+   },
+   "37": {
+    "evidence": [
+     "regarding 2026 Extension of the Licensing Agreement for the Designated Anchorage Area be received for information."
+    ],
+    "headline": "Update on extending the designated anchorage area licence",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to receive for information a memo about the 2026 extension of the licensing agreement for the Designated Anchorage Area. Receiving the memo means formally accepting it without taking further action."
+   },
+   "38": {
+    "evidence": [
+     "a bylaw to appropriate for expenditure from the Development Cost Charge (DCC) Reserve Fund for the purpose of paying the capital costs of parkland acquisitions."
+    ],
+    "headline": "Bylaw proposed to spend development charge reserves on buying parkland",
+    "importance": "medium",
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv",
+     "outcome word not in source: adopt"
+    ],
+    "summary": "Council is asked to give first, second and third reading to Bylaw No. 3555. The bylaw would allow money from the Development Cost Charge Reserve Fund to be spent on the capital costs of buying parkland. These three readings are early approval steps, and the bylaw would still need final adoption later."
+   },
+   "39": {
+    "evidence": [
+     "remit the 2026 Annual Dues of $2,767.80"
+    ],
+    "headline": "City to renew regional local government association membership",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to renew the City's membership in the Lower Mainland Local Government Association and to pay the 2026 annual dues of $2,767.80."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the Regular Council meeting of Tuesday, July 14, 2026, be adopted as circulated."
+    ],
+    "headline": "Council to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt the agenda for the meeting as circulated. This is a routine procedural step."
+   },
+   "40": {
+    "evidence": [
+     "Bylaw No. 3551, a bylaw to impose Amenity Cost Charges.",
+     "to allow for reductions in Amenity Cost Charges for eligible developments."
+    ],
+    "headline": "New Amenity Cost Charges on development proposed, with possible reductions",
+    "importance": "high",
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv",
+     "outcome word not in source: adopt"
+    ],
+    "summary": "Council is asked to give first, second and third reading to Bylaw No. 3551, which would impose Amenity Cost Charges, and to Bylaw No. 3550, which would allow reductions in those charges for eligible developments. These three readings are early approval steps, and the bylaws would still need final adoption later. Council is also asked to receive for information the feedback from an information session held on May 4, 2026."
+   },
+   "6": {
+    "evidence": [
+     "Nourish to Flourish, a co-created multimedia tree on canvas."
+    ],
+    "headline": "Art at Council: multimedia tree artwork about queer youth",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Councillor Kyla Knowles, Chair of the Arts, Culture, and Heritage Committee, is to give a verbal report on \"Nourish to Flourish,\" a co-created multimedia tree on canvas. Its leaves represent diversity of identity and pride, and its roots represent the supports that help queer youth grow."
+   },
+   "7": {
+    "evidence": [
+     "Presentation – 2026 Port Moody Youth Scholarship"
+    ],
+    "headline": "Presentation on the 2026 Port Moody Youth Scholarship",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Chair of the Youth Focus Committee is to give a presentation on the 2026 Port Moody Youth Scholarship."
+   },
+   "8": {
+    "evidence": [
+     "Members of the public wishing to address Council during the Public Input period will be allowed two minutes to speak."
+    ],
+    "headline": "Public input: residents can speak for two minutes",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Members of the public can speak to Council for two minutes each or send written submissions. Council is asked to receive the written submissions for information, which means formally accepting them without taking any further action."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "The items most likely to matter to residents at this July 14, 2026 Regular Council meeting are a proposed new Amenity Cost Charges bylaw and a related reductions bylaw (item 40), which Council is asked to give its first three readings. Council is also asked to give final adoption to a rezoning, a rental housing agreement and a development permit for a high-density mixed-use project at 2914 St. Johns Street (Anthem Moody Centre), and to a zoning text change for 3055 Murray Street (Mosaic Moody Yards). Other items include a bylaw to spend development charge reserve money on parkland purchases, a proposed Invasive Species Management Strategy, and a summary of early public feedback on the People, Dogs, and Public Spaces Strategy.",
+  "overview_ok": false,
+  "overview_rejected_for": [
+   "number not in source: 40"
+  ],
+  "prompt_version": "2"
+ },
  "video_file": "Council_2026-07-14-09-55.mp4"
 }

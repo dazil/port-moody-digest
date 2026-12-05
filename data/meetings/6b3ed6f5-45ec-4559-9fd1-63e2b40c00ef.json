@@ -129,5 +129,80 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T15:17:01+00:00",
+  "input_hash": "06fb7cddd71ccd2b",
+  "items": {
+   "1": {
+    "evidence": [
+     "view the meeting in the Parkview Room, 2nd Floor, City Hall, 100 Newport Drive, Port Moody."
+    ],
+    "headline": "Meeting opens; watch online or attend at City Hall",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is the formal start of the meeting. Residents can watch the livestream, join the webinar, or attend in person in the Parkview Room, 2nd Floor, City Hall, 100 Newport Drive, Port Moody."
+   },
+   "10": {
+    "evidence": [
+     "the draft Port Moody Invasive Species Management Strategy as attached to the report dated June 16, 2026",
+     "report back to Council at an upcoming Regular Council meeting with a final version of the Invasive Species Management Strategy for consideration of adoption."
+    ],
+    "headline": "Draft plan for managing invasive species in Port Moody",
+    "importance": "medium",
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: endors"
+    ],
+    "summary": "The Environment Division will present a draft Invasive Species Management Strategy, and the Committee is asked to receive it for information, which means formally accepting the report without endorsing it. Staff would then work Council's feedback into the strategy and bring a final version to an upcoming Regular Council meeting so Council can consider adopting it."
+   },
+   "13": {
+    "evidence": [
+     "THAT the Draft Major Civic Facilities Roadmap be brought to a future Regular Council meeting for approval",
+     "AND THAT the Major Civic Facilities Roadmap be reviewed in alignment with the five-year Official Community Plan review process."
+    ],
+    "headline": "Draft roadmap for the City's major civic facilities",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "A consultant will present a Draft Major Civic Facilities Roadmap along with a report from the City Manager. The Committee is asked to recommend that the roadmap go to a future Regular Council meeting for approval. It is also asked to recommend that the roadmap be reviewed alongside the five-year review of the Official Community Plan, which is the City's long-term plan for land use and growth."
+   },
+   "3": {
+    "evidence": [
+     "be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is a routine step. The Committee is asked to adopt the agenda for its June 16, 2026 meeting as circulated, meaning it formally accepts the list of items it will discuss."
+   },
+   "5": {
+    "evidence": [
+     "Strategic Priorities Committee - Minutes - 2026 05 19 - DRAFT.pdf"
+    ],
+    "headline": "Committee asked to adopt minutes from May 19 meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is a routine step. The Committee is asked to adopt the minutes of its May 19, 2026 meeting, which means accepting them as the official record of that meeting. The minutes are attached in draft form."
+   },
+   "8": {
+    "evidence": [
+     "be referred to the Council Standing Committee meeting of June 16, 2026, for ratification."
+    ],
+    "headline": "Committee recommendations to be sent on for ratification",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is a procedural step. The Committee is asked to send the recommendations from this meeting to the Council Standing Committee meeting of June 16, 2026, for ratification, meaning a formal confirmation there."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "The items most likely to matter to residents at this June 16, 2026 Strategic Priorities Committee meeting are the Draft Major Civic Facilities Roadmap, a plan for the City's major civic buildings, and the draft Invasive Species Management Strategy. In both cases the Committee is being asked to send the plan forward to a future Regular Council meeting, not to give it final approval. The other items are routine meeting procedure.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": null
 }

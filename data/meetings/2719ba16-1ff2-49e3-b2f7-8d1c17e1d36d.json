@@ -197,5 +197,116 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T15:17:01+00:00",
+  "input_hash": "5aa8275bef6e3916",
+  "items": {
+   "1": {
+    "evidence": [
+     "You can view this meeting in the Brovold Room, City Hall, Third Floor,"
+    ],
+    "headline": "Meeting opens; watch online on Zoom or in person at City Hall",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is the formal start of the meeting. Residents can register to watch as a Zoom Video Webinar participant, or watch in person in the Brovold Room on the third floor of City Hall, 100 Newport Drive."
+   },
+   "13": {
+    "evidence": [
+     "Inspirations - Port Moody Peewee Players.pdf"
+    ],
+    "headline": "Presentation about the Port Moody Peewee Players",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The committee will hear a presentation in its \"Inspirations\" segment. The attached document is about the Port Moody Peewee Players."
+   },
+   "14": {
+    "evidence": [
+     "Verbal Report: Manager of Cultural Services"
+    ],
+    "headline": "Staff to give a spoken update reviewing the City's art studio",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Manager of Cultural Services will give a spoken (verbal) report on a review of the art studio. The agenda gives no other details."
+   },
+   "18": {
+    "evidence": [
+     "personal information about an identifiable individual who is being considered for a municipal award or honour"
+    ],
+    "headline": "Committee asked to close part of the meeting to the public",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The committee is asked to close part of the meeting to the public under section 90 of the Community Charter, the provincial law that sets out when local government meetings may be private. The stated reason is personal information about someone being considered for a municipal award or honour, or about someone offering the City a gift on condition of staying anonymous."
+   },
+   "19": {
+    "evidence": [
+     "Closed to the public pursuant to section 90(1)(b) of the Community Charter."
+    ],
+    "headline": "Closed-door item involving personal information",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This item will be discussed privately under section 90(1)(b) of the Community Charter, which covers personal information. The agenda gives no details."
+   },
+   "2": {
+    "evidence": [
+     "and extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Acknowledgement that the City works on Indigenous homelands",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting opens by acknowledging that the City does its business on the ancestral and unceded homelands of several Indigenous Peoples, including the Kwikwetlem, Tsleil-Waututh, Musqueam, Squamish, Katzie, Kwantlen, Qayqayt and Sto:lo."
+   },
+   "20": {
+    "evidence": [
+     "Closed to the public pursuant to section 90(1)(b) of the Community Charter."
+    ],
+    "headline": "Second closed-door item involving personal information",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This item will also be discussed privately under section 90(1)(b) of the Community Charter, which covers personal information. The agenda gives no details."
+   },
+   "21": {
+    "evidence": [
+     "Closed to the public pursuant to section 90(1)(b) of the Community Charter."
+    ],
+    "headline": "Third closed-door item involving personal information",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This item will also be discussed privately under section 90(1)(b) of the Community Charter, which covers personal information. The agenda gives no details."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the September 17, 2026, Arts, Culture, and Heritage Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The committee is asked to adopt (formally accept) the agenda for its September 17, 2026, meeting as circulated. This is a routine procedural step."
+   },
+   "6": {
+    "evidence": [
+     "THAT the minutes of the Arts, Culture, and Heritage Committee meeting held on July 9, 2026, be adopted."
+    ],
+    "headline": "Committee asked to adopt minutes from its July meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The committee is asked to adopt the minutes (the official written record) of its July 9, 2026, meeting. A draft copy of the minutes is attached."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "This is a meeting of the Arts, Culture, and Heritage Committee, an advisory committee of the City, not a full Council meeting. The item most likely to interest residents is a spoken update from the Manager of Cultural Services reviewing the City's art studio. There is also a presentation about the Port Moody Peewee Players. Part of the meeting is planned to be closed to the public to discuss personal information about people being considered for a municipal award or honour, or about a person offering the City a gift on condition of staying anonymous.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": null
 }

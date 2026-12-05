@@ -86,5 +86,66 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T15:17:01+00:00",
+  "input_hash": "bc29af8a2cdf19cb",
+  "items": {
+   "1": {
+    "evidence": [
+     "after Council passes a Resolution to Exclude the Public, the remainder of the meeting will be closed."
+    ],
+    "headline": "Meeting opens; public may attend only the opening portion",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting is called to order. Members of the public can attend the open part. Once Council passes a resolution to exclude the public, the rest of the meeting will be closed."
+   },
+   "11": {
+    "evidence": [
+     "Closed to the public pursuant to section 90(1)(k) of the Community Charter."
+    ],
+    "headline": "Private discussion about a proposed municipal service",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is scheduled to discuss the proposed provision of a municipal service in a closed session. The agenda does not say what the service is or give any other details."
+   },
+   "2": {
+    "evidence": [
+     "extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Territorial land acknowledgement",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting opens by acknowledging that the City works on the ancestral and unceded homelands of several First Nations Peoples, including the Kwikwetlem, Tsleil-Waututh and Musqueam."
+   },
+   "4": {
+    "evidence": [
+     "be adopted as circulated."
+    ],
+    "headline": "Council asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt the agenda for the Thursday, June 25, 2026 special meeting as circulated. This is a routine step that confirms the list of items for the meeting."
+   },
+   "5": {
+    "evidence": [
+     "negotiations and related discussions respecting the proposed provision of a municipal service that are at their preliminary stages"
+    ],
+    "headline": "Council asked to close the meeting to the public",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to vote to close the rest of the meeting under section 90 of the Community Charter, the provincial law that sets out when councils may meet privately. The stated reason is early-stage negotiations about the proposed provision of a municipal service, which Council could judge would harm the City's interests if discussed in public."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "This short special meeting exists so Council can go into a closed session. The main item is a private discussion about the City possibly providing a municipal service. The agenda says the negotiations are at an early stage and doesn't say what the service is. The other items are routine opening steps and the vote to exclude the public.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": null
 }

@@ -132,5 +132,83 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T15:17:01+00:00",
+  "input_hash": "99b07d2a1b7ef679",
+  "items": {
+   "1": {
+    "evidence": [
+     "You can view this meeting in the Brovold Room, City Hall, Third Floor,",
+     "You can register as a Zoom Video Webinar participant at this link."
+    ],
+    "headline": "Climate Action Committee meeting opens, with online and in-person viewing",
+    "importance": "low",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: action"
+    ],
+    "summary": "This is the formal start of the meeting. The public can register to watch on Zoom or view the meeting in person in the Brovold Room on the third floor of City Hall, 100 Newport Drive, Port Moody."
+   },
+   "13": {
+    "evidence": [
+     "Update on Parkland Strategy Implementation and Opportunity for Follow-Up Questions on Green Infrastructure Framework",
+     "Verbal Report: Project Manager"
+    ],
+    "headline": "Staff update on Parkland Strategy and green infrastructure questions",
+    "importance": "medium",
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: carried"
+    ],
+    "summary": "A City project manager is scheduled to give a spoken update on how the Parkland Strategy is being carried out. Committee members will also have a chance to ask follow-up questions about the Green Infrastructure Framework."
+   },
+   "14": {
+    "evidence": [
+     "Sustainability Student - Outreach to Oil and Propane Heated Buildings",
+     "Verbal Report: Senior Sustainability and Energy Team Lead"
+    ],
+    "headline": "Update on student outreach to oil- and propane-heated buildings",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The City's Senior Sustainability and Energy Team Lead is scheduled to give a spoken update on a sustainability student's outreach to buildings heated with oil or propane. The agenda gives no further details."
+   },
+   "2": {
+    "evidence": [
+     "extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Acknowledgement of Indigenous homelands where the City does its business",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting includes a statement recognizing that the City of Port Moody does its business on the ancestral and unceded homelands of several First Nations peoples, including the Kwikwetlem, Tsleil-Waututh, Musqueam and Squamish. The statement thanks them for the opportunity to work on this territory."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the July 27, 2026, Climate Action Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting's agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The committee is asked to adopt, meaning formally accept, the agenda for its July 27, 2026 meeting as circulated. This is a routine procedural step."
+   },
+   "6": {
+    "evidence": [
+     "THAT the minutes of the Climate Action Committee meeting held on June 22, 2026, be adopted."
+    ],
+    "headline": "Committee asked to adopt minutes from its June meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The committee is asked to adopt the minutes of its June 22, 2026 meeting. Adopting minutes means accepting them as the official record of that meeting."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "This agenda is for Port Moody's Climate Action Committee, not City Council. The items most likely to interest residents are two spoken updates from City staff. One covers how the City is carrying out its Parkland Strategy and gives members a chance to ask follow-up questions about the Green Infrastructure Framework. The other is about a sustainability student contacting buildings heated with oil or propane. The rest of the agenda is routine procedure.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": null
 }

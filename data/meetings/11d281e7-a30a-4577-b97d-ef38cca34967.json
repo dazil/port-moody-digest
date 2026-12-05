@@ -173,5 +173,108 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T15:17:01+00:00",
+  "input_hash": "7c5c6a381196300d",
+  "items": {
+   "1": {
+    "evidence": [
+     "You can view this meeting in the Brovold Room, City Hall, Third Floor,",
+     "You can register as a Zoom Video Webinar participant at this link."
+    ],
+    "headline": "Seniors Focus Committee meeting opens, with in-person and Zoom options",
+    "importance": "low",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: focus"
+    ],
+    "summary": "This item opens the meeting. Residents can register to join as a Zoom Video Webinar participant or watch in person in the Brovold Room, City Hall, Third Floor, 100 Newport Drive, Port Moody."
+   },
+   "10": {
+    "evidence": [
+     "Work Plan: Attached for information"
+    ],
+    "headline": "Staff updates, with the committee's 2026 work plan attached",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "City staff are scheduled to give updates. The committee's 2026 Work Plan is attached for information only, so no decision is requested."
+   },
+   "14": {
+    "evidence": [
+     "Presentation: Senior Social Planner",
+     "Link: Happy Cities - Port Moody Social Wellbeing Design Guidelines"
+    ],
+    "headline": "City social planner to present on housing and funding sources",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The City's Senior Social Planner is scheduled to give a presentation on housing and funding sources. The agenda links to the Happy Cities \"Port Moody Social Wellbeing Design Guidelines\" but does not describe what the presentation will cover."
+   },
+   "15": {
+    "evidence": [
+     "Sidewalk Accessibility Working Group Report",
+     "Presentation: Sidewalk Accessibility Working Group"
+    ],
+    "headline": "Working group to report on sidewalk accessibility",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The committee's Sidewalk Accessibility Working Group is scheduled to give a presentation. The agenda does not include details of its findings."
+   },
+   "16": {
+    "evidence": [
+     "2026 Annual Report - Seniors Focus Committee",
+     "Report: Recreation Coordinator"
+    ],
+    "headline": "Seniors Focus Committee's 2026 Annual Report to be presented",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "A Recreation Coordinator is scheduled to present the committee's 2026 Annual Report. The agenda attaches the report by title only and does not describe what it contains."
+   },
+   "2": {
+    "evidence": [
+     "The City of Port Moody carries out our business on the ancestral and unceded homelands of the"
+    ],
+    "headline": "Committee opens with a territorial land acknowledgement",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting begins by acknowledging that the City works on the ancestral and unceded homelands of several First Nations, including the Kwikwetlem, Tsleil-Waututh, Musqueam, Squamish, Katzie, Kwantlen, Qayqayt and Sto:lo Peoples."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the September 2, 2026, Seniors Focus Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": false,
+    "rejected_for": [
+     "number not in source: 03",
+     "number not in source: 09"
+    ],
+    "summary": "The committee is asked to adopt the agenda as circulated, meaning it would confirm the list of items for the meeting. The motion refers to a September 2, 2026 meeting, while the meeting is listed for 2026-09-03."
+   },
+   "6": {
+    "evidence": [
+     "THAT the minutes of the Seniors Focus Committee meeting held on July 2, 2026, be adopted."
+    ],
+    "headline": "Committee asked to adopt minutes from July 2 meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The committee is asked to adopt the minutes of its July 2, 2026 meeting. Adopting minutes confirms them as the official record of that meeting."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "This agenda is for the City's Seniors Focus Committee, an advisory committee, not a Council meeting. The items most relevant to residents are a presentation from the City's Senior Social Planner on housing and funding sources, a report from the committee's Sidewalk Accessibility Working Group, and the committee's 2026 Annual Report. Note that the meeting is listed for 2026-09-03, but the agenda motion refers to a September 2, 2026 meeting.",
+  "overview_ok": false,
+  "overview_rejected_for": [
+   "number not in source: 03",
+   "number not in source: 09"
+  ],
+  "prompt_version": "2"
+ },
  "video_file": null
 }

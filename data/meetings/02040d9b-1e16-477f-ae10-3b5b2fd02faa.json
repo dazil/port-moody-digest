@@ -150,5 +150,94 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T15:17:01+00:00",
+  "input_hash": "08b52e359bd24062",
+  "items": {
+   "1": {
+    "evidence": [
+     "You can view this meeting in the Brovold Room, City Hall, Third Floor,",
+     "100 Newport Drive, Port Moody."
+    ],
+    "headline": "Meeting opens; watch online or at City Hall",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is the start of the meeting. People can register to join online as Zoom webinar participants or watch in person in the Brovold Room on the third floor of City Hall at 100 Newport Drive."
+   },
+   "13": {
+    "evidence": [
+     "Office and Hotel Discussion",
+     "Hotels Cdn National Outlook - Q3 2025.pdf"
+    ],
+    "headline": "CBRE experts to present on office and hotel markets",
+    "importance": "medium",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: canadian"
+    ],
+    "summary": "Two representatives of the real estate firm CBRE, one from its office properties group and one from its hotel advisory services, are scheduled to give a presentation on office and hotel markets. The attached documents are titled as Vancouver office figures and a Canadian national hotel outlook for Q3 2025. Only the document titles are provided, not their contents."
+   },
+   "14": {
+    "evidence": [
+     "Memo: Short-Term Rentals Working group",
+     "Memo to be distributed on-table."
+    ],
+    "headline": "Short-Term Rentals Working Group memo to be discussed",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee will consider a memo about short-term rentals from the Short-Term Rentals Working Group. The memo was not included with the agenda and will be handed out at the meeting, so its contents are not available."
+   },
+   "15": {
+    "evidence": [
+     "Memo: Manager of Economic Development",
+     "2026 Spike Business Awards Program.pdf"
+    ],
+    "headline": "Update on the 2026 Spike Business Awards",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Manager of Economic Development will give the Committee a memo with an update on the Spike Awards. The attached document is titled as the 2026 Spike Business Awards Program, but its contents are not provided."
+   },
+   "2": {
+    "evidence": [
+     "extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Land acknowledgement of local First Nations' homelands",
+    "importance": "low",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: nations'"
+    ],
+    "summary": "The meeting includes a territorial land acknowledgement. It recognizes that the City does its business on the ancestral and unceded homelands of several First Nations, including the Kwikwetlem, Tsleil-Waututh, Musqueam and Squamish Peoples."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the September 2, 2026, Economic Development and Tourism Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt the agenda as it was sent out. This is a routine step that confirms the list of items for the meeting."
+   },
+   "6": {
+    "evidence": [
+     "THAT the minutes of the Economic Development and Tourism Committee meeting held on July 16, 2026, be adopted."
+    ],
+    "headline": "Committee asked to adopt minutes from July 16 meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Committee is asked to adopt the minutes of its July 16, 2026 meeting. Adopting minutes means accepting them as the official record of that meeting."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "This is the agenda for the September 2, 2026 meeting of Port Moody's Economic Development and Tourism Committee. It lists items for discussion and does not say what was decided. The items residents may care about most are a memo from the Short-Term Rentals Working Group, which will be handed out at the meeting, and a presentation by the real estate firm CBRE on the office and hotel markets. There is also an update on the 2026 Spike Business Awards.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": null
 }

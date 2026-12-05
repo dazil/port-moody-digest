@@ -167,5 +167,131 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T15:17:01+00:00",
+  "input_hash": "cbf7d07e866f543a",
+  "items": {
+   "1": {
+    "evidence": [
+     "Members of the public are welcome to join the open portion of the meeting"
+    ],
+    "headline": "Meeting opens; public may attend only the open portion",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting is called to order. Members of the public may attend the open portion. After Council passes a resolution to exclude the public, the rest of the meeting will be closed."
+   },
+   "10": {
+    "evidence": [
+     "Land Disposition",
+     "Closed to the public pursuant to section 90(1)(e) of the Community Charter."
+    ],
+    "headline": "Closed item: disposition of City land",
+    "importance": "medium",
+    "ok": false,
+    "rejected_for": [
+     "quote too short to verify: 'Land Disposition'"
+    ],
+    "summary": "Council will discuss a land disposition, meaning the sale or other transfer of land or improvements, in private. The section cited allows this when Council considers that disclosure could harm the City's interests. No location or other details are public."
+   },
+   "11": {
+    "evidence": [
+     "Proposed Provision of a Municipal Service and Intergovernmental Negotiations",
+     "Closed to the public pursuant to sections 90(1)(k) and 90(2)(b) of the Community Charter."
+    ],
+    "headline": "Closed item: possible new municipal service and intergovernmental talks",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council will discuss in private the proposed provision of a municipal service, together with intergovernmental negotiations. The sections cited cover early-stage negotiations that could harm the City's interests if held in public, and confidential information about negotiations with other governments or First Nations. The agenda does not say what the service is."
+   },
+   "12": {
+    "evidence": [
+     "Personal Information, Employee Relations, and Land Disposition",
+     "Closed to the public pursuant to sections 90(1)(a), 90(1)(c), and 90(1)(e) of the Community Charter."
+    ],
+    "headline": "Closed item: personnel, employee relations and land disposition",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council will discuss one item in private that combines three topics: personal information about someone who holds or is being considered for a City position, employee relations, and a land disposition. No other details are public."
+   },
+   "15": {
+    "evidence": [
+     "Closed to the public pursuant to section 90(2)(b)(ii) of the Community Charter."
+    ],
+    "headline": "Closed item: intergovernmental negotiations",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council will discuss this item in private. The legal reason given covers confidential information about negotiations between the City and another local government, or between another local government and a third party. No other details are public."
+   },
+   "16": {
+    "evidence": [
+     "Closed to the public pursuant to section 90(1)(b) of the Community Charter."
+    ],
+    "headline": "Closed item: personal information",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council will discuss this item in private. The section cited covers personal information about someone being considered for a municipal award or honour, or someone who has offered the City a gift on condition of anonymity. No other details are public."
+   },
+   "17": {
+    "evidence": [
+     "Closed to the public pursuant to section 90(1)(c) of the Community Charter."
+    ],
+    "headline": "Closed item: labour relations",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council will discuss a labour relations or employee relations matter in private. No other details are public."
+   },
+   "18": {
+    "evidence": [
+     "Closed to the public pursuant to section 90(1)(c) of the Community Charter."
+    ],
+    "headline": "Closed item: a second labour relations matter",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council will discuss another labour relations or employee relations matter in private. No other details are public."
+   },
+   "2": {
+    "evidence": [
+     "extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Territorial land acknowledgement",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting opens by acknowledging that the City carries out its business on the ancestral and unceded homelands of several First Nations and Indigenous Peoples, including the Kwikwetlem, Tsleil-Waututh, Musqueam, Squamish, Katzie, Kwantlen, Qayqayt and Sto:lo."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the Special Council (to Close) meeting of Tuesday, June 23, 2026, be adopted as circulated."
+    ],
+    "headline": "Council asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt the agenda for the June 23, 2026 Special Council (to Close) meeting as circulated. This is a routine step that confirms the list of items for the meeting."
+   },
+   "5": {
+    "evidence": [
+     "pursuant to section 90 of the Community Charter, this Special Meeting of Council be closed to the public"
+    ],
+    "headline": "Council asked to close the rest of the meeting to the public",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to pass a resolution that closes the rest of the meeting to the public under section 90 of the Community Charter, the provincial law that sets out when councils may meet privately. The listed reasons are personal information about people being considered for City positions or for awards, labour and employee relations, land deals, early-stage talks about providing a municipal service, and confidential negotiations with other governments or First Nations."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "This is a short special meeting. Council meets briefly in public, and then it is asked to close the rest of the meeting to the public. The closed topics that may matter most to residents are a land disposition (selling or otherwise disposing of City land), the possible provision of a municipal service tied to negotiations with other governments, and two labour relations items. The agenda gives no details on any closed item beyond the legal reason for keeping it private.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": null
 }

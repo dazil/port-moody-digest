@@ -1,4 +1,68 @@
 {
+ "decisions": {
+  "generated_at": "2026-12-05T15:17:01+00:00",
+  "input_hash": "a6afaea455f91250",
+  "items": {
+   "30": {
+    "decision": "Council received the 2025 Statement of Financial Information, a report required under the Financial Information Act. It includes audited financial statements, what Council and staff were paid and their expenses, severance agreements, and payments the City made for goods, services, grants and contributions.",
+    "evidence": [
+     "Council received the 2025 Statement of Financial Information which was prepared in accordance with the Financial Information Act.",
+     "Council and employee remuneration and expenses, severance agreements, and payments made for the provision of goods and services"
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "33": {
+    "decision": "Council gave first, second and third readings to Bylaw No. 3544, a zoning change for 3055 Murray Street (Mosaic Moody Yards). Readings are approval steps a bylaw passes through before it can be finally adopted. The change would allow general commercial uses on the ground floor of Building 3, matching Buildings 1 and 2, in addition to the light industrial uses already allowed there. No public hearing was held: the City says it was waived under section 464(2) of the Local Government Act.",
+    "evidence": [
+     "Council gave three readings to a Zoning Amendment Bylaw",
+     "A Public Hearing was waived in accordance with section 464(2) of the Local Government Act."
+    ],
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv",
+     "outcome word not in source: adopt"
+    ]
+   },
+   "34": {
+    "decision": "Council approved a three-year Temporary Use Permit for 3001 St Johns Street (Marcon Developments Ltd.). The permit lets the commercial/retail space called The Outpost keep operating on a temporary basis as a presentation centre and a licensed coffee shop. The coffee shop's licence is a food-primary liquor licence, a type of licence for businesses whose main purpose is serving food.",
+    "evidence": [
+     "Council approved a Temporary Use Permit to allow the use of a presentation centre and a licensed coffee shop, which includes a food-primary liquor licence.",
+     "This three-year TUP will allow the current commercial/retail space, called The Outpost, to continue operating in a temporary capacity."
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "36": {
+    "decision": "Council received the final report on the 2026 Mayor's Youth Summit. On Friday, February 27, 2026, the City hosted 86 young people from around the Tri-Cities for discussions that focused on mental health and wellness.",
+    "evidence": [
+     "Council received the final report from the Mayor's Youth Summit.",
+     "On Friday, February 27, 2026, the City hosted 86 youth from around the Tri-Cities"
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "37": {
+    "decision": "For the Anthem Moody Centre market rental project, Council approved a Development Variance Permit. The permit lets the developer use surety bonds as the financial guarantee for a future servicing agreement and for landscaping. The City's summary is titled \"Housing Agreement Bylaw No. 3545\" but does not say what Council decided on that bylaw itself.",
+    "evidence": [
+     "Council approved a Development Variance Permit to allow for the use of surety bonds for securities associated with a future servicing agreement and landscaping."
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "7": {
+    "decision": "Council received the City's 2025 Annual Report for information, and the public had a chance to comment on it. The report, which the City publishes every year as required by the province's Community Charter, includes the City's financial statements, an independent auditor's report, and an account of how the City performed against the goals in its 2023-2026 Council Strategic Plan.",
+    "evidence": [
+     "Council received the 2025 Annual Report for information and the public was provided an opportunity to comment.",
+     "The report contains the City’s financial statements, an independent auditor’s report, and a comprehensive statistical analysis."
+    ],
+    "ok": true,
+    "rejected_for": []
+   }
+  },
+  "model": "claude-opus-5-5",
+  "prompt_version": "2"
+ },
  "highlights": {
   "30": {
    "title": "2025 Statement of Financial Information"
@@ -512,5 +576,228 @@
    "video_start": 7557
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T15:17:01+00:00",
+  "input_hash": "b5eda6006e0ab7b9",
+  "items": {
+   "1": {
+    "evidence": [
+     "This meeting is open to the public for in-person attendance in Council Chambers at"
+    ],
+    "headline": "Meeting opens; public can attend in person or online",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is the formal start of the meeting. Residents can watch the livestream, join the webinar, or attend in person in Council Chambers at 100 Newport Drive."
+   },
+   "10": {
+    "evidence": [
+     "THAT the minutes of the following meetings be adopted:"
+    ],
+    "headline": "Council to adopt minutes of June 9 meetings",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt (formally accept as the official record) the minutes of the June 9, 2026 Special Council (to Close) meeting and Regular Council meeting."
+   },
+   "11": {
+    "evidence": [
+     "Council may adopt in one motion all recommendations appearing on the Consent Agenda"
+    ],
+    "headline": "Six items grouped for a single vote on the consent agenda",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council may vote once on all the recommendations in the consent agenda. Before that vote, any member can ask for an item to be removed so it can be debated separately. The group covers the heritage procedures bylaw, the 2025 Statement of Financial Information, two grant applications, the 3055 Murray Street zoning bylaw and the Metro 2050 notification."
+   },
+   "2": {
+    "evidence": [
+     "extends appreciation for the opportunity to work on this territory"
+    ],
+    "headline": "Land acknowledgement",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting opens by acknowledging that the City does its business on the ancestral and unceded homelands of several First Nations, including the Kwikwetlem, Tsleil-Waututh, Musqueam and Squamish Peoples."
+   },
+   "23": {
+    "evidence": [
+     "Committees, Commissions, and Boards"
+    ],
+    "headline": "Minutes from five City advisory committees",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Minutes are included from five committees: Seniors Focus, Youth Focus, IDEA, Parks and Environment, and Arts, Culture, and Heritage. The meetings took place between April and May 2026."
+   },
+   "25": {
+    "evidence": [
+     "Metro Vancouver Board in Brief, dated May 29, 2026"
+    ],
+    "headline": "Metro Vancouver Board summary for May 29",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The agenda includes the Metro Vancouver Board in Brief dated May 29, 2026, a summary of the regional board's recent business."
+   },
+   "27": {
+    "evidence": [
+     "Please go to the Council Meetings page for information on how to participate."
+    ],
+    "headline": "Second public input period",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "There is a second opportunity near the end of the meeting for members of the public to speak to Council."
+   },
+   "29": {
+    "evidence": [
+     "be now adopted",
+     "a bylaw to authorize the withholding of approvals in respect of heritage property"
+    ],
+    "headline": "Final adoption of updated heritage procedures bylaw",
+    "importance": "medium",
+    "ok": false,
+    "rejected_for": [
+     "quote too short to verify: 'be now adopted'"
+    ],
+    "summary": "Council is asked to adopt Bylaw No. 3546, the Heritage Procedures Bylaw, 2026. Adoption is the last step that makes a bylaw take effect. The bylaw sets application procedures for heritage-related permits and bylaw amendments, lets the City withhold approvals for heritage property, and delegates some of Council's heritage powers."
+   },
+   "30": {
+    "evidence": [
+     "regarding 2025 Statement of Financial Information be received for information."
+    ],
+    "headline": "City's 2025 Statement of Financial Information",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to receive for information a report from Financial Services on the City's 2025 Statement of Financial Information. This means formally accepting the report without taking further action."
+   },
+   "31": {
+    "evidence": [
+     "for the Port Moody Climate Risk Assessment Project"
+    ],
+    "headline": "Staff seek OK to apply for climate risk assessment grant",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to authorize staff to apply for funding from the Federation of Canadian Municipalities' Local Leadership for Climate Adaptation initiative. The money would go to a Port Moody Climate Risk Assessment Project, and the report comes from Fire and Rescue Services."
+   },
+   "32": {
+    "evidence": [
+     "up to a maximum grant amount of $10 million per municipality for tree planting projects",
+     "directs staff to proceed with the necessary steps to complete and submit the grant application"
+    ],
+    "headline": "City to apply for federal tree-planting grant",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to support the City's application for a Growing Canada's Community Canopies grant and direct staff to complete and submit it. The grant can cover up to 50% of eligible costs, up to $10 million per municipality for tree planting projects and up to $1 million per municipality for eligible infrastructure costs."
+   },
+   "33": {
+    "evidence": [
+     "to further facilitate the rezoning of 3055 Murray Street (CD82)",
+     "be read a first, second, and third time"
+    ],
+    "headline": "Zoning change for Mosaic Moody Yards at 3055 Murray Street",
+    "importance": "high",
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv",
+     "outcome word not in source: adopt"
+    ],
+    "summary": "Council is asked to give first, second and third readings to Bylaw No. 3544. Readings are early approval steps, and the bylaw would still need a separate final adoption. The bylaw changes the wording of the site's zoning rules (CD82) to further facilitate the rezoning of 3055 Murray Street."
+   },
+   "34": {
+    "evidence": [
+     "THAT Temporary Use Permit TUP00027 be authorized for a three-year period"
+    ],
+    "headline": "Three-year temporary use permit for 3001 St Johns Street",
+    "importance": "high",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to authorize Temporary Use Permit TUP00027 for 3001 St Johns Street (Marcon Developments Ltd.) for three years, and to let the Mayor and Corporate Officer sign the legal documents. A temporary use permit allows a property to be used for something for a limited time. The agenda text does not say what the use is, and the public will have a chance to comment."
+   },
+   "35": {
+    "evidence": [
+     "the City of Port Moody has no objections to the proposed amendments in Metro Vancouver Regional Growth Strategy Amendment Bylaw No. 1456, 2026"
+    ],
+    "headline": "City to say it has no objection to Metro 2050 change",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to tell Metro Vancouver that Port Moody has no objections to a proposed amendment to the regional growth strategy, Bylaw No. 1456, 2026. The amendment relates to Special Study Areas."
+   },
+   "36": {
+    "evidence": [
+     "Presentation: Youth Focus Committee Chair"
+    ],
+    "headline": "Final report on 2026 Mayor's Youth Summit",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Chair of the Youth Focus Committee is scheduled to present the final report on the 2026 Mayor's Youth Summit. Council is asked to receive the report for information, which means formally accepting it without taking further action."
+   },
+   "37": {
+    "evidence": [
+     "a bylaw to authorize Council to enter into a Housing Agreement pursuant to section 483 of the Local Government Act",
+     "AND THAT Development Variance Permit No. SS000162 be approved"
+    ],
+    "headline": "Market rental housing agreement for Anthem Moody Centre",
+    "importance": "high",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to give first, second and third readings (early approval steps) to Bylaw No. 3545. The bylaw would let the City enter a housing agreement covering market rental housing at Anthem Moody Centre. Council is also asked to approve Development Variance Permit No. SS000162 and let the Mayor and Corporate Officer sign the legal documents. The item's title also mentions surety bonds, but the agenda text gives no details about them."
+   },
+   "4": {
+    "evidence": [
+     "be adopted as circulated"
+    ],
+    "headline": "Council to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This routine step asks Council to adopt (formally accept) the agenda for the June 23, 2026 meeting as circulated."
+   },
+   "6": {
+    "evidence": [
+     "The performance will take place in the traffic circle in front of City Hall.",
+     "Founded in 2022, Port Moody Blue Thunder Marching Arts Program began as a single indoor drumline"
+    ],
+    "headline": "Port Moody Secondary's Blue Thunder drumline to perform",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Port Moody Secondary School Blue Thunder Indoor Marching Drumline is scheduled to perform in the traffic circle in front of City Hall. Council will take a short break for the performance and then return to Council Chambers."
+   },
+   "7": {
+    "evidence": [
+     "THAT the City of Port Moody 2025 Annual Report be received for information.",
+     "Presentation: City Manager"
+    ],
+    "headline": "City Manager to present Port Moody's 2025 Annual Report",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The City Manager is scheduled to present the City's 2025 Annual Report, and the public will have a chance to comment. Council is asked to receive the report for information, which means formally accepting it without taking any further action."
+   },
+   "8": {
+    "evidence": [
+     "will be allowed two minutes to speak.",
+     "be received for information."
+    ],
+    "headline": "Public input: residents can speak for two minutes",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Members of the public can speak to Council for two minutes each or send written comments. Council is asked to receive the written submissions in the June 23, 2026 package for information."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "At its June 23, 2026 meeting, Council is asked to consider three items that could affect what gets built in Port Moody. The first is a three-year temporary use permit for 3001 St Johns Street. The second is a market rental housing agreement bylaw and a development variance permit for Anthem Moody Centre. The third is early readings of a zoning change for 3055 Murray Street (Mosaic Moody Yards). The agenda also includes the City's 2025 Annual Report, two grant applications (one for climate risk planning and one for tree planting) and the City's response to a proposed change to Metro Vancouver's regional growth strategy.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": "Council_2026-06-23-09-56.mp4"
 }

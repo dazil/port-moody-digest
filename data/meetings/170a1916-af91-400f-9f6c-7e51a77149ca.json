@@ -175,5 +175,128 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T15:17:01+00:00",
+  "input_hash": "abfb4478c2374664",
+  "items": {
+   "1": {
+    "evidence": [
+     "You can register as a Zoom Video Webinar participant at this link.",
+     "You can view this meeting in the Brovold Room, City Hall, Third Floor,"
+    ],
+    "headline": "Youth Focus Committee meeting opens, viewable online or at City Hall",
+    "importance": "low",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: focus"
+    ],
+    "summary": "This is the start of the meeting. Residents can register to watch as Zoom webinar participants or attend in person in the Brovold Room on the third floor of City Hall at 100 Newport Drive."
+   },
+   "12": {
+    "evidence": [
+     "Presentation: Legislative Services Coordinator",
+     "Committee Orientation Video at this link."
+    ],
+    "headline": "Committee members to receive an orientation presentation",
+    "importance": "low",
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: receiv"
+    ],
+    "summary": "The Legislative Services Coordinator is scheduled to give committee members an orientation presentation. A committee orientation video is also listed."
+   },
+   "13": {
+    "evidence": [
+     "Election: Legislative Services Coordinator"
+    ],
+    "headline": "Committee to elect its Chair and Vice-Chair",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The committee is scheduled to elect its Chair and Vice-Chair. The Legislative Services Coordinator is listed as running the election."
+   },
+   "14": {
+    "evidence": [
+     "Work Plan: Recreation Coordinator",
+     "Attached document (title only): Item 6.3 - 2026-2027 Work Plan.pdf"
+    ],
+    "headline": "Youth committee to consider its 2026-2027 Work Plan",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Recreation Coordinator is set to present the committee's 2026-2027 Work Plan. The agenda includes only the attachment's title, not what the plan contains."
+   },
+   "15": {
+    "evidence": [
+     "The National Day of National Truth and Reconciliation/Orange Shirt Day",
+     "Verbal Report: Recreation Coordinator & Chair"
+    ],
+    "headline": "Verbal update on Truth and Reconciliation Day/Orange Shirt Day",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The Recreation Coordinator and the Chair are set to give a spoken report about the National Day for Truth and Reconciliation, also known as Orange Shirt Day. The agenda gives no details of what the report covers."
+   },
+   "17": {
+    "evidence": [
+     "90(1)(b) – personal information about an identifiable individual who is being considered for a municipal award or honour, or who has offered to provide a gift to the municipality on condition of anonymity."
+    ],
+    "headline": "Committee asked to close part of meeting to discuss possible honour",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The committee is asked to close part of the meeting to the public. Section 90 of the Community Charter, the provincial law governing B.C. municipalities, allows this when discussing personal information about someone being considered for a municipal award or honour."
+   },
+   "18": {
+    "evidence": [
+     "Closed to the public pursuant to section 90(1)(b) of the Community Charter."
+    ],
+    "headline": "Closed-door item involving personal information",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This item is set to be discussed privately under section 90(1)(b) of the Community Charter, which covers personal information. The agenda gives no other details."
+   },
+   "2": {
+    "evidence": [
+     "extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Meeting opens by acknowledging local First Nations' territory",
+    "importance": "low",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: nations'"
+    ],
+    "summary": "The committee is set to acknowledge that the City does its business on the ancestral and unceded homelands of eight First Nations peoples, including the Kwikwetlem, Tsleil-Waututh, Musqueam and Squamish."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the September 9, 2026, Youth Focus Committee meeting be adopted as circulated."
+    ],
+    "headline": "Committee asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "This is a routine step. The committee is asked to adopt, or formally accept, the agenda for its September 9, 2026 meeting as circulated."
+   },
+   "6": {
+    "evidence": [
+     "THAT the minutes of the Youth Focus Committee meeting held on June 10, 2026, be adopted."
+    ],
+    "headline": "Committee asked to adopt minutes from its June meeting",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The committee is asked to adopt the minutes of its June 10, 2026 meeting. Adopting minutes means formally accepting them as the official record of that meeting."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "This is a meeting of the Youth Focus Committee, a City advisory committee, not a full Council meeting. The items most likely to interest residents are the committee's 2026-2027 Work Plan and a verbal report on the National Day for Truth and Reconciliation/Orange Shirt Day. The committee is also set to receive an orientation, elect its Chair and Vice-Chair, and meet privately about a person being considered for a municipal award or honour.",
+  "overview_ok": false,
+  "overview_rejected_for": [
+   "outcome word not in source: receiv"
+  ],
+  "prompt_version": "2"
+ },
  "video_file": "20Video.mp4"
 }

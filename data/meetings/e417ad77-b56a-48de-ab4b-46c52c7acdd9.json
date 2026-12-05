@@ -1,4 +1,111 @@
 {
+ "decisions": {
+  "generated_at": "2026-12-05T15:17:01+00:00",
+  "input_hash": "c466a92205812098",
+  "items": {
+   "18": {
+    "decision": "New appointments and terms were announced for the Youth Focus Committee. Ten members were listed.",
+    "evidence": [
+     "New appointments and terms were announced for the Youth Focus Committee:"
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "29": {
+    "decision": "Council adopted (gave final approval to) the Amenity Cost Charges Bylaw No. 3551 and the Development Cost Charges Reduction Bylaw No. 3550. Amenity Cost Charges (ACCs) are fees set under provincial rules that new development pays to help fund community amenities in growing areas.",
+    "evidence": [
+     "Council adopted the Amenity Cost Charges Bylaw and the Development Cost Charges Reduction Bylaw.",
+     "ACCs are a provincially regulated development financing tool that’s used to help fund amenities in growing areas."
+    ],
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv"
+    ]
+   },
+   "30": {
+    "decision": "Council adopted Bylaw No. 3555, which allows money from the Development Cost Charge Reserve Fund to be used to buy parkland. That fund holds charges collected from new development.",
+    "evidence": [
+     "Council adopted a bylaw that allows money from the Development Cost Charge Reserve Fund to be used for buying parkland."
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "32": {
+    "decision": "Council approved the Major Civic Facilities Roadmap, a long-range plan for keeping up and renewing the City's major civic and community facilities that provide public services and amenities to residents.",
+    "evidence": [
+     "Council approved the Major Civic Facilities Roadmap.",
+     "flexible long-range plan to ensure that major civic and community facilities that deliver important public services and amenities to Port Moody residents are sustained and renewed into the future"
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "34": {
+    "decision": "Council received a summary of what the public and interest holders said about the proposed conceptual design for redeveloping Kyle Centre, from the second round of public engagement. That feedback will be considered as the design is refined, and a final conceptual design is to be shared with Council in the fall.",
+    "evidence": [
+     "Council received a summary of public and interest holder feedback on the proposed conceptual design.",
+     "This input will be considered in refinements for a final conceptual design to be shared with Council in the fall."
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "38": {
+    "decision": "Council approved issuing Development Permit DP000107 for the Beedie Moody Centre TOD project by Beedie Living. The development includes a mix of residential, commercial, office and childcare spaces.",
+    "evidence": [
+     "Council approved issuance of a Development Permit for a development that incorporates a mix of residential, commercial, office, and childcare spaces."
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "39": {
+    "decision": "Council approved a Development Variance Permit for 205 Mount Royal Drive (Shazan Developments Inc.) that reduces setbacks, the required distances between buildings and property lines. The change is meant to fit a planned four-unit housing development made up of two duplex buildings, which is still under review for a Minor Development Permit.",
+    "evidence": [
+     "Council approved issuance of a DVP to reduce the setbacks for a property that is currently under review for a Minor Development Permit",
+     "a four-unit Small-Scale Multi-Unit Housing development that consists of two duplex buildings"
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "40": {
+    "decision": "Council approved a Heritage Alteration Permit and a Development Permit for 101 First Avenue (School District 43). The permits allow interior and exterior renovations of the Ioco School Site so it can house a licensed childcare facility.",
+    "evidence": [
+     "Council approved a Heritage Alteration Permit and Development Permit to facilitate interior and exterior renovations of the Ioco School Site to accommodate a licensed childcare facility."
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "41": {
+    "decision": "Council gave feedback on the proposed conceptual design for redeveloping the Kyle Centre area. Council also approved a request to allocate $148,000 from the Community Amenity Contribution to cover additional work identified while the design was being developed.",
+    "evidence": [
+     "Council provided feedback on the proposed conceptual design for the redevelopment of the Kyle Centre area.",
+     "$148,000 be allocated from the Community Amenity Contribution to address the additional scope identified during development of the conceptual design. Council approved this request."
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "43": {
+    "decision": "Council approved updates to the Suter Brook Traffic Improvements Plan, which is already underway, so the remaining improvements can be finished sooner and with less construction disruption for the neighbourhood. The plan deals with pedestrian and traffic safety problems such as loading in the middle of streets, speeding, drivers not following crosswalk rules, and safety at the Brew Street and Suter Brook Way intersection.",
+    "evidence": [
+     "Council approved updates to the Suter Brook Traffic Improvements Plan, which is currently underway.",
+     "These updates will allow remaining improvements to be completed in a more timely manner and with less construction impacts on the neighbourhood."
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "6": {
+    "decision": "As part of the Art at Council series, a local artist presented Labyrinthine, a sculpture made from welded steel rods. The artist, who received the 2026 Kwi Am Choi Scholarship at PoMoArts, said the piece is part of a larger body of work responding to themes such as war, discrimination, uncertainty and imbalance.",
+    "evidence": [
+     "presented Labyrinthine, a sculpture made from welded steel rods",
+     "is the recipient of the 2026 Kwi Am Choi Scholarship at PoMoArts"
+    ],
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: receiv"
+    ]
+   }
+  },
+  "model": "claude-opus-5-5",
+  "prompt_version": "2"
+ },
  "highlights": {
   "18": {
    "title": "Committee Appointments"
@@ -677,5 +784,262 @@
    "video_start": null
   }
  ],
+ "preview": {
+  "generated_at": "2026-12-05T15:17:01+00:00",
+  "input_hash": "9be1ae945d96d566",
+  "items": {
+   "1": {
+    "evidence": [
+     "This meeting is open to the public for in-person attendance in Council Chambers at"
+    ],
+    "headline": "Meeting opens at City Hall, with livestream and webinar options",
+    "importance": "low",
+    "ok": false,
+    "rejected_for": [
+     "name not in source: hall"
+    ],
+    "summary": "This is the start of the meeting. The public can attend in person in Council Chambers at 100 Newport Drive, Port Moody, or watch online."
+   },
+   "10": {
+    "evidence": [
+     "Recommendation: THAT the minutes of the following meetings be adopted:"
+    ],
+    "headline": "Council asked to adopt minutes of four July meetings",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt (formally accept as the official record) the minutes of the July 7 Public Hearing, the July 7 Special Council meeting with Public Hearing, and the July 14 Special Council (to Close) and Regular Council meetings."
+   },
+   "11": {
+    "evidence": [
+     "Council may adopt in one motion all recommendations appearing on the Consent Agenda or, prior to the vote, request that an item be removed from the Consent Agenda and placed in section 8 for debate or discussion"
+    ],
+    "headline": "Ten items grouped for a single vote on consent agenda",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council can approve the recommendations in items 7.1 to 7.10 together in one vote. These include bylaws on development charges, the Major Civic Facilities Roadmap and the Beedie development permit. Before the vote, any member can ask to pull an item out so it can be debated separately."
+   },
+   "2": {
+    "evidence": [
+     "The City of Port Moody carries out our business on the ancestral and unceded homelands of"
+    ],
+    "headline": "Territorial land acknowledgement",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting includes a statement recognizing that the City does its business on the ancestral and unceded homelands of several First Nations."
+   },
+   "23": {
+    "evidence": [
+     "Transportation Committee – June 17, 2026;"
+    ],
+    "headline": "Minutes from five City committees and boards",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The agenda includes minutes from the IDEA Committee, Seniors Focus Committee, Transportation Committee, Economic Development and Tourism Committee, and Library Board, all from June 2026."
+   },
+   "24": {
+    "evidence": [
+     "October 2, 2026 – Community Inclusion Month – Blue/Green"
+    ],
+    "headline": "City lights to mark Community Inclusion Month on October 2",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "According to the agenda, a request has already been approved to add October 2, 2026 to the City's lighting schedule. That day will mark Community Inclusion Month in blue and green."
+   },
+   "27": {
+    "evidence": [
+     "During this time, the public is welcome to email Council at"
+    ],
+    "headline": "Second public input slot also paused until election",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The second public input item on this agenda is also paused because of provincial election advertising rules, covering meetings from July 20 to the October 17 Local General Election. Residents can email Council instead."
+   },
+   "29": {
+    "evidence": [
+     "THAT City of Port Moody Amenity Cost Charges Bylaw, 2026, No. 3551 be now adopted"
+    ],
+    "headline": "Final adoption proposed for new Amenity Cost Charges bylaw",
+    "importance": "high",
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv"
+    ],
+    "summary": "Council is asked to adopt the City of Port Moody Amenity Cost Charges Bylaw, 2026, No. 3551, and a related amendment (Bylaw No. 3550) to the City's Development Cost Charges Reduction Bylaw. Adoption is the final approval step that makes a bylaw take effect. The bylaws were in a report Council considered on July 14, 2026."
+   },
+   "30": {
+    "evidence": [
+     "Development Cost Charges Reserve Fund Expenditure Bylaw, 2026, No. 3555 (Parkland Acquisitions) be now adopted"
+    ],
+    "headline": "Bylaw would spend development charge reserve funds on parkland",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt Development Cost Charges Reserve Fund Expenditure Bylaw, 2026, No. 3555. The bylaw covers spending money from the development cost charges reserve fund on parkland acquisitions. The agenda text does not give the amount or the land involved."
+   },
+   "31": {
+    "evidence": [
+     "AND THAT draft Council Policy – Council Motions be adopted;"
+    ],
+    "headline": "Changes proposed to Council meeting rules and motions policy",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt an amendment (Bylaw No. 3536) to its Council Procedure Bylaw, which sets how meetings run. It is also asked to adopt a new Council Motions policy and to repeal (cancel) an older policy on notices of motion by Council members."
+   },
+   "32": {
+    "evidence": [
+     "Recommendation: THAT the Major Civic Facilities Roadmap be approved."
+    ],
+    "headline": "Council asked to approve Major Civic Facilities Roadmap",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to approve the Major Civic Facilities Roadmap. The Strategic Priorities Committee discussed it in a June 16, 2026 report. The agenda text does not describe what the roadmap contains."
+   },
+   "33": {
+    "evidence": [
+     "regarding Piano Storage Options Reviewed be received for information."
+    ],
+    "headline": "Report on options for storing the Inlet Theatre piano",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to receive for information (note, without taking action) a Cultural Services report on piano storage options that were reviewed. The report attaches structural renderings of the City Hall stage area."
+   },
+   "34": {
+    "evidence": [
+     "regarding Kyle Centre Redevelopment Round 2 Public Engagement Summary be received for information."
+    ],
+    "headline": "Summary of second round of Kyle Centre public engagement",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to receive for information a report summarizing what the City heard in the second round of public engagement on redeveloping Kyle Centre."
+   },
+   "35": {
+    "evidence": [
+     "THAT Metro Vancouver be notified that the City of Port Moody has no objections to the proposed amendments in Metro Vancouver Regional Growth Strategy Amendment Bylaw No. 1463, 2026"
+    ],
+    "headline": "City asked to raise no objection to Surrey regional land-use change",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Metro Vancouver has notified the City about a requested change to a land use designation in the regional growth plan (Metro 2050) for 105 - 175A Street in Surrey. Council is asked to tell Metro Vancouver that Port Moody has no objections to the change."
+   },
+   "36": {
+    "evidence": [
+     "subject to a letter of agreement from the owner of 864 Alderside, the culverting of the unlisted Class B watercourse"
+    ],
+    "headline": "Proposal to put a stream in a culvert at Alderside Road",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to permit piping an unlisted Class B watercourse through a culvert at 860-864 Alderside Road. This would only go ahead if the owner of 864 Alderside provides a letter of agreement."
+   },
+   "37": {
+    "evidence": [
+     "regarding Updates on Park Use Promotion and Enhancement be received for information."
+    ],
+    "headline": "Parks update on promoting and improving park use",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to receive for information a Parks Division memo with updates on promoting and enhancing park use."
+   },
+   "38": {
+    "evidence": [
+     "THAT Development Permit No. DP000107 be approved for issuance"
+    ],
+    "headline": "Development permit proposed for Beedie Moody Centre transit development",
+    "importance": "high",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to approve issuing Development Permit No. DP000107 for the Beedie Moody Centre TOD (Beedie Living), and to let the Mayor and Corporate Officer sign the legal documents. A development permit sets out details such as design and landscaping. The attachments include renderings and architectural and landscape drawings."
+   },
+   "39": {
+    "evidence": [
+     "THAT Development Variance Permit DVP00036 be approved",
+     "Opportunity for public input"
+    ],
+    "headline": "Variance permit requested for 205 Mount Royal Drive",
+    "importance": "high",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to approve Development Variance Permit DVP00036 for 205 Mount Royal Drive, where Shazan Developments Inc. is the applicant. A variance permit allows exceptions to some zoning rules, but the agenda text does not say which ones. The item is marked as an opportunity for public input, and the attachments include an environmental assessment report."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the July 28, 2026, Regular Council meeting be adopted as circulated."
+    ],
+    "headline": "Council asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt the agenda for this meeting as it was circulated. This is a routine procedural step."
+   },
+   "40": {
+    "evidence": [
+     "THAT the Heritage Alteration Permit HAP00020 and Development Permit DP000093 be approved",
+     "Heritage Alteration Permit HAP00018 and Development Permit DP000093 for Environmentally Sensitive Areas"
+    ],
+    "headline": "Heritage and development permits proposed for 101 First Avenue",
+    "importance": "high",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to approve a Heritage Alteration Permit and Development Permit DP000093 for 101 First Avenue (School District 43). The development permit is for Environmentally Sensitive Areas, and the Mayor and Corporate Officer would be authorized to sign the documents. The heritage permit number is not consistent in the text: it appears as HAP00020 in the first part of the recommendation and HAP00018 in the second."
+   },
+   "41": {
+    "evidence": [
+     "AND THAT up to $148,000 be allocated from Community Amenity Contribution (CAC) and added to the already approved City budget of $515,000"
+    ],
+    "headline": "Kyle Centre redevelopment could get up to $148,000 more",
+    "importance": "high",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to give feedback on the proposed conceptual design for Kyle Centre before the project moves to detailed design. It is also asked to allocate up to $148,000 from Community Amenity Contribution funds, on top of the already approved City budget of $515,000, to cover additional work found while developing the concept."
+   },
+   "43": {
+    "evidence": [
+     "THAT the Suter Brook Traffic Improvements Plan be updated"
+    ],
+    "headline": "Changes proposed to Suter Brook traffic improvements plan",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to update the Suter Brook Traffic Improvements Plan as recommended by the General Manager of Engineering and Operations. The attachments include a June 3, 2026 request from Onni for amendments and a 2022 report on Suter Brook Village traffic calming. The agenda text does not describe the specific changes."
+   },
+   "6": {
+    "evidence": [
+     "Verbal Report: Councillor Kyla Knowles, Chair, Arts, Culture, and Heritage Committee"
+    ],
+    "headline": "Art at Council: verbal report from arts committee chair",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Councillor Kyla Knowles, Chair of the Arts, Culture, and Heritage Committee, is scheduled to give a spoken report."
+   },
+   "8": {
+    "evidence": [
+     "To comply with provincial legislation on election advertising, there will not be a standing public input agenda item at Council meetings conducted between July 20 and the October 17 Local General Election."
+    ],
+    "headline": "Public input paused until the October election",
+    "importance": "medium",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Because of provincial rules on election advertising, Council meetings between July 20 and the October 17 Local General Election will not have a regular public input item. During this time residents can email Council instead."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "The items most likely to matter to residents at this July 28, 2026 Regular Council meeting are a proposal to add up to $148,000 to the Kyle Centre Redevelopment budget and final adoption of a new Amenity Cost Charges bylaw. Council will also consider permits for the Beedie Moody Centre development, 101 First Avenue (School District 43) and 205 Mount Royal Drive, and an update to the Suter Brook Traffic Improvements Plan. The usual public input period is paused until the October 17 election because of provincial election advertising rules.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
  "video_file": "Council_2026-07-28-09-56.mp4"
 }
