@@ -1,0 +1,141 @@
+{
+ "items": [
+  {
+   "attachments": [],
+   "description": "You can watch the livestream of this meeting here or join the webinar here, or view the meeting in the Parkview Room, 2nd Floor, City Hall, 100 Newport Drive, Port Moody.",
+   "key": "1",
+   "number": "1.",
+   "recommendations": [],
+   "title": "Call to Order",
+   "video_start": 420
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "2",
+   "number": "2.",
+   "recommendations": [],
+   "title": "Adoption of the Agenda",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "3",
+   "number": "2.1",
+   "recommendations": [
+    "THAT the agenda of the May 19, 2026, City Initiatives and Planning Committee meeting be adopted as circulated."
+   ],
+   "title": "Agenda",
+   "video_start": 435
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "4",
+   "number": "3.",
+   "recommendations": [],
+   "title": "Adoption of Minutes",
+   "video_start": null
+  },
+  {
+   "attachments": [
+    {
+     "title": "City Initiatives and Planning Committee - Minutes - 2026 04 21 - DRAFT.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=27936"
+    }
+   ],
+   "description": "",
+   "key": "5",
+   "number": "3.1",
+   "recommendations": [
+    "THAT the minutes of the City Initiatives and Planning Committee meeting of April 21, 2026, be adopted."
+   ],
+   "title": "Minutes",
+   "video_start": 450
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "6",
+   "number": "4.",
+   "recommendations": [],
+   "title": "New Business",
+   "video_start": null
+  },
+  {
+   "attachments": [
+    {
+     "title": "Early Input – Rezoning (Townhouses) – 112 Moray Street (CityState).pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=27928"
+    },
+    {
+     "title": "Attachment 1 - Location Map (112 Moray Street).pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=27929"
+    },
+    {
+     "title": "Attachment 2 - OCP Land Use Map (112 Moray Street).pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=27930"
+    },
+    {
+     "title": "Attachment 3 - Zoning Map (112 Moray Street).pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=27931"
+    },
+    {
+     "title": "Attachment 4 - Architectural Drawings (112 Moray Street).pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=27932"
+    },
+    {
+     "title": "Attachment 5 - Landscape Plans (112 Moray Street).pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=27933"
+    },
+    {
+     "title": "Attachment 6 - Application Fact Sheet (112 Moray Street).pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=27934"
+    },
+    {
+     "title": "Attachment 7 - Sustainability Report Card (Graded) (112 Moray Street).pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=27935"
+    }
+   ],
+   "description": "Report: Community Development Department – Development Planning Division",
+   "key": "10",
+   "number": "4.1",
+   "recommendations": [
+    "THAT staff and the applicant consider comments provided during the City Initiatives and Planning Committee meeting held on May 19, 2026, as recommended in the report dated May 19, 2026, from the Community Development Department – Development Planning Division regarding Early Input – Rezoning – 112 Moray Street (CityState)."
+   ],
+   "title": "Early Input – Rezoning (Townhouses) – 112 Moray Street (CityState)",
+   "video_start": 465
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "7",
+   "number": "5.",
+   "recommendations": [],
+   "title": "Rise and Report",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "8",
+   "number": "5.1",
+   "recommendations": [
+    "THAT the recommendations approved at the City Initiatives and Planning Committee meeting of May 19, 2026, be referred to the Council Standing Committee meeting of May 19, 2026, for ratification."
+   ],
+   "title": "Referral of City Initiatives and Planning Committee Resolutions",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "9",
+   "number": "6.",
+   "recommendations": [],
+   "title": "Adjournment",
+   "video_start": null
+  }
+ ],
+ "video_file": "Encoder_CSC_2026-05-19-08-00.mp4"
+}

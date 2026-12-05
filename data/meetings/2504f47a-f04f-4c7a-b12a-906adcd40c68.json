@@ -1,0 +1,155 @@
+{
+ "items": [
+  {
+   "attachments": [],
+   "description": "You can watch the livestream of this meeting here or join the webinar here, or view the meeting in the Parkview Room, 2nd Floor, City Hall, 100 Newport Drive, Port Moody.",
+   "key": "1",
+   "number": "1.",
+   "recommendations": [],
+   "title": "Call to Order",
+   "video_start": 130
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "2",
+   "number": "2.",
+   "recommendations": [],
+   "title": "Adoption of the Agenda",
+   "video_start": 135
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "3",
+   "number": "2.1",
+   "recommendations": [
+    "THAT the agenda of the January 20, 2026, Finance Committee meeting be adopted as circulated."
+   ],
+   "title": "Agenda",
+   "video_start": 135
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "4",
+   "number": "3.",
+   "recommendations": [],
+   "title": "Adoption of Minutes",
+   "video_start": 145
+  },
+  {
+   "attachments": [
+    {
+     "title": "Finance Committee - Minutes - 2025 12 02 - DRAFT.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=26946"
+    }
+   ],
+   "description": "",
+   "key": "5",
+   "number": "3.1",
+   "recommendations": [
+    "THAT the minutes of the Finance Committee meeting of December 2, 2025, be adopted."
+   ],
+   "title": "Minutes",
+   "video_start": 145
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "6",
+   "number": "4.",
+   "recommendations": [],
+   "title": "Consent Agenda",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "7",
+   "number": "5.",
+   "recommendations": [],
+   "title": "Items Removed from the Consent Agenda",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "8",
+   "number": "6.",
+   "recommendations": [],
+   "title": "New Business",
+   "video_start": 155
+  },
+  {
+   "attachments": [
+    {
+     "title": "Port Moody Police Board 2026-2030 Financial Plan.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=26945"
+    }
+   ],
+   "description": "Memo: Port Moody Police Board",
+   "key": "13",
+   "number": "6.1",
+   "recommendations": [
+    "THAT the report dated January 6, 2026, from the Port Moody Police Board regarding Port Moody Police Board 2026-2030 Financial Plan be received for information."
+   ],
+   "title": "Port Moody Police Board 2026-2030 Financial Plan",
+   "video_start": 155
+  },
+  {
+   "attachments": [
+    {
+     "title": "Budget Deliberations – Provisional 2026-2030 Five-Year Financial Plan Approval.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=26942"
+    },
+    {
+     "title": "Attachment 1 - Options for 2026 Budget Reductions.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=26943"
+    },
+    {
+     "title": "Attachment 2 - Capital Asset Reserve Funding Scenarios.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=26944"
+    }
+   ],
+   "description": "Report: Finance and Technology Department – Financial Services Division",
+   "key": "12",
+   "number": "6.2",
+   "recommendations": [
+    "THAT the report dated January 20, 2026, from the Finance and Technology Department – Financial Services Division regarding Budget Deliberations – Provisional 2026-2030 Five-Year Financial Plan Approval be received for information;\nAND THAT (if desired) staff be directed to make the following amendments to the Five-Year Financial Plan:\n• <list items>;\nAND THAT the Provisional 2026-2030 Five-Year Financial Plan be approved;\nAND THAT the 2026 Capital Plan be approved;\nAND THAT staff be directed to bring forward the 2026-2030 Five-Year Financial Plan Bylaw and corresponding 2026 Tax Rate Bylaw to Council for consideration in April 2026."
+   ],
+   "title": "Budget Deliberations – Provisional 2026-2030 Five-Year Financial Plan Approval",
+   "video_start": 230
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "9",
+   "number": "7.",
+   "recommendations": [],
+   "title": "Rise and Report",
+   "video_start": 10255
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "10",
+   "number": "7.1",
+   "recommendations": [
+    "THAT the recommendations approved at the Finance Committee meeting of January 20, 2026, be referred to the Council Standing Committee meeting of January 20, 2026, for ratification."
+   ],
+   "title": "Referral of Finance Committee Resolutions",
+   "video_start": 10255
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "11",
+   "number": "8.",
+   "recommendations": [],
+   "title": "Adjournment",
+   "video_start": 10268
+  }
+ ],
+ "video_file": "Encoder_CSC_2026-01-20-08-52.mp4"
+}

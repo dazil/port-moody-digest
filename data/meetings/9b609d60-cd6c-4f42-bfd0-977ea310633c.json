@@ -1,0 +1,143 @@
+{
+ "items": [
+  {
+   "attachments": [],
+   "description": "You can watch the livestream of this meeting here or join the webinar here, or view the meeting in the Parkview Room, 2nd Floor, City Hall, 100 Newport Drive, Port Moody.",
+   "key": "1",
+   "number": "1.",
+   "recommendations": [],
+   "title": "Call to Order",
+   "video_start": 126
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "2",
+   "number": "2.",
+   "recommendations": [],
+   "title": "Adoption of the Agenda",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "3",
+   "number": "2.1",
+   "recommendations": [
+    "THAT the agenda of the May 19, 2026, Governance and Legislation Committee meeting be adopted as circulated."
+   ],
+   "title": "Agenda",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "4",
+   "number": "3.",
+   "recommendations": [],
+   "title": "Adoption of Minutes",
+   "video_start": null
+  },
+  {
+   "attachments": [
+    {
+     "title": "Governance and Legislation Committee - Minutes - 2026 02 17.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=27980"
+    }
+   ],
+   "description": "",
+   "key": "5",
+   "number": "3.1",
+   "recommendations": [
+    "THAT the minutes of the Governance and Legislation Committee meeting of April 21, 2026, be adopted."
+   ],
+   "title": "Minutes",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "6",
+   "number": "4.",
+   "recommendations": [],
+   "title": "New Business",
+   "video_start": null
+  },
+  {
+   "attachments": [
+    {
+     "title": "Council Procedure Bylaw Housekeeping Updates and New Council Motions Policy.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=27974"
+    },
+    {
+     "title": "Attachment 1 - Redlined version of Council Procedure Bylaw, 2025, No. 3510.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=27975"
+    },
+    {
+     "title": "Attachment 2 - Draft Council Procedure Bylaw, 2025, No. 3510, Amdmt Bylaw No. 1, 2026, No. 3536.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=27976"
+    },
+    {
+     "title": "Attachment 3 - Draft Council Policy - Council Motions .pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=27977"
+    },
+    {
+     "title": "Attachment 4 - Corporate Policy - 01-0530-2023-01 - Notice of Motion and Accompanying Submissions by Council Members.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=27978"
+    }
+   ],
+   "description": "Memo: Corporate Services Department - Legislative Services Division",
+   "key": "10",
+   "number": "4.1",
+   "recommendations": [
+    "THAT Council direct staff to bring forward the proposed policies and bylaw changes as recommended in the memo dated May 19, 2026, from the Legislative Services Division regarding Council Procedure Bylaw Housekeeping Updates and New Council Motions Policy to a future Regular Council meeting for consideration.\nOR\nTHAT Council direct staff to bring forward the proposed policy and bylaw changes to a future Regular Council meeting, as discussed/amended."
+   ],
+   "title": "Council Procedure Bylaw Housekeeping Updates and New Council Motions Policy",
+   "video_start": 7595
+  },
+  {
+   "attachments": [
+    {
+     "title": "Ensuring Transparency Through Proactive Disclosure.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=27979"
+    }
+   ],
+   "description": "Memo: Councillor Haven Lurbiecki\nCouncillor Lurbiecki, provided a Notice of Motion at the April 14, 2026 Regular Council Meeting, with the following motion, which is hereby served at the May 19, 2026 Governance and Legislation meeting, which reads\nTHAT Council direct staff to report back with options for a proactive disclosure policy requiring that all correspondence submitted to Mayor and Council that is intended to influence or inform decisions on items scheduled for Council consideration, and/or planning and development matters (bylaws, policies, plans, and development applications), be published as part of a public agenda package.\nThe following responses are available for Council consideration:\nReceive for information;\nRefer to staff for a response; or\nRefer to the City Manager for consideration and, if required, inclusion in the Strategic Priorities Intake process.",
+   "key": "11",
+   "number": "4.2",
+   "recommendations": [],
+   "title": "Motion Served: Ensuring Transparency Through Proactive Disclosure",
+   "video_start": 9747
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "7",
+   "number": "5.",
+   "recommendations": [],
+   "title": "Rise and Report",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "8",
+   "number": "5.1",
+   "recommendations": [
+    "THAT the recommendations approved at the Governance and Legislation Committee meeting of May 19, 2026, be referred to the Council Standing Committee meeting of May 19, 2026, for ratification."
+   ],
+   "title": "Referral of Governance and Legislation Committee Resolutions",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "9",
+   "number": "6.",
+   "recommendations": [],
+   "title": "Adjournment",
+   "video_start": null
+  }
+ ],
+ "video_file": "Encoder_CSC_2026-05-19-08-00.mp4"
+}

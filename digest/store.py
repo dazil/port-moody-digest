@@ -68,6 +68,14 @@ def save_meetings(meetings: dict) -> None:
     _write(DATA_DIR / "meetings.json", meetings)
 
 
+def load_detail(meeting_id: str) -> dict:
+    return _read(DATA_DIR / "meetings" / f"{meeting_id}.json", {})
+
+
+def save_detail(meeting_id: str, detail: dict) -> None:
+    _write(DATA_DIR / "meetings" / f"{meeting_id}.json", detail)
+
+
 def load_state(name: str) -> dict:
     return _read(DATA_DIR / "state" / f"{name}.json", {})
 

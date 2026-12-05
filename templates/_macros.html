@@ -1,4 +1,4 @@
-{% macro item_list(entries, show_day=true) %}
+{% macro item_list(entries) %}
 <ul class="items">
 {% for i in entries %}
   <li>
@@ -12,18 +12,17 @@
 </ul>
 {% endmacro %}
 
-{% macro meeting_list(meetings) %}
+{% macro meeting_list(meetings, root) %}
 <ul class="meetings">
 {% for m in meetings %}
   <li>
     <time datetime="{{ m.dt.isoformat() }}">{{ m.local|day }} · {{ m.local|time }}</time>
-    <a class="headline" href="{{ m.url }}" rel="noopener">{{ m.name }}</a>
-    {% if m.location %}<span class="credit">{{ m.location }}</span>{% endif %}
-    {% if m.documents %}
-    <span class="docs">
-      {% for d in m.documents %}<a href="{{ d.url }}" rel="noopener">{{ d.title }}</a>{% if not loop.last %} · {% endif %}{% endfor %}
+    <a class="headline" href="{{ root }}meetings/{{ m.id }}/index.html">{{ m.name }}</a>
+    <span class="credit">
+      {% if m.entries %}{{ m.item_count }} agenda items{% else %}Agenda not posted yet{% endif %}
+      {% if m.decisions %} · decisions posted{% endif %}
+      {% if m.video_url %} · video{% endif %}
     </span>
-    {% endif %}
   </li>
 {% endfor %}
 </ul>

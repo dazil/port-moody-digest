@@ -1,0 +1,83 @@
+{% extends "base.html" %}
+{% block title %}{{ m.name }}, {{ m.local|day }} · {{ site.name }}{% endblock %}
+{% block main %}
+<p class="crumb"><a href="{{ root }}meetings/index.html">Council meetings</a></p>
+<h1>{{ m.name }}</h1>
+<p class="meta">
+  <time datetime="{{ m.dt.isoformat() }}">{{ m.local|day }} · {{ m.local|time }}</time>{% if m.location %} · {{ m.location }}{% endif %}
+  <br>
+  <a href="{{ m.url }}" rel="noopener">Official agenda on the City's site</a>
+  {% if m.video_url %} · <a href="{{ m.video_url }}" rel="noopener">Video recording</a>{% endif %}
+</p>
+
+{% if m.overview %}
+<section class="brief">
+  <h2>In brief <span class="ai">AI summary</span></h2>
+  <p>{{ m.overview }}</p>
+  {% if m.key_items %}
+  <ul>
+    {% for i in m.key_items %}<li><a href="#item-{{ i.key }}">{{ i.ai.headline }}</a></li>{% endfor %}
+  </ul>
+  {% endif %}
+</section>
+{% endif %}
+
+{% if m.decisions %}
+<section>
+  <h2>What was decided</h2>
+  <p class="note">From the City's <a href="{{ m.highlights_url }}" rel="noopener">Council Highlights</a>,
+     its own account of key outcomes. Official minutes follow at a later meeting.</p>
+  <ul class="decisions">
+  {% for d in m.decisions %}
+    <li>
+      <a class="headline" href="#item-{{ d.key }}">{{ d.title }}</a>
+      {% if d.text %}
+      <p>{{ d.text }} <span class="ai">AI summary</span></p>
+      <details><summary>The City's words</summary>
+        {% for q in d.evidence %}<blockquote>{{ q }}</blockquote>{% endfor %}
+      </details>
+      {% endif %}
+    </li>
+  {% endfor %}
+  </ul>
+</section>
+{% endif %}
+
+<section>
+  <h2>{% if m.past %}Agenda{% else %}On the agenda{% endif %}</h2>
+  {% if not m.entries %}
+  <p class="empty">The agenda has not been posted yet.</p>
+  {% else %}
+  <p class="note">Every item from the City's agenda, in order.
+    {% if m.has_ai %}Summaries marked <span class="ai">AI summary</span> are machine-written from the agenda
+    text alone, describe what Council was asked to consider (not what it decided), and are published only
+    if their supporting quotes match the agenda word for word.{% endif %}</p>
+  <ol class="agenda">
+  {% for i in m.entries %}
+    <li id="item-{{ i.key }}" class="{% if not i.substantive %}heading{% endif %}">
+      <h3><span class="num">{{ i.number }}</span> {{ i.title }}</h3>
+      {% if i.ai %}
+      <div class="summary">
+        <p><strong>{{ i.ai.headline }}.</strong> {{ i.ai.summary }} <span class="ai">AI summary</span></p>
+        <details><summary>Based on this agenda text</summary>
+          {% for q in i.ai.evidence %}<blockquote>{{ q }}</blockquote>{% endfor %}
+        </details>
+      </div>
+      {% elif i.description and i.substantive %}
+      <p class="verbatim">{{ i.description }}</p>
+      {% endif %}
+      {% for r in i.recommendations %}
+      <blockquote class="rec"><span class="label">Staff recommendation, as written</span>{{ r }}</blockquote>
+      {% endfor %}
+      {% if i.attachments or i.video_url %}
+      <p class="docs">
+        {% if i.video_url %}<a href="{{ i.video_url }}" rel="noopener">▶ Watch this item</a>{% if i.attachments %} · {% endif %}{% endif %}
+        {% for a in i.attachments %}<a href="{{ a.url }}" rel="noopener">{{ a.title }}</a>{% if not loop.last %} · {% endif %}{% endfor %}
+      </p>
+      {% endif %}
+    </li>
+  {% endfor %}
+  </ol>
+  {% endif %}
+</section>
+{% endblock %}

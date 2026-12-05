@@ -67,11 +67,11 @@ class Fetcher:
         self._wait(url)
 
     # -- requests ----------------------------------------------------------
-    def get(self, url: str) -> bytes | None:
+    def get(self, url: str, conditional: bool = True) -> bytes | None:
         """Return the body, or None if the server says it has not changed."""
         self._check(url)
         headers = {}
-        cached = self.cache.get(url, {})
+        cached = self.cache.get(url, {}) if conditional else {}
         if cached.get("etag"):
             headers["If-None-Match"] = cached["etag"]
         if cached.get("last_modified"):
@@ -82,6 +82,8 @@ class Fetcher:
         r.raise_for_status()
         entry = {k: v for k, v in (("etag", r.headers.get("ETag")),
                                    ("last_modified", r.headers.get("Last-Modified"))) if v}
+        if not conditional:
+            return r.content
         if entry:
             self.cache[url] = entry
         else:

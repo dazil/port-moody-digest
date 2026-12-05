@@ -1,0 +1,141 @@
+{
+ "items": [
+  {
+   "attachments": [],
+   "description": "You can watch the livestream of this meeting here or join the webinar here, or view the meeting in the Parkview Room, 2nd Floor, City Hall, 100 Newport Drive, Port Moody.",
+   "key": "1",
+   "number": "1.",
+   "recommendations": [],
+   "title": "Call to Order",
+   "video_start": 11240
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "2",
+   "number": "2.",
+   "recommendations": [],
+   "title": "Adoption of the Agenda",
+   "video_start": 11255
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "3",
+   "number": "2.1",
+   "recommendations": [
+    "THAT the agenda of the June 16, 2026, City Initiatives and Planning Committee meeting be adopted as circulated."
+   ],
+   "title": "Agenda",
+   "video_start": 11255
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "4",
+   "number": "3.",
+   "recommendations": [],
+   "title": "Adoption of Minutes",
+   "video_start": 11270
+  },
+  {
+   "attachments": [
+    {
+     "title": "City Initiatives and Planning Committee - Minutes - 2025 05 19 - DRAFT.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=28142"
+    }
+   ],
+   "description": "",
+   "key": "5",
+   "number": "3.1",
+   "recommendations": [
+    "THAT the minutes of the City Initiatives and Planning Committee meeting of May 19, 2026, be adopted."
+   ],
+   "title": "Minutes",
+   "video_start": 11270
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "6",
+   "number": "4.",
+   "recommendations": [],
+   "title": "New Business",
+   "video_start": 11280
+  },
+  {
+   "attachments": [
+    {
+     "title": "Heavy Industrial Sites Study Findings and Recommendations.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=28139"
+    },
+    {
+     "title": "Attachment 1 - Industrial Land Strategy - March 2023.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=28140"
+    },
+    {
+     "title": "Attachment 2 - Heavy Industrial Sites Study - May 2026.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=28141"
+    }
+   ],
+   "description": "Presentation and Report: Community Development Department – Economic Development Office",
+   "key": "11",
+   "number": "4.1",
+   "recommendations": [
+    "THAT the Heavy Industrial Sites Study be endorsed as attached to and recommended in the report dated June 16, 2026, from the Community Development Department – Economic Development Office regarding Heavy Industrial Sites Study – Findings and Recommendations;\nAND THAT staff be directed to proceed with proposed next steps."
+   ],
+   "title": "Heavy Industrial Sites Study Findings and Recommendations",
+   "video_start": 11280
+  },
+  {
+   "attachments": [
+    {
+     "title": "Barnet Highway Eastbound at CPKC Rail Bridge Widening Options.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=28137"
+    },
+    {
+     "title": "Attachment 1 - Report considered at the April 21, 2026, CIPC meeting - Barnet Highway Eastbound at CPKC Rail Bridge Widening.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=28138"
+    }
+   ],
+   "description": "Presentation and Report: Engineering and Operations Department – Project Delivery Services Division",
+   "key": "10",
+   "number": "4.2",
+   "recommendations": [
+    "THAT staff be directed to further develop the Option B – Variant 2 approach for widening Barnet Highway at the CPKC Rail Bridge, as recommended in this report dated June 16, 2026, from the Engineering and Operations Department – Project Delivery Services Division regarding Barnet Highway Eastbound at CPKC Rail Bridge Widening Options."
+   ],
+   "title": "Barnet Highway Eastbound at CPKC Rail Bridge Widening Options",
+   "video_start": 13680
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "7",
+   "number": "5.",
+   "recommendations": [],
+   "title": "Rise and Report",
+   "video_start": 16590
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "8",
+   "number": "5.1",
+   "recommendations": [
+    "THAT the recommendations approved at the City Initiatives and Planning Committee meeting of June 16, 2026, be referred to the Council Standing Committee meeting of June 16, 2026, for ratification."
+   ],
+   "title": "Referral of City Initiatives and Planning Committee Resolutions",
+   "video_start": 16590
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "9",
+   "number": "6.",
+   "recommendations": [],
+   "title": "Adjournment",
+   "video_start": 16610
+  }
+ ],
+ "video_file": null
+}

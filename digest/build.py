@@ -7,7 +7,7 @@ from zoneinfo import ZoneInfo
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from . import DIST_DIR, STATIC_DIR, TEMPLATE_DIR, config, store
+from . import DIST_DIR, STATIC_DIR, TEMPLATE_DIR, ai, config, store
 
 HOME_PER_SECTION = 12
 SECTION_PAGE_LIMIT = 250
@@ -18,6 +18,52 @@ def _prepare(item: dict, source: dict, tz: ZoneInfo) -> dict:
     published = datetime.fromisoformat(item["published"])
     return {**item, "source_name": source["name"], "source_home": source["homepage"],
             "dt": published, "local": published.astimezone(tz)}
+
+
+def _meeting_view(m: dict, tz: ZoneInfo, cutoff: datetime, video_base: str) -> dict:
+    """A meeting plus everything its page shows. Summaries that failed a check are left out."""
+    detail = store.load_detail(m["id"])
+    start = datetime.fromisoformat(m["start"])
+    preview = detail.get("preview", {})
+    video_file = detail.get("video_file") if video_base else None
+
+    entries = []
+    for item in detail.get("items", []):
+        written = preview.get("items", {}).get(item["key"])
+        entries.append({
+            **item,
+            "substantive": ai.is_substantive(item),
+            "ai": written if written and written["ok"] else None,
+            "video_url": f"{video_base}{video_file}#t={item['video_start']}"
+                         if video_file and item.get("video_start") else None,
+        })
+    by_key = {e["key"]: e for e in entries}
+
+    decided = detail.get("decisions", {}).get("items", {})
+    decisions = []
+    for key, h in detail.get("highlights", {}).items():
+        if key not in by_key:
+            continue
+        d = decided.get(key)
+        ok = bool(d and d["ok"])
+        decisions.append({"key": key, "title": h["title"], "text": d["decision"] if ok else None,
+                          "evidence": d["evidence"] if ok else []})
+    order = {e["key"]: n for n, e in enumerate(entries)}
+    decisions.sort(key=lambda d: order[d["key"]])
+
+    return {
+        **m, "dt": start, "local": start.astimezone(tz), "past": start < cutoff,
+        "entries": entries,
+        "item_count": sum(e["substantive"] for e in entries),
+        "has_ai": any(e["ai"] for e in entries),
+        "overview": preview.get("overview") if preview.get("overview_ok") else None,
+        "key_items": [e for e in entries if e["ai"] and e["ai"]["importance"] == "high"],
+        # Without summaries, items that come with a staff report stand in as the notable ones.
+        "notable": [e for e in entries if e["recommendations"] and e["attachments"]],
+        "decisions": decisions,
+        "highlights_url": detail.get("highlights_url"),
+        "video_url": video_base + video_file if video_file else None,
+    }
 
 
 def build_site() -> None:
@@ -42,14 +88,12 @@ def build_site() -> None:
 
     alerts = by_section.pop("alerts", [])
 
-    meetings = []
-    for m in store.load_meetings().values():
-        start = datetime.fromisoformat(m["start"])
-        meetings.append({**m, "dt": start, "local": start.astimezone(tz)})
-    meetings.sort(key=lambda m: m["dt"])
     cutoff = now - timedelta(hours=4)          # keep tonight's meeting listed while it runs
-    upcoming = [m for m in meetings if m["dt"] >= cutoff]
-    past = [m for m in reversed(meetings) if m["dt"] < cutoff]
+    video_base = site.get("meetings", {}).get("video_base", "")
+    meetings = [_meeting_view(m, tz, cutoff, video_base) for m in store.load_meetings().values()]
+    meetings.sort(key=lambda m: m["dt"])
+    upcoming = [m for m in meetings if not m["past"]]
+    past = [m for m in reversed(meetings) if m["past"]]
     meeting_source = next((s for s in sources if s["type"] == "escribe" and s["enabled"]), None)
 
     sections = [{**sec, "entries": by_section.get(sec["id"], [])} for sec in site["sections"]]
@@ -73,8 +117,12 @@ def build_site() -> None:
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(env.get_template(template).render(**common, **ctx), encoding="utf-8")
 
-    render("index.html", "index.html", root="", alerts=alerts, upcoming=upcoming[:6],
-           per_section=HOME_PER_SECTION, meeting_source=meeting_source)
+    render("index.html", "index.html", root="", alerts=alerts, upcoming=upcoming[:5],
+           recent=past[:4], per_section=HOME_PER_SECTION,
+           next_meeting=next((m for m in upcoming if m["entries"]), upcoming[0] if upcoming else None),
+           last_decided=next((m for m in past if m["decisions"]), None))
+    for m in meetings:
+        render("meeting.html", f"meetings/{m['id']}/index.html", root="../../", m=m)
     for sec in sections:
         render("section.html", f"{sec['id']}/index.html", root="../", section=sec,
                limit=SECTION_PAGE_LIMIT)

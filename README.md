@@ -6,16 +6,22 @@ A free, open-source, automated digest for Port Moody, BC. It gathers City notice
 meeting schedules, police releases, weather alerts, community posts and headlines from local
 reporting into one static website, and credits every source.
 
-It is a digest, not a newsroom. Headlines are shown exactly as published with the publisher,
-byline, date and a link; nothing is copied, rewritten or summarized. The code is city-agnostic:
-another municipality can run it by replacing the two files in `config/`.
+The centre of the site is council meetings: a page per meeting listing every agenda item with the
+staff recommendation as written, links to documents and video, the City's published decisions, and
+plain-language AI summaries that are published only if they pass automated checks against the
+City's own text.
+
+It is a digest, not a newsroom. News, police and community headlines are shown exactly as published
+with the publisher, byline, date and a link; they are never rewritten or summarized. The code is
+city-agnostic: another municipality can run it by replacing the two files in `config/`.
 
 Background research and the full phased plan are in
 [`docs/reports/Port Moody automated news plan.md`](docs/reports/Port%20Moody%20automated%20news%20plan.md).
 
 ## Tech Stack
 
-- Python 3.11+ (feedparser, httpx, PyYAML, Jinja2, python-dateutil)
+- Python 3.11+ (feedparser, httpx, BeautifulSoup, PyYAML, Jinja2, python-dateutil)
+- Anthropic API (Claude) for meeting summaries; optional
 - Flat JSON files in `data/`, committed to git as the audit trail
 - Static HTML output in `dist/` (no JavaScript, no database)
 - GitHub Actions for scheduling; GitHub Pages for hosting
@@ -27,7 +33,11 @@ python3 -m venv .venv
 .venv/bin/pip install -e ".[dev]"
 ```
 
-No environment variables, API keys or external services are needed.
+Environment variables:
+
+- `ANTHROPIC_API_KEY` – optional. Enables AI summaries of council agendas and decisions. Without it
+  everything else works and meeting pages show the City's wording only. In GitHub Actions, add it as
+  a repository secret of the same name.
 
 ## Running Locally
 
@@ -42,7 +52,8 @@ python3 -m http.server -d dist 8000            # preview at http://localhost:800
 
 ## Configuration
 
-- `config/site.yml` – site name, owner, timezone, crawler user agent, local keywords, sections.
+- `config/site.yml` – site name, owner, timezone, crawler user agent, local keywords, sections, and
+  the `ai` block (on/off, model, effort, maximum model calls per run).
   **Before launch, fill in `owner.name`, `owner.contact_url`, `repo_url` and `base_url`.**
 - `config/sources.yml` – the source registry. Each source has an `enabled` flag, a `permission`
   status and a `terms` note; all of it is shown on the public Sources page.
@@ -74,8 +85,18 @@ and the site is not published yet. To publish: make the repo public, set Setting
   Sources page.
 - GitHub disables scheduled workflows after 60 days without repository activity; the hourly data
   commits normally prevent that.
-- Built so far: Phase 1 of the plan (headlines, links, meeting calendar). Not built yet: council
-  agenda previews and recaps (AI summaries with citations), events, volunteer directory, newsletter.
+- **Meeting summaries are checked, not trusted.** `digest/verify.py` rejects a summary unless its
+  quotes appear word for word in the City's text and its numbers, names and outcome words do too.
+  Rejected summaries are kept in `data/meetings/*.json` with the reason, and not shown.
+- **Summaries are regenerated only when the agenda text changes** (input hash), so re-runs cost nothing.
+- **Staff reports and minutes PDFs are not read.** Downloads from the eSCRIBE portal sit behind a
+  browser check, and the City calendar refuses the crawler, so summaries are written from the agenda
+  page text only, which is often thin. Ask the City for document access when requesting permission.
+- **Decisions come from the City's Council Highlights page**, which covers Regular Council meetings
+  only; committee meetings have no decisions shown.
+- Built so far: headlines and links, a 12-month meeting archive with agenda items, decisions and
+  summaries. Not built yet: events, development applications, volunteer directory, newsletter,
+  summaries from staff reports or video transcripts.
 
 ---
 Documented: 2026-12-05

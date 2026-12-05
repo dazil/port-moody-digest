@@ -1,0 +1,153 @@
+{
+ "items": [
+  {
+   "attachments": [],
+   "description": "You can watch the livestream of this meeting here or join the webinar here, or view the meeting in the Parkview Room, 2nd Floor, City Hall, 100 Newport Drive, Port Moody.",
+   "key": "1",
+   "number": "1.",
+   "recommendations": [],
+   "title": "Call to Order",
+   "video_start": 280
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "2",
+   "number": "2.",
+   "recommendations": [],
+   "title": "Adoption of the Agenda",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "3",
+   "number": "2.1",
+   "recommendations": [
+    "THAT the agenda of the April 21, 2026, Strategic Priorities Committee meeting be adopted as circulated."
+   ],
+   "title": "Agenda",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "4",
+   "number": "3.",
+   "recommendations": [],
+   "title": "Adoption of Minutes",
+   "video_start": null
+  },
+  {
+   "attachments": [
+    {
+     "title": "Strategic Priorities Committee - Minutes - 2026 03 31 - DRAFT.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=27635"
+    }
+   ],
+   "description": "",
+   "key": "5",
+   "number": "3.1",
+   "recommendations": [
+    "THAT the minutes of the Strategic Priorities Committee meeting of\nMarch 31, 2026, be adopted."
+   ],
+   "title": "Minutes",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "6",
+   "number": "4.",
+   "recommendations": [],
+   "title": "New Business",
+   "video_start": null
+  },
+  {
+   "attachments": [
+    {
+     "title": "Civic Complex Exterior Upgrades and Enhancement.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=27636"
+    },
+    {
+     "title": "Attachment 1 - Port Moody Civic Complex Exterior Upgrades and Enhancements - Draft Concept Design Report.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=27637"
+    },
+    {
+     "title": "Attachment 2 - Appendix 1 - Civic Complex Parking Area Vehicle Circulation Review.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=27638"
+    },
+    {
+     "title": "Attachment 3 - Appendix 2 - Civic Complex Public Spaces Accessibility Review and Gap Analysis.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=27639"
+    },
+    {
+     "title": "Attachment 4 - Appendix 3 - Civic Complex Electrical Memo.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=27640"
+    },
+    {
+     "title": "Attachment 5 - Cost Estimate Breakdown by Project.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=27641"
+    }
+   ],
+   "description": "Presentation and Report: Engineering and Operations Department – Project Delivery Services Division",
+   "key": "10",
+   "number": "4.1",
+   "recommendations": [
+    "THAT staff be directed to proceed with detailed design for implementation of projects C1, C2, D3, and E2 as recommended in the report dated April 21, 2026 from the Engineering and Operations Department – Project Delivery Services Division regarding Civic Complex Exterior Upgrades and Enhancement;\nAND THAT the project implementation costs for the projects not authorized to proceed to the design stage for implementation be added to future draft capital budgets for Council consideration."
+   ],
+   "title": "Civic Complex Exterior Upgrades and Enhancement",
+   "video_start": null
+  },
+  {
+   "attachments": [
+    {
+     "title": "Event Planning and Overview.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=27642"
+    },
+    {
+     "title": "Attachment 1 - Port Moody Events Overview and Planning Presentation.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=27643"
+    }
+   ],
+   "description": "Presentation and Report: Community Services Department – Cultural Services Division",
+   "key": "12",
+   "number": "4.2",
+   "recommendations": [
+    "THAT Council receive the report dated April 21, 2026, from the Community Services Department – Cultural Services Division regarding Event Planning and Overview be received for information."
+   ],
+   "title": "Event Planning and Overview",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "7",
+   "number": "5.",
+   "recommendations": [],
+   "title": "Rise and Report",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "8",
+   "number": "5.1",
+   "recommendations": [
+    "THAT the recommendations approved at the Strategic Priorities Committee meeting of April 21, 2026, be referred to the Council Standing Committee meeting of April 21, 2026, for ratification."
+   ],
+   "title": "Referral of Strategic Priorities Committee Resolutions",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "9",
+   "number": "6.",
+   "recommendations": [],
+   "title": "Adjournment",
+   "video_start": null
+  }
+ ],
+ "video_file": "Encoder_CSC_2026-04-21-07-57.mp4"
+}

@@ -1,0 +1,135 @@
+{
+ "items": [
+  {
+   "attachments": [],
+   "description": "",
+   "key": "1",
+   "number": "1.",
+   "recommendations": [],
+   "title": "Call to Order",
+   "video_start": 5570
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "2",
+   "number": "2.",
+   "recommendations": [],
+   "title": "Adoption of the Agenda",
+   "video_start": 5580
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "3",
+   "number": "2.1",
+   "recommendations": [
+    "THAT the agenda of the Finance Committee meeting of December 1, 2026, be adopted as circulated;\nAND THAT the on-table package dated December 1, 2026, be received for information."
+   ],
+   "title": "Agenda",
+   "video_start": 5580
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "4",
+   "number": "3.",
+   "recommendations": [],
+   "title": "Adoption of Minutes",
+   "video_start": 5590
+  },
+  {
+   "attachments": [
+    {
+     "title": "Finance Committee - Minutes - 2026 11 17 - DRAFT.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=29030"
+    }
+   ],
+   "description": "",
+   "key": "5",
+   "number": "3.1",
+   "recommendations": [
+    "THAT the minutes of the Finance Committee meeting of November 17, 2026, be adopted."
+   ],
+   "title": "Minutes",
+   "video_start": 5590
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "6",
+   "number": "4.",
+   "recommendations": [],
+   "title": "Consent Agenda",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "7",
+   "number": "5.",
+   "recommendations": [],
+   "title": "Items Removed from the Consent Agenda",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "8",
+   "number": "6.",
+   "recommendations": [],
+   "title": "New Business",
+   "video_start": 5600
+  },
+  {
+   "attachments": [
+    {
+     "title": "Provisional 2027 Capital Plan Approval.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=29031"
+    },
+    {
+     "title": "Attachment 1 - 2027-2031 Draft Capital Plan (01.12.2026).pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=29032"
+    }
+   ],
+   "description": "Report: Financial Services Division",
+   "key": "12",
+   "number": "6.1",
+   "recommendations": [
+    "THAT 2027-2031 Capital Plan be provisionally approved as recommended in the report dated December 1, 2026, from the Financial Services Division regarding Provisional 2027 Capital Approval."
+   ],
+   "title": "Provisional 2027 Capital Plan Approval",
+   "video_start": 5600
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "9",
+   "number": "7.",
+   "recommendations": [],
+   "title": "Rise and Report",
+   "video_start": 12290
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "10",
+   "number": "7.1",
+   "recommendations": [
+    "THAT the recommendations approved at the Finance Committee meeting of December 1, 2026, be referred to the Council Standing Committee meeting of December 1, 2026, for ratification."
+   ],
+   "title": "Referral of Finance Committee Resolutions",
+   "video_start": 12890
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "11",
+   "number": "8.",
+   "recommendations": [],
+   "title": "Adjournment",
+   "video_start": null
+  }
+ ],
+ "video_file": "Encoder_CSC_2026-12-01-06-36.mp4"
+}

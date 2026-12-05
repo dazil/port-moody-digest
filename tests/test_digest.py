@@ -92,3 +92,124 @@ def test_registry_is_valid_and_unpermitted_sources_are_off():
     assert sources["daily-hive"]["enabled"] is False
     sections = {sec["id"] for sec in config.load_site()["sections"]} | {"alerts", "meetings"}
     assert all(s["section"] in sections for s in sources.values())
+
+
+# ---- meetings, summaries and their checks -----------------------------------
+
+from digest import ai, verify  # noqa: E402
+from digest.adapters import highlights  # noqa: E402
+
+AGENDA = """
+<div class='AgendaItemContainer'><div class='AgendaItem AgendaItem7'>
+ <div class='AgendaItemCounter'>4.2</div><div class='AgendaItemTitle'><a>Fees Bylaw</a></div>
+ <div class='AgendaItemDescription RichText'><p>Report: Finance Division</p></div>
+ <div class='AgendaItemAttachment'><a class='Link' href="filestream.ashx?DocumentId=1">Report.pdf</a></div>
+ <div class='AgendaItemAttachment'><a class='Link' href="filestream.ashx?DocumentId=1">Report.pdf</a></div>
+ <ul class='AgendaItemMotions'><li class='AgendaItemMotion'><div class='MotionText RichText'>
+   <p>THAT Bylaw No. 3562 be adopted.</p></div></li></ul>
+</div></div>
+<div class='AgendaItem AgendaItem9'><div class='AgendaItemCounter'>5.</div>
+ <div class='AgendaItemTitle'><a>New Business</a></div></div>
+<script>var x = { Bookmarks : [{"AgendaItemId":7,"TimeStart":90500,"TimeEnd":99000}] }; f("2026-11-24.mp4")</script>
+"""
+
+
+def test_agenda_items_are_parsed_with_motions_documents_and_video_offsets():
+    parsed = escribe.parse_agenda(AGENDA, "https://pub-x.escribemeetings.com/")
+    first, second = parsed["items"]
+    assert (first["key"], first["number"], first["title"]) == ("7", "4.2", "Fees Bylaw")
+    assert first["recommendations"] == ["THAT Bylaw No. 3562 be adopted."]
+    assert first["attachments"] == [{"title": "Report.pdf",
+                                     "url": "https://pub-x.escribemeetings.com/filestream.ashx?DocumentId=1"}]
+    assert first["video_start"] == 90 and parsed["video_file"] == "2026-11-24.mp4"
+    assert ai.is_substantive(first) and not ai.is_substantive(second)
+
+
+def test_highlights_are_matched_to_meeting_and_item():
+    page = """<ul><li><a href="https://pub-x.escribemeetings.com/Meeting.aspx?Id=ABC-1&amp;Agenda=Agenda&amp;Item=7&amp;Tab=attachments">
+      Fees Bylaw</a> – Council adopted the 2027 Fees Bylaw.</li><li><a href="/other">Unrelated</a> text</li></ul>"""
+    assert highlights.parse(page) == {"abc-1": {"7": {
+        "title": "Fees Bylaw", "text": "Fees Bylaw – Council adopted the 2027 Fees Bylaw."}}}
+
+
+SOURCE = ("2027 Fees Bylaw, No. 3562\nReport: Finance Division\n"
+          "Recommendation: THAT the 2027 Fees Bylaw be given first three readings; fees rise 3.5%.")
+
+
+def test_grounded_summary_passes():
+    assert verify.check(["Council to consider 2027 fees",
+                         "Staff ask Council to give the Fees Bylaw its first three readings. Fees rise 3.5%."],
+                        ["THAT the 2027 Fees Bylaw be given first three readings"], SOURCE) == []
+
+
+def test_ungrounded_summaries_are_rejected():
+    def reasons(text, quotes=("THAT the 2027 Fees Bylaw be given first three readings",)):
+        return " | ".join(verify.check([text], list(quotes), SOURCE))
+
+    assert "quote not found" in reasons("Fees are on the agenda.", ["THAT the bylaw be adopted tonight at once"])
+    assert "no supporting quote" in reasons("Fees are on the agenda.", [])
+    assert "number not in source: 12" in reasons("Fees will rise 12%.")
+    assert "name not in source: smith" in reasons("A report from Councillor Smith covers fees.")
+    assert "outcome word not in source: approved" in reasons("Council approved the fees.")
+    assert "too short" in reasons("Fees are on the agenda.", ["Fees Bylaw"])
+
+
+class FakeClient:
+    """Stands in for the Anthropic client; returns a canned JSON reply."""
+
+    def __init__(self, reply):
+        self.reply, self.requests = reply, []
+        self.beta = self
+        self.messages = self
+
+    def stream(self, **kwargs):
+        self.requests.append(kwargs)
+        client = self
+
+        class Stream:
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *a):
+                return False
+
+            def get_final_message(self):
+                import json
+                from types import SimpleNamespace as NS
+                return NS(stop_reason="end_turn", model=kwargs["model"],
+                          content=[NS(type="text", text=json.dumps(client.reply))])
+        return Stream()
+
+
+SITE = {"name": "Digest", "municipality": "Port Moody", "region": "British Columbia", "ai": {}}
+MEETING = {"name": "Regular Council", "start": "2026-12-08T19:00:00-07:00"}
+ITEMS = [{"key": "7", "title": "2027 Fees Bylaw, No. 3562", "description": "Report: Finance Division",
+          "recommendations": ["THAT the 2027 Fees Bylaw be given first three readings; fees rise 3.5%."],
+          "attachments": []},
+         {"key": "9", "title": "New Business", "description": "", "recommendations": [], "attachments": []}]
+
+
+def test_preview_keeps_verified_items_and_flags_the_rest():
+    client = FakeClient({"overview": "Fees are the main item.", "items": [
+        {"key": "7", "headline": "Council to consider 2027 fees", "importance": "high",
+         "summary": "Staff ask Council to give the Fees Bylaw its first three readings.",
+         "evidence": ["THAT the 2027 Fees Bylaw be given first three readings"]},
+        {"key": "404", "headline": "Invented", "summary": "Not on the agenda.", "importance": "low",
+         "evidence": ["nothing"]}]})
+    result = ai.Summarizer(SITE, client=client).preview(MEETING, ITEMS)
+    assert list(result["items"]) == ["7"] and result["items"]["7"]["ok"] and result["overview_ok"]
+    sent = client.requests[0]["messages"][0]["content"]
+    assert '<item key="7">' in sent and "New Business" not in sent    # headings are not sent
+
+    client.reply["items"][0]["summary"] = "Council approved a 9% increase proposed by Mayor Smith."
+    bad = ai.Summarizer(SITE, client=client).preview(MEETING, ITEMS)["items"]["7"]
+    assert not bad["ok"] and len(bad["rejected_for"]) >= 3
+
+
+def test_decisions_are_checked_against_the_citys_own_words():
+    entries = {"7": {"title": "Fees Bylaw", "text": "Fees Bylaw – Council adopted the 2027 Fees Bylaw."}}
+    client = FakeClient({"items": [{"key": "7", "decision": "Council adopted the 2027 Fees Bylaw.",
+                                    "evidence": ["Council adopted the 2027 Fees Bylaw."]}]})
+    assert ai.Summarizer(SITE, client=client).decisions(MEETING, entries)["items"]["7"]["ok"]
+    client.reply["items"][0]["decision"] = "Council defeated the 2027 Fees Bylaw."
+    assert not ai.Summarizer(SITE, client=client).decisions(MEETING, entries)["items"]["7"]["ok"]

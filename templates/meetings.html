@@ -4,12 +4,13 @@
 {% block main %}
 <h1>Council and committee meetings</h1>
 {% if meeting_source %}
-<p class="note">Dates and document links come from
-  <a href="{{ meeting_source.homepage }}">{{ meeting_source.name }}</a>.
-  Agendas and video are the City's own and open on the City's site. This page does not yet summarize meetings.</p>
+<p class="note">Agendas, staff recommendations and video come from
+  <a href="{{ meeting_source.homepage }}" rel="noopener">{{ meeting_source.name }}</a>. Each meeting page
+  lists every agenda item, a plain-language summary where one could be verified, and what was decided
+  once the City publishes it.</p>
 {% endif %}
 <h2>Upcoming</h2>
-{% if upcoming %}{{ meeting_list(upcoming) }}{% else %}<p class="empty">No upcoming meetings are posted.</p>{% endif %}
-<h2>Recent</h2>
-{% if past %}{{ meeting_list(past) }}{% else %}<p class="empty">None recorded yet.</p>{% endif %}
+{% if upcoming %}{{ meeting_list(upcoming, root) }}{% else %}<p class="empty">No upcoming meetings are posted.</p>{% endif %}
+<h2>Past meetings</h2>
+{% if past %}{{ meeting_list(past, root) }}{% else %}<p class="empty">None recorded yet.</p>{% endif %}
 {% endblock %}

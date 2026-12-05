@@ -1,0 +1,165 @@
+{
+ "items": [
+  {
+   "attachments": [],
+   "description": "You can watch the livestream of this meeting here or join the webinar here, or view the meeting in the Parkview Room, 2nd Floor, City Hall, 100 Newport Drive, Port Moody.",
+   "key": "1",
+   "number": "1.",
+   "recommendations": [],
+   "title": "Call to Order",
+   "video_start": 5050
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "2",
+   "number": "2.",
+   "recommendations": [],
+   "title": "Adoption of the Agenda",
+   "video_start": 5055
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "3",
+   "number": "2.1",
+   "recommendations": [
+    "THAT the agenda of the September 22, 2026, Strategic Priorities Committee meeting be adopted as circulated."
+   ],
+   "title": "Agenda",
+   "video_start": 5055
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "4",
+   "number": "3.",
+   "recommendations": [],
+   "title": "Adoption of Minutes",
+   "video_start": 5075
+  },
+  {
+   "attachments": [
+    {
+     "title": "Strategic Priorities Committee - Minutes - 2026 07 21 - DRAFT.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=28611"
+    }
+   ],
+   "description": "",
+   "key": "5",
+   "number": "3.1",
+   "recommendations": [
+    "THAT the minutes of the Strategic Priorities Committee meeting of\nJuly 21, 2026, be adopted."
+   ],
+   "title": "Minutes",
+   "video_start": 5075
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "6",
+   "number": "4.",
+   "recommendations": [],
+   "title": "New Business",
+   "video_start": null
+  },
+  {
+   "attachments": [
+    {
+     "title": "SAND Program.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=28614"
+    },
+    {
+     "title": "Attachment 1 - SAND Consultant Report, dated February 2026, from Nancy Owens Consulting.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=28615"
+    }
+   ],
+   "description": "Report and Presentation: Cultural Services Division",
+   "key": "11",
+   "number": "4.1",
+   "recommendations": [
+    "THAT the report dated February 2026 titled “SAND PROGRAM – CONSULTANT REPORT Sponsorship, Advertising, Naming Rights, & Donations Framework”, as attached to the report dated September 22, 2026, from the Cultural Services Division regarding SAND Program be received for information."
+   ],
+   "title": "SAND Program",
+   "video_start": 5095
+  },
+  {
+   "attachments": [
+    {
+     "title": "Residential Cross-Connection Assistance Program.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=28612"
+    },
+    {
+     "title": "Attachment 1 - City-Wide Inflow and Infiltration Reduction Strategy.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=28613"
+    }
+   ],
+   "description": "Report and Presentation: Project Delivery Services Division",
+   "key": "10",
+   "number": "4.2",
+   "recommendations": [
+    "THAT the pilot Residential Cross-Connection Financial Assistance Program be approved for eligible residential cross-connections identified through the City I&I Investigations as outlined and recommended in the report dated\nSeptember 22, 2026, from the Project Delivery Services Division regarding Residential Cross-Connection Financial Assistance Program;\nAND THAT a 2026 Sanitary Project titled “Residential Cross-Connection Financial Assistance Program” be established with a budget of $35,000, funded from the Sanitary Sewer Reserve;\nAND THAT Highway Use Permit Fees, Service Connection for Sanitary Service Fees, Service Connection for Drainage Service Fees, and Plumbing Permit Fees under the City of Port Moody Fees Bylaw, excluding applicable administrative fees, be waived for eligible cross-connection correction work."
+   ],
+   "title": "Residential Cross-Connection Assistance Program",
+   "video_start": 6390
+  },
+  {
+   "attachments": [
+    {
+     "title": "Supporting a Vibrant Small Business Community.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=28616"
+    },
+    {
+     "title": "Attachment 1 - Minutes of the July 2, 2025, Economic Development and Tourism Committee.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=28617"
+    },
+    {
+     "title": "Attachment 2 - Minutes of the April 1, 2026, Economic Development and Tourism Committee.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=28618"
+    },
+    {
+     "title": "Attachment 3 - Supporting Commercial Affordability and Local Businesses Report dated May 2026 from LocoBC.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=28619"
+    }
+   ],
+   "description": "Report and Presentation: Manager of Economic Development",
+   "key": "12",
+   "number": "4.3",
+   "recommendations": [
+    "THAT the report titled “Supporting a Vibrant Small Business Community” dated September 22, 2026, from the Economic Development Office be received for information;\nAND THAT staff be directed to implement the recommendations regarding:\nRestricting Extended Health Services as a Permitted Use at Grade;\nSubdividing Commercial Units; and\nMapping Existing Health Services,\nas outlined and recommended in the report dated September 22, 2026, from the Economic Development Office regarding Supporting a Vibrant Small Business Community."
+   ],
+   "title": "Supporting a Vibrant Small Business Community",
+   "video_start": 7830
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "7",
+   "number": "5.",
+   "recommendations": [],
+   "title": "Rise and Report",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "8",
+   "number": "5.1",
+   "recommendations": [
+    "THAT the recommendations approved at the Strategic Priorities Committee meeting of September 22, 2026, be referred to the Council Standing Committee meeting of September 22, 2026, for ratification."
+   ],
+   "title": "Referral of Strategic Priorities Committee Resolutions",
+   "video_start": 8710
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "9",
+   "number": "6.",
+   "recommendations": [],
+   "title": "Adjournment",
+   "video_start": null
+  }
+ ],
+ "video_file": "Encoder_CSC_2026-09-22-09-19.mp4"
+}

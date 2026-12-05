@@ -4,7 +4,7 @@ import os
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
 
-from . import config, store
+from . import config, meetings, store
 from .adapters import escribe, rss
 from .fetch import Blocked, Fetcher
 
@@ -28,17 +28,21 @@ def fetch_all(only: str | None = None) -> int:
     fetcher = Fetcher(site["bot"]["user_agent"], site["bot"].get("min_delay_seconds", 2))
     status = store.load_state("status")
     failures = 0
+    highlight_text = {}
 
     for source in sources:
         sid = source["id"]
         try:
             if source["type"] == "escribe":
                 fresh = escribe.fetch(fetcher, source, tz, now)
-                meetings = store.load_meetings()
-                added = len(set(fresh) - set(meetings))
-                meetings.update(fresh)
-                store.save_meetings(meetings)
+                known = store.load_meetings()
+                added = len(set(fresh) - set(known))
+                known.update(fresh)
+                store.save_meetings(known)
                 print(f"  {sid}: {len(fresh)} meetings ({added} new)")
+                meetings.update_agendas(fetcher, source, now, _warn)
+            elif source["type"] == "highlights":
+                highlight_text = meetings.update_highlights(fetcher, source)
             else:
                 content = fetcher.get(source["url"])
                 if content is None:
@@ -66,6 +70,8 @@ def fetch_all(only: str | None = None) -> int:
 
     fetcher.close()
     store.save_state("status", status)
+    if not only:
+        meetings.summarize(site, highlight_text, now, _warn)
     print(f"fetched {len(sources) - failures}/{len(sources)} sources")
     # Fail the run only when most sources are down (likely our problem, not theirs).
     return 1 if sources and failures > len(sources) / 2 else 0

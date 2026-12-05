@@ -41,6 +41,12 @@ def parse_date(entry, tz: ZoneInfo) -> datetime | None:
     return None
 
 
+def _byline(raw: str) -> str | None:
+    """A person's or desk's name. Feeds that put an email address here get no byline."""
+    name = " ".join(raw.split())
+    return None if not name or "@" in name else name
+
+
 def parse(content: bytes, source: dict, keywords: list[str], tz: ZoneInfo,
           now: datetime) -> list[dict]:
     feed = feedparser.parse(content)
@@ -67,7 +73,7 @@ def parse(content: bytes, source: dict, keywords: list[str], tz: ZoneInfo,
             "source": source["id"],
             "title": title,
             "url": url,
-            "author": " ".join(entry.get("author", "").split()) or None,
+            "author": _byline(entry.get("author", "")),
             "published": (published or now).isoformat(timespec="seconds"),
             "date_from_source": published is not None,
             "first_seen": now.isoformat(timespec="seconds"),

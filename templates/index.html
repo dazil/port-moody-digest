@@ -8,31 +8,79 @@
 </section>
 {% endif %}
 
-<section>
-  <h2><a href="meetings/index.html">Upcoming council and committee meetings</a></h2>
-  {% if upcoming %}
-  {{ meeting_list(upcoming) }}
-  {% else %}
-  <p class="empty">No upcoming meetings are posted.</p>
-  {% endif %}
-  {% if meeting_source %}
-  <p class="note">Source: <a href="{{ meeting_source.homepage }}">{{ meeting_source.name }}</a>.
-     Links go to the City's own agendas and video.</p>
-  {% endif %}
+<section class="cityhall" aria-labelledby="cityhall-h">
+  <h2 id="cityhall-h"><a href="meetings/index.html">At City Hall</a></h2>
+  <div class="cards">
+    {% if next_meeting %}
+    <article class="card">
+      <p class="kicker">Next meeting</p>
+      <h3><a href="meetings/{{ next_meeting.id }}/index.html">{{ next_meeting.name }}</a></h3>
+      <p class="when">{{ next_meeting.local|day }} · {{ next_meeting.local|time }}</p>
+      {% if next_meeting.overview %}
+      <p>{{ next_meeting.overview }} <span class="ai">AI summary</span></p>
+      {% endif %}
+      {% set shown = next_meeting.key_items or next_meeting.notable %}
+      {% if shown %}
+      <ul>
+        {% for i in shown[:6] %}
+        <li><a href="meetings/{{ next_meeting.id }}/index.html#item-{{ i.key }}">{{ i.ai.headline if i.ai else i.title }}</a></li>
+        {% endfor %}
+      </ul>
+      {% elif not next_meeting.entries %}
+      <p class="empty">The agenda has not been posted yet.</p>
+      {% endif %}
+      <p class="more"><a href="meetings/{{ next_meeting.id }}/index.html">Full agenda, item by item</a></p>
+    </article>
+    {% endif %}
+    {% if last_decided %}
+    <article class="card">
+      <p class="kicker">Latest decisions</p>
+      <h3><a href="meetings/{{ last_decided.id }}/index.html">{{ last_decided.name }}</a></h3>
+      <p class="when">{{ last_decided.local|day }}</p>
+      <ul>
+        {% for d in last_decided.decisions[:7] %}
+        <li><a href="meetings/{{ last_decided.id }}/index.html#item-{{ d.key }}">{{ d.title }}</a>{% if d.text %}: {{ d.text }}{% endif %}</li>
+        {% endfor %}
+      </ul>
+      <p class="more"><a href="meetings/{{ last_decided.id }}/index.html">Everything from this meeting</a></p>
+    </article>
+    {% endif %}
+  </div>
 </section>
 
-{% for sec in sections %}
-<section>
-  <h2><a href="{{ sec.id }}/index.html">{{ sec.title }}</a></h2>
-  <p class="note">{{ sec.note }}</p>
-  {% if sec.entries %}
-  {{ item_list(sec.entries[:per_section]) }}
-  {% if sec.entries|length > per_section %}
-  <p class="more"><a href="{{ sec.id }}/index.html">All {{ sec.title|lower }} ({{ sec.entries|length }})</a></p>
-  {% endif %}
-  {% else %}
-  <p class="empty">Nothing yet.</p>
-  {% endif %}
-</section>
-{% endfor %}
+<div class="columns">
+  <div class="main-col">
+    {% for sec in sections if sec.id in ("news", "city") %}
+    <section>
+      <h2><a href="{{ sec.id }}/index.html">{{ sec.title }}</a></h2>
+      <p class="note">{{ sec.note }}</p>
+      {% if sec.entries %}
+      {{ item_list(sec.entries[:per_section]) }}
+      <p class="more"><a href="{{ sec.id }}/index.html">All {{ sec.title|lower }} ({{ sec.entries|length }})</a></p>
+      {% else %}<p class="empty">Nothing yet.</p>{% endif %}
+    </section>
+    {% endfor %}
+  </div>
+  <aside class="side-col">
+    <section>
+      <h2><a href="meetings/index.html">Meeting calendar</a></h2>
+      {% if upcoming %}{{ meeting_list(upcoming, "") }}{% else %}<p class="empty">No upcoming meetings are posted.</p>{% endif %}
+      {% if recent %}
+      <p class="note">Recent</p>
+      {{ meeting_list(recent, "") }}
+      {% endif %}
+      <p class="more"><a href="meetings/index.html">All meetings</a></p>
+    </section>
+    {% for sec in sections if sec.id not in ("news", "city") %}
+    <section>
+      <h2><a href="{{ sec.id }}/index.html">{{ sec.title }}</a></h2>
+      <p class="note">{{ sec.note }}</p>
+      {% if sec.entries %}
+      {{ item_list(sec.entries[:6]) }}
+      <p class="more"><a href="{{ sec.id }}/index.html">All {{ sec.title|lower }} ({{ sec.entries|length }})</a></p>
+      {% else %}<p class="empty">Nothing yet.</p>{% endif %}
+    </section>
+    {% endfor %}
+  </aside>
+</div>
 {% endblock %}

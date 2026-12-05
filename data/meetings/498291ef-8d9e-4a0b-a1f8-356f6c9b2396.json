@@ -1,0 +1,155 @@
+{
+ "items": [
+  {
+   "attachments": [],
+   "description": "",
+   "key": "1",
+   "number": "1.",
+   "recommendations": [],
+   "title": "Call to Order",
+   "video_start": 4545
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "2",
+   "number": "2.",
+   "recommendations": [],
+   "title": "Adoption of the Agenda",
+   "video_start": 4605
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "3",
+   "number": "2.1",
+   "recommendations": [
+    "THAT the agenda of the December 1, 2026, Council in Committee meeting be adopted as circulated;\nAND THAT the on-table package dated December 1, 2026, be received for information."
+   ],
+   "title": "Agenda",
+   "video_start": 4605
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "4",
+   "number": "3.",
+   "recommendations": [],
+   "title": "Adoption of Minutes",
+   "video_start": 4586
+  },
+  {
+   "attachments": [
+    {
+     "title": "City Initiatives and Planning Committee - Minutes - 2026 11 17 - DRAFT.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=29011"
+    },
+    {
+     "title": "Governance and Legislation Committee - Minutes - 2026 11 17 - DRAFT.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=29012"
+    },
+    {
+     "title": "Strategic Priorities Committee - Minutes - 2026 11 17 - DRAFT.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=29013"
+    }
+   ],
+   "description": "",
+   "key": "5",
+   "number": "3.1",
+   "recommendations": [
+    "THAT the minutes of the following meetings be adopted:\nCity Initiatives and Planning Committee – November 17, 2026;\nGovernance and Legislation Committee – November 17, 2026; and\nStrategic Priorities Committee – November 17, 2026."
+   ],
+   "title": "Minutes",
+   "video_start": 4586
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "6",
+   "number": "4.",
+   "recommendations": [],
+   "title": "New Business",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "No items.",
+   "key": "7",
+   "number": "4.1",
+   "recommendations": [],
+   "title": "Planning and Development Items",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "8",
+   "number": "4.2",
+   "recommendations": [],
+   "title": "Strategic Priorities Items",
+   "video_start": 4620
+  },
+  {
+   "attachments": [
+    {
+     "title": "Motion Served by Councillor Morrison – Single-Egress Stairwell Restriction Review.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=29010"
+    }
+   ],
+   "description": "Memo: Councillor Morrison\nThe following motion was served by Councillor Callan Morrison at the November 10, 2026, Regular Council meeting:\nTHAT staff be directed to undertake a review of single-egress stairwell designs in new residential developments, as permitted under the BC Building Code, with the objective of identifying options to restrict or prohibit their use within the City of Port Moody and require a minimum of two independent exit stairwells to support life safety, resident evacuation options, and firefighter safety;\nAND THAT this review include input from our fire rescue services, as well as a scan of other municipalities in British Columbia that have adopted, are considering, or are pursuing policies, bylaws, or other regulatory measures to restrict or prohibit single-egress stairwell residential buildings.\nThe following response options are available for Council consideration:\nReceive for information;\nRefer the matter to the Strategic Priorities Intake List;\nMove the recommended Advocacy Motion as presented (if applicable); or\nRequest further information from the City Manager prior to moving the recommendation.",
+   "key": "14",
+   "number": "4.2.1",
+   "recommendations": [],
+   "title": "Motion Served by Councillor Morrison – Single-Egress Stairwell Restriction Review",
+   "video_start": 4620
+  },
+  {
+   "attachments": [],
+   "description": "No items.",
+   "key": "9",
+   "number": "4.3",
+   "recommendations": [],
+   "title": "Engineering and Transportation Items",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "No items.",
+   "key": "10",
+   "number": "4.4",
+   "recommendations": [],
+   "title": "Governance, Legislation, and Policy Items",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "11",
+   "number": "5.",
+   "recommendations": [],
+   "title": "Rise and Report",
+   "video_start": 5547
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "12",
+   "number": "5.1",
+   "recommendations": [
+    "THAT the recommendations approved at the Council in Committee meeting of December 1, 2026, be referred to the Council Standing Committee meeting of December 1, 2026, for ratification."
+   ],
+   "title": "Referral of Council in Committee Resolutions",
+   "video_start": 5547
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "13",
+   "number": "6.",
+   "recommendations": [],
+   "title": "Adjournment",
+   "video_start": null
+  }
+ ],
+ "video_file": "Encoder_CSC_2026-12-01-06-36.mp4"
+}

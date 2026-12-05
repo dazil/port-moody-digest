@@ -1,0 +1,133 @@
+{
+ "items": [
+  {
+   "attachments": [],
+   "description": "",
+   "key": "1",
+   "number": "1.",
+   "recommendations": [],
+   "title": "Call to Order",
+   "video_start": 5670
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "2",
+   "number": "2.",
+   "recommendations": [],
+   "title": "Adoption of the Agenda",
+   "video_start": 5690
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "3",
+   "number": "2.1",
+   "recommendations": [
+    "THAT the agenda of the Finance Committee meeting of November 17, 2026, be adopted as circulated;\nAND THAT the on-table package dated November 17, 2026, be received and added to their items accordingly."
+   ],
+   "title": "Agenda",
+   "video_start": 5690
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "4",
+   "number": "3.",
+   "recommendations": [],
+   "title": "Adoption of Minutes",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "Note: The Committee may adopt in one motion all recommendations appearing on the Consent Agenda or, prior to the vote, request that an item be removed from the Consent Agenda and placed in section 5 for debate or discussion, voting in opposition to a recommendation, or declaring a conflict of interest with an item.",
+   "key": "6",
+   "number": "4.",
+   "recommendations": [
+    "THAT the recommendations contained in the following items on the\nNovember 17, 2026, Finance Committee Consent Agenda be approved:\n4.1 – Contract Awards over $200,000 – September 1, 2026, to\nOctober 31, 2026"
+   ],
+   "title": "Consent Agenda",
+   "video_start": 5715
+  },
+  {
+   "attachments": [
+    {
+     "title": "Contract Awards over $200,000 - September 1, 2026 to October 31, 2026.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=28883"
+    }
+   ],
+   "description": "Memo: Corporate Purchasing and Risk Management Division",
+   "key": "12",
+   "number": "4.1",
+   "recommendations": [
+    "THAT the memo dated November 17, 2026, from the Corporate Purchasing and Risk Management Division regarding Contract Awards over $200,000 – September 1, 2026, to October 31, 2026, be received for information."
+   ],
+   "title": "Contract Awards over $200,000 – September 1, 2026, to October 31, 2026",
+   "video_start": 5715
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "7",
+   "number": "5.",
+   "recommendations": [],
+   "title": "Items Removed from the Consent Agenda",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "8",
+   "number": "6.",
+   "recommendations": [],
+   "title": "New Business",
+   "video_start": 5735
+  },
+  {
+   "attachments": [
+    {
+     "title": "2026 Financial Plan Forecast (Second Update).pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=28884"
+    }
+   ],
+   "description": "Report: Financial Services Division",
+   "key": "13",
+   "number": "6.1",
+   "recommendations": [
+    "THAT the 2026 Financial Plan Forecast be received and approved as recommended in the report dated November 17, 2026, from the Financial Services Division regarding 2026 Financial Plan Forecast."
+   ],
+   "title": "2026 Financial Plan Forecast (Second Update)",
+   "video_start": 5735
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "9",
+   "number": "7.",
+   "recommendations": [],
+   "title": "Rise and Report",
+   "video_start": 6570
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "10",
+   "number": "7.1",
+   "recommendations": [
+    "THAT the recommendations approved at the Finance Committee meeting of November 17, 2026, be referred to the Council Standing Committee meeting of November 17, 2026, for ratification."
+   ],
+   "title": "Referral of Finance Committee Resolutions",
+   "video_start": 6570
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "11",
+   "number": "8.",
+   "recommendations": [],
+   "title": "Adjournment",
+   "video_start": null
+  }
+ ],
+ "video_file": "Encoder_CSC_2026-11-17-06-16.mp4"
+}

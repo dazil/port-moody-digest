@@ -1,0 +1,100 @@
+{
+ "items": [
+  {
+   "attachments": [],
+   "description": "This meeting will commence immediately following the Public Hearing scheduled at 7:00pm.\nYou can watch the livestream of this meeting here or join the webinar here\nThis meeting is open to the public for in-person attendance in Council Chambers at\n100 Newport Drive, Port Moody.",
+   "key": "1",
+   "number": "1.",
+   "recommendations": [],
+   "title": "Call to Order",
+   "video_start": 112
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "2",
+   "number": "2.",
+   "recommendations": [],
+   "title": "Adoption of the Agenda",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "3",
+   "number": "2.1",
+   "recommendations": [
+    "THAT the agenda of the Special Council (with PH) meeting of Tuesday,\nJuly 7, 2026, be adopted as circulated."
+   ],
+   "title": "Agenda",
+   "video_start": 121
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "5",
+   "number": "3.",
+   "recommendations": [],
+   "title": "New Business",
+   "video_start": null
+  },
+  {
+   "attachments": [
+    {
+     "title": "Density Bonus Program – Third Reading, Adoption of OCP Amendment Bylaw No. 3547 and Zoning Amendment Bylaw No. 3549.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=28277"
+    },
+    {
+     "title": "Attachment 1 - Report considered at the Jun 16, 2026, SC meeting - Density Bonus - Two Readings of BL3547 and BL3549.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=28278"
+    },
+    {
+     "title": "Attachment 2 - Draft Official Community Plan Bylaw, 2026, No. 3522, Amendment Bylaw No. 1, 2026, No. 3547 (Density Bonus).pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=28279"
+    },
+    {
+     "title": "Attachment 3 - Draft Zoning Bylaw, 2018, No. 2937, Amendment Bylaw No. 117, 2026, No. 3549 (Density Bonus).pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=28280"
+    }
+   ],
+   "description": "Memo: Community Development Department – Policy Planning Division\nIf referred from the Public Hearing on July 7, 2026\nBylaw No. 3547, a bylaw to amend the Official Community Plan to comply with provincially legislated requirements relating to updated density bonusing provisions.\nBylaw No. 3549, a bylaw to amend Zoning Bylaw, 2018, No. 2937 to comply with provincially legislated requirements relating to updated density bonusing provisions.",
+   "key": "7",
+   "number": "3.1",
+   "recommendations": [
+    "THAT City of Port Moody Official Community Plan Bylaw, 2026, No. 3522, Amendment Bylaw, No. 1, 2026, No. 3547 (Density Bonus) be now read a third time as recommended in the memo dated July 7, 2026, from the Community Development Department – Policy Planning Division regarding Density Bonus Program – Third Reading, Adoption of OCP Amendment Bylaw No. 3547 and Zoning Amendment Bylaw No. 3549;\nAND THAT City of Port Moody Zoning Bylaw, 2018, No. 2937, Amendment Bylaw, No. 117, 2026, No. 3549 (Density Bonus) be now read a third time;\nAND THAT Bylaw No. 3547 be now adopted;\nAND THAT Bylaw No. 3549 be now adopted."
+   ],
+   "title": "Density Bonus Program – Third Reading, Adoption of OCP Amendment Bylaw No. 3547 and Zoning Amendment Bylaw No. 3549",
+   "video_start": 129
+  },
+  {
+   "attachments": [
+    {
+     "title": "Community Amenity Contributions Program – Corporate Policy Update.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=28281"
+    },
+    {
+     "title": "Attachment 1 - Corporate Policy - 13-6410-2017-01 - Community Amenity Contribution Program (Redlined).pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=28282"
+    }
+   ],
+   "description": "Report: Community Development Department – Policy Planning Division\nIf Bylaw No. 3547 and Bylaw No. 3549 are adopted in item 3.1",
+   "key": "8",
+   "number": "3.2",
+   "recommendations": [
+    "THAT Corporate Policy – 13-6410-2017-01 – Community Amenity Contributions Program be updated as recommended in the report dated\nJuly 7, 2026, from the Community Development Department – Policy Planning Division regarding Community Amenity Contributions Program – Corporate Policy Update."
+   ],
+   "title": "Community Amenity Contributions Program – Corporate Policy Update",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "6",
+   "number": "4.",
+   "recommendations": [],
+   "title": "Adjournment",
+   "video_start": 2340
+  }
+ ],
+ "video_file": "Encoder_SC_2026-07-07-10-36.mp4"
+}

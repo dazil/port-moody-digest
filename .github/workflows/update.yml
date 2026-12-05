@@ -30,6 +30,8 @@ jobs:
       - run: pytest -q
       - name: Fetch sources and build site
         run: python -m digest run
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # optional: enables meeting summaries
       - name: Commit new data
         run: |
           git config user.name "digest-bot"

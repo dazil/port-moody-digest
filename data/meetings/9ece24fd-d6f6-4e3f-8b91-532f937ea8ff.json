@@ -1,0 +1,117 @@
+{
+ "items": [
+  {
+   "attachments": [],
+   "description": "You can watch the livestream of this meeting here or join the webinar here, or view the meeting in the Parkview Room, 2nd Floor, City Hall, 100 Newport Drive, Port Moody.",
+   "key": "1",
+   "number": "1.",
+   "recommendations": [],
+   "title": "Call to Order",
+   "video_start": 7660
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "2",
+   "number": "2.",
+   "recommendations": [],
+   "title": "Adoption of the Agenda",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "3",
+   "number": "2.1",
+   "recommendations": [
+    "THAT the agenda of the April 21, 2026, Governance and Legislation Committee meeting be adopted as circulated."
+   ],
+   "title": "Agenda",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "4",
+   "number": "3.",
+   "recommendations": [],
+   "title": "Adoption of Minutes",
+   "video_start": null
+  },
+  {
+   "attachments": [
+    {
+     "title": "Governance and Legislation Committee - Minutes - 2026 02 17 - DRAFT.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=27629"
+    }
+   ],
+   "description": "",
+   "key": "5",
+   "number": "3.1",
+   "recommendations": [
+    "THAT the minutes of the Governance and Legislation Committee meeting of February 17, 2026, be adopted."
+   ],
+   "title": "Minutes",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "6",
+   "number": "4.",
+   "recommendations": [],
+   "title": "New Business",
+   "video_start": null
+  },
+  {
+   "attachments": [
+    {
+     "title": "Seniors Focus Committee – Recommendation – Hybrid Meetings.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=27627"
+    },
+    {
+     "title": "Attachment 1 - Excerpt from Draft Minutes of November 6, 2025, Seniors Focus Committee Meeting.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=27628"
+    }
+   ],
+   "description": "Memo: Seniors Focus Committee\nThis item was referred from the February 10, 2026, Regular Council meeting.",
+   "key": "10",
+   "number": "4.1",
+   "recommendations": [
+    "1. THAT the recommendation from the Seniors Focus Committee regarding hybrid meetings as provided in the memo dated February 10, 2026, from the Seniors Focus Committee regarding Seniors Focus Committee – Recommendation – Hybrid Meetings be received for information.\n2. THAT the recommendation from the Seniors Focus Committee regarding hybrid meetings as provided in the memo dated February 10, 2026, from the Seniors Focus Committee regarding Seniors Focus Committee – Recommendation – Hybrid Meetings be referred to staff to bring a report back.\n3. Other."
+   ],
+   "title": "Seniors Focus Committee – Recommendation – Hybrid Meetings",
+   "video_start": 7771
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "7",
+   "number": "5.",
+   "recommendations": [],
+   "title": "Rise and Report",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "8",
+   "number": "5.1",
+   "recommendations": [
+    "THAT the recommendations approved at the Governance and Legislation Committee meeting of April 21, 2026, be referred to the Council Standing Committee meeting of April 21, 2026, for ratification."
+   ],
+   "title": "Referral of Governance and Legislation Committee Resolutions",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "9",
+   "number": "6.",
+   "recommendations": [],
+   "title": "Adjournment",
+   "video_start": null
+  }
+ ],
+ "video_file": "Encoder_CSC_2026-04-21-07-57.mp4"
+}

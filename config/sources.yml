@@ -34,12 +34,26 @@ sources:
     homepage: https://pub-portmoody.escribemeetings.com/
     type: escribe
     url: https://pub-portmoody.escribemeetings.com/
+    days_back: 365        # how far back the meeting archive goes
     section: meetings
     enabled: true
     permission: pending
     terms: >
-      Meeting dates, names and links to the City's own agenda documents and video.
+      Meeting dates, agenda items, staff recommendations and links to the City's own
+      documents and video. Summaries are written from the agenda text and labelled.
       No documents are copied or re-hosted.
+
+  - id: council-highlights
+    name: City of Port Moody – Council Highlights
+    homepage: https://www.portmoody.ca/city-government/council/council-meetings/council-highlights/
+    type: highlights
+    url: https://www.portmoody.ca/city-government/council/council-meetings/council-highlights/
+    section: meetings
+    enabled: true
+    permission: pending
+    terms: >
+      The City's own account of key decisions after each Regular Council meeting.
+      Used as the source for decision summaries, quoted briefly and linked; not republished.
 
   - id: police
     name: Port Moody Police Department

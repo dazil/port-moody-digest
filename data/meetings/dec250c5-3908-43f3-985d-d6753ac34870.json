@@ -1,0 +1,142 @@
+{
+ "items": [
+  {
+   "attachments": [],
+   "description": "",
+   "key": "1",
+   "number": "1.",
+   "recommendations": [],
+   "title": "Call to Order",
+   "video_start": 10390
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "2",
+   "number": "2.",
+   "recommendations": [],
+   "title": "Adoption of the Agenda",
+   "video_start": 10400
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "3",
+   "number": "2.1",
+   "recommendations": [
+    "THAT the agenda of the Governance and Legislation Committee meeting of November 17, 2026, be adopted as circulated;\nAND THAT the on-table package dated November 17, 2026, be received and added to their items accordingly."
+   ],
+   "title": "Agenda",
+   "video_start": 10400
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "4",
+   "number": "3.",
+   "recommendations": [],
+   "title": "Adoption of Minutes",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "6",
+   "number": "4.",
+   "recommendations": [],
+   "title": "New Business",
+   "video_start": 10410
+  },
+  {
+   "attachments": [
+    {
+     "title": "Corporate Policy Review Project – Council Policy Consolidations and Reclassifications.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=28897"
+    },
+    {
+     "title": "Attachment 1 - Policy Framework - Version 1.0.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=28898"
+    },
+    {
+     "title": "Attachment 2 - Policy Templates for Council, Corporate, and Administrative.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=28899"
+    },
+    {
+     "title": "Attachment 3 - Example Reclassification - Council Policy - Awards and Recognition.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=28900"
+    },
+    {
+     "title": "Attachment 4 - Current Corporate Policies for Reclassification into Council Policies.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=28901"
+    }
+   ],
+   "description": "Report: Legislative Services Division",
+   "key": "10",
+   "number": "4.1",
+   "recommendations": [
+    "THAT the continued implementation of the City’s Policy Framework, included as Attachment 1 to the report dated November 17, 2026, from the Legislative Services Division regarding Corporate Policy Review Project – Council Policy Consolidations and Reclassifications be approved;\nAND THAT staff be directed to proceed with the remaining housekeeping actions as identified in Table 1 of this report, including:\nreclassification and reformatting of Corporate Policies into preliminary drafts Council Policies; and\nconsolidation of related Corporate Policy content into the appropriate Council policies;\nAND THAT staff be directed to report back, as soon as practicable, with the preliminary draft of each Council Policy for review at a future Regular Council meeting."
+   ],
+   "title": "Corporate Policy Review Project – Council Policy Consolidations and Reclassifications",
+   "video_start": 10410
+  },
+  {
+   "attachments": [],
+   "description": "Verbal Report: Mayor Lurbiecki",
+   "key": "11",
+   "number": "4.2",
+   "recommendations": [],
+   "title": "Mayor's Standing Committee Updates",
+   "video_start": 11610
+  },
+  {
+   "attachments": [
+    {
+     "title": "Council Procedure Bylaw Review.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=28902"
+    },
+    {
+     "title": "Attachment 1 - City of Port Moody Council Procedure Bylaw, 2025, No. 3510 - Consolidated.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=28903"
+    }
+   ],
+   "description": "Memo: Legislative Services Division",
+   "key": "13",
+   "number": "4.3",
+   "recommendations": [
+    "THAT staff be directed to explore the Governance and Legislation Committee’s feedback and requests and bring forward the updates in a new Council Procedure Bylaw for consideration at an upcoming Council meeting."
+   ],
+   "title": "Council Procedure Bylaw Review",
+   "video_start": 12345
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "7",
+   "number": "5.",
+   "recommendations": [],
+   "title": "Rise and Report",
+   "video_start": 18620
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "8",
+   "number": "5.1",
+   "recommendations": [
+    "THAT the recommendations approved at the Governance and Legislation Committee meeting of November 17, 2026, be referred to the Council Standing Committee meeting of November 17, 2026, for ratification."
+   ],
+   "title": "Referral of Governance and Legislation Committee Resolutions",
+   "video_start": 18620
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "9",
+   "number": "6.",
+   "recommendations": [],
+   "title": "Adjournment",
+   "video_start": null
+  }
+ ],
+ "video_file": "Encoder_CSC_2026-11-17-06-16.mp4"
+}

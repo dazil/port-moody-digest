@@ -1,4 +1,105 @@
 {
+ "011476ce-b2af-45b9-88f5-513f5391d9c1": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27496"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27495"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=011476ce-b2af-45b9-88f5-513f5391d9c1&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-04-08T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "011476ce-b2af-45b9-88f5-513f5391d9c1",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Parks and Environment Committee",
+  "start": "2026-04-08T19:00:00-07:00",
+  "type": "Parks and Environment Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=011476ce-b2af-45b9-88f5-513f5391d9c1&Agenda=Agenda&lang=English"
+ },
+ "02040d9b-1e16-477f-ae10-3b5b2fd02faa": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28532"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28531"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=02040d9b-1e16-477f-ae10-3b5b2fd02faa&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-09-02T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "02040d9b-1e16-477f-ae10-3b5b2fd02faa",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Economic Development and Tourism Committee",
+  "start": "2026-09-02T19:00:00-07:00",
+  "type": "Economic Development and Tourism Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=02040d9b-1e16-477f-ae10-3b5b2fd02faa&Agenda=Agenda&lang=English"
+ },
+ "0667b84f-09d4-4205-856e-ab821f031e6c": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28121"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28120"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=0667b84f-09d4-4205-856e-ab821f031e6c&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=0667b84f-09d4-4205-856e-ab821f031e6c"
+   }
+  ],
+  "end": "2026-06-16T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "0667b84f-09d4-4205-856e-ab821f031e6c",
+  "location": "Electronic Webinar via Zoom",
+  "name": "Council Standing Committee",
+  "start": "2026-06-16T17:00:00-07:00",
+  "type": "Council Standing Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=0667b84f-09d4-4205-856e-ab821f031e6c&Agenda=Agenda&lang=English"
+ },
+ "068e90ac-0b16-4cda-b078-5ca88ed53f77": {
+  "documents": [],
+  "end": "2026-10-19T21:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "068e90ac-0b16-4cda-b078-5ca88ed53f77",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Inclusion, Diversity, Equity, and Accessibility Committee",
+  "start": "2026-10-19T19:00:00-07:00",
+  "type": "Inclusion, Diversity, Equity, and Accessibility Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/"
+ },
  "06f3a9f8-48f4-4dcd-a21a-0f85a55feb8e": {
   "documents": [
    {
@@ -18,6 +119,7 @@
    }
   ],
   "end": "2026-10-21T21:00:00-07:00",
+  "has_agenda": true,
   "has_video": false,
   "id": "06f3a9f8-48f4-4dcd-a21a-0f85a55feb8e",
   "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
@@ -25,6 +127,354 @@
   "start": "2026-10-21T19:00:00-07:00",
   "type": "Transportation Committee",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=06f3a9f8-48f4-4dcd-a21a-0f85a55feb8e&Agenda=Agenda&lang=English"
+ },
+ "0bef7763-e87d-4228-aa14-7eda43e8be7e": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27615"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27614"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=0bef7763-e87d-4228-aa14-7eda43e8be7e&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=0bef7763-e87d-4228-aa14-7eda43e8be7e"
+   }
+  ],
+  "end": "2026-04-21T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "0bef7763-e87d-4228-aa14-7eda43e8be7e",
+  "location": "Electronic Webinar via Zoom",
+  "name": "City Initiatives and Planning Committee",
+  "start": "2026-04-21T17:00:00-07:00",
+  "type": "City Initiatives and Planning Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=0bef7763-e87d-4228-aa14-7eda43e8be7e&Agenda=Agenda&lang=English"
+ },
+ "0d27d945-e291-45b5-b203-976aa7239827": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28276"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28275"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=0d27d945-e291-45b5-b203-976aa7239827&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=0d27d945-e291-45b5-b203-976aa7239827"
+   }
+  ],
+  "end": "2026-07-07T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "0d27d945-e291-45b5-b203-976aa7239827",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "name": "Public Hearing",
+  "start": "2026-07-07T19:00:00-07:00",
+  "type": "Public Hearing",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=0d27d945-e291-45b5-b203-976aa7239827&Agenda=Agenda&lang=English"
+ },
+ "0f2ed432-aa9a-492b-93ad-ef271ce16802": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27325"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27319"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=0f2ed432-aa9a-492b-93ad-ef271ce16802&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-03-04T21:00:00-08:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "0f2ed432-aa9a-492b-93ad-ef271ce16802",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Economic Development and Tourism Committee",
+  "start": "2026-03-04T19:00:00-08:00",
+  "type": "Economic Development and Tourism Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=0f2ed432-aa9a-492b-93ad-ef271ce16802&Agenda=Agenda&lang=English"
+ },
+ "1076bba8-1cb0-4541-ace2-8e935eec784b": {
+  "documents": [
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27318"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=1076bba8-1cb0-4541-ace2-8e935eec784b&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-02-24T18:00:00-08:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "1076bba8-1cb0-4541-ace2-8e935eec784b",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Special Council (to Close)",
+  "start": "2026-02-24T16:00:00-08:00",
+  "type": "Special Council (to Close)",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=1076bba8-1cb0-4541-ace2-8e935eec784b&Agenda=Agenda&lang=English"
+ },
+ "10da9dc8-09ad-4942-9d05-702ac1f75bba": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27310"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27288"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=10da9dc8-09ad-4942-9d05-702ac1f75bba&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=10da9dc8-09ad-4942-9d05-702ac1f75bba"
+   }
+  ],
+  "end": "2026-02-24T22:00:00-08:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "10da9dc8-09ad-4942-9d05-702ac1f75bba",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "name": "Regular Council",
+  "start": "2026-02-24T19:00:00-08:00",
+  "type": "Regular Council",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=10da9dc8-09ad-4942-9d05-702ac1f75bba&Agenda=Agenda&lang=English"
+ },
+ "11d281e7-a30a-4577-b97d-ef38cca34967": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28523"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28522"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=11d281e7-a30a-4577-b97d-ef38cca34967&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-09-03T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "11d281e7-a30a-4577-b97d-ef38cca34967",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Seniors Focus Committee",
+  "start": "2026-09-03T19:00:00-07:00",
+  "type": "Seniors Focus Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=11d281e7-a30a-4577-b97d-ef38cca34967&Agenda=Agenda&lang=English"
+ },
+ "12d727a8-43da-45d5-a0d1-12d56b300cc8": {
+  "documents": [],
+  "end": "2026-10-01T21:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "12d727a8-43da-45d5-a0d1-12d56b300cc8",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Seniors Focus Committee",
+  "start": "2026-10-01T19:00:00-07:00",
+  "type": "Seniors Focus Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/"
+ },
+ "13ce194b-286f-4187-a7fb-7e20b99e9c62": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28045"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28044"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=13ce194b-286f-4187-a7fb-7e20b99e9c62&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-06-08T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "13ce194b-286f-4187-a7fb-7e20b99e9c62",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Inclusion, Diversity, Equity, and Accessibility Committee",
+  "start": "2026-06-08T19:00:00-07:00",
+  "type": "Inclusion, Diversity, Equity, and Accessibility Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=13ce194b-286f-4187-a7fb-7e20b99e9c62&Agenda=Agenda&lang=English"
+ },
+ "16e2e9ef-85df-42e5-ab7a-089ac884a1f8": {
+  "documents": [
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28302"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=16e2e9ef-85df-42e5-ab7a-089ac884a1f8&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-07-13T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "16e2e9ef-85df-42e5-ab7a-089ac884a1f8",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Inclusion, Diversity, Equity, and Accessibility Committee",
+  "start": "2026-07-13T19:00:00-07:00",
+  "type": "Inclusion, Diversity, Equity, and Accessibility Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=16e2e9ef-85df-42e5-ab7a-089ac884a1f8&Agenda=Agenda&lang=English"
+ },
+ "170a1916-af91-400f-9f6c-7e51a77149ca": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28559"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28552"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=170a1916-af91-400f-9f6c-7e51a77149ca&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-09-09T19:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "170a1916-af91-400f-9f6c-7e51a77149ca",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Youth Focus Committee",
+  "start": "2026-09-09T17:00:00-07:00",
+  "type": "Youth Focus Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=170a1916-af91-400f-9f6c-7e51a77149ca&Agenda=Agenda&lang=English"
+ },
+ "193173ad-58ae-4fcb-bffa-6f456347f18c": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27511"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27510"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=193173ad-58ae-4fcb-bffa-6f456347f18c&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-04-13T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "193173ad-58ae-4fcb-bffa-6f456347f18c",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Inclusion, Diversity, Equity, and Accessibility Committee",
+  "start": "2026-04-13T19:00:00-07:00",
+  "type": "Inclusion, Diversity, Equity, and Accessibility Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=193173ad-58ae-4fcb-bffa-6f456347f18c&Agenda=Agenda&lang=English"
+ },
+ "1a353150-7094-463a-ba96-5d0600a9f6b0": {
+  "documents": [
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28192"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=1a353150-7094-463a-ba96-5d0600a9f6b0&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-06-18T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "1a353150-7094-463a-ba96-5d0600a9f6b0",
+  "location": "Parkview Room, 2nd Floor, 100 Newport Drive, Port Moody",
+  "name": "Economic Development and Tourism Committee",
+  "start": "2026-06-18T19:00:00-07:00",
+  "type": "Economic Development and Tourism Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=1a353150-7094-463a-ba96-5d0600a9f6b0&Agenda=Agenda&lang=English"
+ },
+ "1aa9caa5-fa1f-492a-ae90-8f37d3d0b2af": {
+  "documents": [
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=26882"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=1aa9caa5-fa1f-492a-ae90-8f37d3d0b2af&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=1aa9caa5-fa1f-492a-ae90-8f37d3d0b2af"
+   }
+  ],
+  "end": "2026-01-13T22:00:00-08:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "1aa9caa5-fa1f-492a-ae90-8f37d3d0b2af",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "name": "Regular Council",
+  "start": "2026-01-13T19:00:00-08:00",
+  "type": "Regular Council",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=1aa9caa5-fa1f-492a-ae90-8f37d3d0b2af&Agenda=Agenda&lang=English"
  },
  "1abd9dad-1988-48e2-988d-3f0eadb8c8c4": {
   "documents": [
@@ -50,6 +500,7 @@
    }
   ],
   "end": "2026-11-17T20:00:00-07:00",
+  "has_agenda": true,
   "has_video": true,
   "id": "1abd9dad-1988-48e2-988d-3f0eadb8c8c4",
   "location": "Electronic Webinar via Zoom",
@@ -57,6 +508,114 @@
   "start": "2026-11-17T17:00:00-07:00",
   "type": "Council Standing Committee",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=1abd9dad-1988-48e2-988d-3f0eadb8c8c4&Agenda=Agenda&lang=English"
+ },
+ "1ae35e62-5e05-4808-8123-f447ec7f0926": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27518"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27517"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=1ae35e62-5e05-4808-8123-f447ec7f0926&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-04-07T18:30:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "1ae35e62-5e05-4808-8123-f447ec7f0926",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Public and Social Media Communications Guidelines Task Force",
+  "start": "2026-04-07T17:00:00-07:00",
+  "type": "Public and Social Media Communications Guidelines Task Force",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=1ae35e62-5e05-4808-8123-f447ec7f0926&Agenda=Agenda&lang=English"
+ },
+ "1b87b348-3e36-4db2-b9c3-02a493f5d8b3": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28671"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28669"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=1b87b348-3e36-4db2-b9c3-02a493f5d8b3&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-09-28T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "1b87b348-3e36-4db2-b9c3-02a493f5d8b3",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Climate Action Committee",
+  "start": "2026-09-28T19:00:00-07:00",
+  "type": "Climate Action Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=1b87b348-3e36-4db2-b9c3-02a493f5d8b3&Agenda=Agenda&lang=English"
+ },
+ "1c8629f4-041c-4ac6-8c21-9d3a94df6b8f": {
+  "documents": [],
+  "end": "2026-10-14T21:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "1c8629f4-041c-4ac6-8c21-9d3a94df6b8f",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Parks and Environment Committee",
+  "start": "2026-10-14T19:00:00-07:00",
+  "type": "Parks and Environment Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/"
+ },
+ "1d872b39-2c38-48a4-8785-8ab5231b9d4f": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27083"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27078"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=1d872b39-2c38-48a4-8785-8ab5231b9d4f&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-02-05T21:00:00-08:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "1d872b39-2c38-48a4-8785-8ab5231b9d4f",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Seniors Focus Committee",
+  "start": "2026-02-05T19:00:00-08:00",
+  "type": "Seniors Focus Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=1d872b39-2c38-48a4-8785-8ab5231b9d4f&Agenda=Agenda&lang=English"
+ },
+ "1e824abd-7ae3-4cb5-9ead-a8a3a43a0b72": {
+  "documents": [],
+  "end": "2026-09-17T18:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "1e824abd-7ae3-4cb5-9ead-a8a3a43a0b72",
+  "location": "Electronic Meeting via Zoom",
+  "name": "Board of Variance",
+  "start": "2026-09-17T16:00:00-07:00",
+  "type": "Board of Variance",
+  "url": "https://pub-portmoody.escribemeetings.com/"
  },
  "1fc3699d-b982-4a8b-8c0e-a7bb7701bfb8": {
   "documents": [
@@ -72,6 +631,7 @@
    }
   ],
   "end": "2026-12-01T18:00:00-07:00",
+  "has_agenda": true,
   "has_video": false,
   "id": "1fc3699d-b982-4a8b-8c0e-a7bb7701bfb8",
   "location": "Zoom/Parkview Room, 2nd Floor, City Hall,100 Newport Drive, Port Moody, BC V3H 5C3",
@@ -79,6 +639,62 @@
   "start": "2026-12-01T16:00:00-07:00",
   "type": "Special Council (to Close)",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=1fc3699d-b982-4a8b-8c0e-a7bb7701bfb8&Agenda=Agenda&lang=English"
+ },
+ "2054896c-c3e3-485b-a121-572f05a2ffb9": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=26935"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=26928"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=2054896c-c3e3-485b-a121-572f05a2ffb9&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-01-21T21:00:00-08:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "2054896c-c3e3-485b-a121-572f05a2ffb9",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Transportation Committee",
+  "start": "2026-01-21T19:00:00-08:00",
+  "type": "Transportation Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=2054896c-c3e3-485b-a121-572f05a2ffb9&Agenda=Agenda&lang=English"
+ },
+ "2228b9a3-e8d1-4bfe-97f4-73feac9b21a7": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28551"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28545"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=2228b9a3-e8d1-4bfe-97f4-73feac9b21a7&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-09-09T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "2228b9a3-e8d1-4bfe-97f4-73feac9b21a7",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Parks and Environment Committee",
+  "start": "2026-09-09T19:00:00-07:00",
+  "type": "Parks and Environment Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=2228b9a3-e8d1-4bfe-97f4-73feac9b21a7&Agenda=Agenda&lang=English"
  },
  "22bda2fc-87ce-4742-bb37-fc57c49e55fa": {
   "documents": [
@@ -94,6 +710,7 @@
    }
   ],
   "end": "2026-11-17T17:00:00-07:00",
+  "has_agenda": true,
   "has_video": false,
   "id": "22bda2fc-87ce-4742-bb37-fc57c49e55fa",
   "location": "Zoom/Parkview Room, 2nd Floor, City Hall,100 Newport Drive, Port Moody, BC V3H 5C3",
@@ -101,6 +718,325 @@
   "start": "2026-11-17T16:00:00-07:00",
   "type": "Special Council (to Close)",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=22bda2fc-87ce-4742-bb37-fc57c49e55fa&Agenda=Agenda&lang=English"
+ },
+ "23dda8f1-ffe4-4a5f-82b8-4e92f970f661": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27067"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27066"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=23dda8f1-ffe4-4a5f-82b8-4e92f970f661&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=23dda8f1-ffe4-4a5f-82b8-4e92f970f661"
+   }
+  ],
+  "end": "2026-02-03T22:00:00-08:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "23dda8f1-ffe4-4a5f-82b8-4e92f970f661",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "name": "Special Council (with PH)",
+  "start": "2026-02-03T19:00:00-08:00",
+  "type": "Special Council (with PH)",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=23dda8f1-ffe4-4a5f-82b8-4e92f970f661&Agenda=Agenda&lang=English"
+ },
+ "2443ee58-1d79-490c-a0a9-37d61b38392e": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27202"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27201"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=2443ee58-1d79-490c-a0a9-37d61b38392e&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=2443ee58-1d79-490c-a0a9-37d61b38392e"
+   }
+  ],
+  "end": "2026-02-17T21:00:00-08:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "2443ee58-1d79-490c-a0a9-37d61b38392e",
+  "location": "Electronic Webinar via Zoom",
+  "name": "City Initiatives and Planning Committee",
+  "start": "2026-02-17T17:00:00-08:00",
+  "type": "City Initiatives and Planning Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=2443ee58-1d79-490c-a0a9-37d61b38392e&Agenda=Agenda&lang=English"
+ },
+ "24d8825d-c96d-4117-bfde-7823d91c48a8": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27094"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27084"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=24d8825d-c96d-4117-bfde-7823d91c48a8&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-02-09T21:00:00-08:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "24d8825d-c96d-4117-bfde-7823d91c48a8",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Inclusion, Diversity, Equity, and Accessibility Committee",
+  "start": "2026-02-09T19:00:00-08:00",
+  "type": "Inclusion, Diversity, Equity, and Accessibility Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=24d8825d-c96d-4117-bfde-7823d91c48a8&Agenda=Agenda&lang=English"
+ },
+ "2504f47a-f04f-4c7a-b12a-906adcd40c68": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=26951"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=26950"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=2504f47a-f04f-4c7a-b12a-906adcd40c68&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=2504f47a-f04f-4c7a-b12a-906adcd40c68"
+   }
+  ],
+  "end": "2026-01-20T21:00:00-08:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "2504f47a-f04f-4c7a-b12a-906adcd40c68",
+  "location": "Electronic Webinar via Zoom",
+  "name": "Finance Committee",
+  "start": "2026-01-20T17:00:00-08:00",
+  "type": "Finance Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=2504f47a-f04f-4c7a-b12a-906adcd40c68&Agenda=Agenda&lang=English"
+ },
+ "2719ba16-1ff2-49e3-b2f7-8d1c17e1d36d": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28572"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28571"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=2719ba16-1ff2-49e3-b2f7-8d1c17e1d36d&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-09-17T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "2719ba16-1ff2-49e3-b2f7-8d1c17e1d36d",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Arts, Culture, and Heritage Committee",
+  "start": "2026-09-17T19:00:00-07:00",
+  "type": "Arts, Culture, and Heritage Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=2719ba16-1ff2-49e3-b2f7-8d1c17e1d36d&Agenda=Agenda&lang=English"
+ },
+ "2d157fe7-ffa4-4abb-ad69-5e9d35e756f5": {
+  "documents": [],
+  "end": "2026-05-04T21:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "2d157fe7-ffa4-4abb-ad69-5e9d35e756f5",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Land Use Committee",
+  "start": "2026-05-04T19:00:00-07:00",
+  "type": "Land Use Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/"
+ },
+ "2d57202d-ba50-49d3-8173-1270136c1be3": {
+  "documents": [],
+  "end": "2026-06-10T19:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "2d57202d-ba50-49d3-8173-1270136c1be3",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Youth Focus Committee",
+  "start": "2026-06-10T17:00:00-07:00",
+  "type": "Youth Focus Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/"
+ },
+ "2d8a5f39-b3dc-44f6-b040-95000f730e89": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28685"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28684"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=2d8a5f39-b3dc-44f6-b040-95000f730e89&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-10-05T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "2d8a5f39-b3dc-44f6-b040-95000f730e89",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Land Use Committee",
+  "start": "2026-10-05T19:00:00-07:00",
+  "type": "Land Use Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=2d8a5f39-b3dc-44f6-b040-95000f730e89&Agenda=Agenda&lang=English"
+ },
+ "2e51490c-cca6-48d6-86e0-09ef323f843e": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=26814"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=26813"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=2e51490c-cca6-48d6-86e0-09ef323f843e&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=2e51490c-cca6-48d6-86e0-09ef323f843e"
+   }
+  ],
+  "end": "2025-12-09T22:00:00-08:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "2e51490c-cca6-48d6-86e0-09ef323f843e",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "name": "Regular Council",
+  "start": "2025-12-09T19:00:00-08:00",
+  "type": "Regular Council",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=2e51490c-cca6-48d6-86e0-09ef323f843e&Agenda=Agenda&lang=English"
+ },
+ "2ed20855-51ae-4835-8586-060f0cc75e59": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=26927"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=26926"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=2ed20855-51ae-4835-8586-060f0cc75e59&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-01-14T19:00:00-08:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "2ed20855-51ae-4835-8586-060f0cc75e59",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Youth Focus Committee",
+  "start": "2026-01-14T17:00:00-08:00",
+  "type": "Youth Focus Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=2ed20855-51ae-4835-8586-060f0cc75e59&Agenda=Agenda&lang=English"
+ },
+ "308aef9d-5d64-480b-b6f4-3d2e94cbe247": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28441"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28435"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=308aef9d-5d64-480b-b6f4-3d2e94cbe247&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-07-27T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "308aef9d-5d64-480b-b6f4-3d2e94cbe247",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Climate Action Committee",
+  "start": "2026-07-27T19:00:00-07:00",
+  "type": "Climate Action Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=308aef9d-5d64-480b-b6f4-3d2e94cbe247&Agenda=Agenda&lang=English"
+ },
+ "30e798e7-efea-48e9-a6c2-a80ef0be3ec0": {
+  "documents": [
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28206"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=30e798e7-efea-48e9-a6c2-a80ef0be3ec0&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-06-18T18:30:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "30e798e7-efea-48e9-a6c2-a80ef0be3ec0",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Special Council (to Close)",
+  "start": "2026-06-18T16:30:00-07:00",
+  "type": "Special Council (to Close)",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=30e798e7-efea-48e9-a6c2-a80ef0be3ec0&Agenda=Agenda&lang=English"
  },
  "329c40ea-2d7f-45ac-aaeb-8bafc0ab4aee": {
   "documents": [
@@ -121,6 +1057,7 @@
    }
   ],
   "end": "2026-11-18T19:00:00-07:00",
+  "has_agenda": true,
   "has_video": false,
   "id": "329c40ea-2d7f-45ac-aaeb-8bafc0ab4aee",
   "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
@@ -128,6 +1065,95 @@
   "start": "2026-11-18T17:00:00-07:00",
   "type": "Youth Focus Committee",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=329c40ea-2d7f-45ac-aaeb-8bafc0ab4aee&Agenda=Agenda&lang=English"
+ },
+ "32c2ac91-2b83-49ff-abd6-75f77ef5ebfc": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27474"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27473"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=32c2ac91-2b83-49ff-abd6-75f77ef5ebfc&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-04-02T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "32c2ac91-2b83-49ff-abd6-75f77ef5ebfc",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Seniors Focus Committee",
+  "start": "2026-04-02T19:00:00-07:00",
+  "type": "Seniors Focus Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=32c2ac91-2b83-49ff-abd6-75f77ef5ebfc&Agenda=Agenda&lang=English"
+ },
+ "347e4836-ed1b-41be-b40d-65d6cdca0ee6": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28199"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28198"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=347e4836-ed1b-41be-b40d-65d6cdca0ee6&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-06-17T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "347e4836-ed1b-41be-b40d-65d6cdca0ee6",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Transportation Committee",
+  "start": "2026-06-17T19:00:00-07:00",
+  "type": "Transportation Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=347e4836-ed1b-41be-b40d-65d6cdca0ee6&Agenda=Agenda&lang=English"
+ },
+ "35886f66-0ced-4a36-8561-37e1993d97bf": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27385"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27384"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=35886f66-0ced-4a36-8561-37e1993d97bf&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=35886f66-0ced-4a36-8561-37e1993d97bf"
+   }
+  ],
+  "end": "2026-03-10T22:00:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "35886f66-0ced-4a36-8561-37e1993d97bf",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "name": "Regular Council",
+  "start": "2026-03-10T19:00:00-07:00",
+  "type": "Regular Council",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=35886f66-0ced-4a36-8561-37e1993d97bf&Agenda=Agenda&lang=English"
  },
  "371af2ff-6681-4f82-8275-29330a16e7c5": {
   "documents": [
@@ -153,6 +1179,7 @@
    }
   ],
   "end": "2026-11-10T22:00:00-07:00",
+  "has_agenda": true,
   "has_video": true,
   "id": "371af2ff-6681-4f82-8275-29330a16e7c5",
   "location": "Council Chambers, 100 Newport Drive, Port Moody",
@@ -160,6 +1187,181 @@
   "start": "2026-11-10T19:00:00-07:00",
   "type": "Regular Council",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=371af2ff-6681-4f82-8275-29330a16e7c5&Agenda=Agenda&lang=English"
+ },
+ "384c6ee4-c750-4a3b-966f-87b3cf4a52cb": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28544"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28543"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=384c6ee4-c750-4a3b-966f-87b3cf4a52cb&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-09-21T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "384c6ee4-c750-4a3b-966f-87b3cf4a52cb",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Land Use Committee",
+  "start": "2026-09-21T19:00:00-07:00",
+  "type": "Land Use Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=384c6ee4-c750-4a3b-966f-87b3cf4a52cb&Agenda=Agenda&lang=English"
+ },
+ "3870daa6-662d-4687-9eff-d3a52447fd74": {
+  "documents": [
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27711"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=3870daa6-662d-4687-9eff-d3a52447fd74&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-04-28T18:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "3870daa6-662d-4687-9eff-d3a52447fd74",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Special Council (to Close)",
+  "start": "2026-04-28T16:00:00-07:00",
+  "type": "Special Council (to Close)",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=3870daa6-662d-4687-9eff-d3a52447fd74&Agenda=Agenda&lang=English"
+ },
+ "3a72d1ce-1364-4413-be0d-9af52a9d92fa": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28037"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28036"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=3a72d1ce-1364-4413-be0d-9af52a9d92fa&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-06-02T18:30:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "3a72d1ce-1364-4413-be0d-9af52a9d92fa",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Public and Social Media Communications Guidelines Task Force",
+  "start": "2026-06-02T17:00:00-07:00",
+  "type": "Public and Social Media Communications Guidelines Task Force",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=3a72d1ce-1364-4413-be0d-9af52a9d92fa&Agenda=Agenda&lang=English"
+ },
+ "3ab3977d-f646-4af7-a100-751f01d596e3": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=26920"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=26919"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=3ab3977d-f646-4af7-a100-751f01d596e3&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-01-15T20:00:00-08:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "3ab3977d-f646-4af7-a100-751f01d596e3",
+  "location": "Parkview Room, 2nd Floor, 100 Newport Drive, Port Moody",
+  "name": "Seniors Focus Committee",
+  "start": "2026-01-15T19:00:00-08:00",
+  "type": "Seniors Focus Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=3ab3977d-f646-4af7-a100-751f01d596e3&Agenda=Agenda&lang=English"
+ },
+ "3c126486-9ebe-4e25-8e4b-93ed1f583772": {
+  "documents": [],
+  "end": "2026-07-08T21:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "3c126486-9ebe-4e25-8e4b-93ed1f583772",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Parks and Environment Committee",
+  "start": "2026-07-08T19:00:00-07:00",
+  "type": "Parks and Environment Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/"
+ },
+ "3cd0e1f5-7947-4a4d-8b3a-e24915739e3a": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28267"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28266"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=3cd0e1f5-7947-4a4d-8b3a-e24915739e3a&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-07-02T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "3cd0e1f5-7947-4a4d-8b3a-e24915739e3a",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Seniors Focus Committee",
+  "start": "2026-07-02T19:00:00-07:00",
+  "type": "Seniors Focus Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=3cd0e1f5-7947-4a4d-8b3a-e24915739e3a&Agenda=Agenda&lang=English"
+ },
+ "4018f47a-c6ad-43c1-a371-cd0996efbcd3": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28446"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28445"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=4018f47a-c6ad-43c1-a371-cd0996efbcd3&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-07-28T18:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "4018f47a-c6ad-43c1-a371-cd0996efbcd3",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Special Council (to Close)",
+  "start": "2026-07-28T16:00:00-07:00",
+  "type": "Special Council (to Close)",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=4018f47a-c6ad-43c1-a371-cd0996efbcd3&Agenda=Agenda&lang=English"
  },
  "4077217c-e160-4f03-99e1-b596d0c14273": {
   "documents": [
@@ -185,6 +1387,7 @@
    }
   ],
   "end": "2026-11-17T20:00:00-07:00",
+  "has_agenda": true,
   "has_video": true,
   "id": "4077217c-e160-4f03-99e1-b596d0c14273",
   "location": "Electronic Webinar via Zoom",
@@ -192,6 +1395,29 @@
   "start": "2026-11-17T17:00:00-07:00",
   "type": "Strategic Priorities Committee",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=4077217c-e160-4f03-99e1-b596d0c14273&Agenda=Agenda&lang=English"
+ },
+ "409ad99b-c34f-4824-aa97-5618131b8f46": {
+  "documents": [
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27104"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=409ad99b-c34f-4824-aa97-5618131b8f46&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-01-29T20:00:00-08:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "409ad99b-c34f-4824-aa97-5618131b8f46",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Special Council (to Close)",
+  "start": "2026-01-29T17:00:00-08:00",
+  "type": "Special Council (to Close)",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=409ad99b-c34f-4824-aa97-5618131b8f46&Agenda=Agenda&lang=English"
  },
  "41a73cac-702d-4b01-acbc-2ff0e2b70899": {
   "documents": [
@@ -217,6 +1443,7 @@
    }
   ],
   "end": "2026-12-01T20:30:00-07:00",
+  "has_agenda": true,
   "has_video": true,
   "id": "41a73cac-702d-4b01-acbc-2ff0e2b70899",
   "location": "Electronic Webinar via Zoom",
@@ -224,6 +1451,156 @@
   "start": "2026-12-01T17:30:00-07:00",
   "type": "Finance Committee",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=41a73cac-702d-4b01-acbc-2ff0e2b70899&Agenda=Agenda&lang=English"
+ },
+ "42c577b3-0395-4a18-8d55-aa58a3d9a18a": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27927"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27926"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=42c577b3-0395-4a18-8d55-aa58a3d9a18a&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=42c577b3-0395-4a18-8d55-aa58a3d9a18a"
+   }
+  ],
+  "end": "2026-05-19T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "42c577b3-0395-4a18-8d55-aa58a3d9a18a",
+  "location": "Electronic Webinar via Zoom",
+  "name": "Council Standing Committee",
+  "start": "2026-05-19T17:00:00-07:00",
+  "type": "Council Standing Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=42c577b3-0395-4a18-8d55-aa58a3d9a18a&Agenda=Agenda&lang=English"
+ },
+ "430c4cd2-e303-49ed-9caf-1968d3e57fe8": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28624"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28623"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=430c4cd2-e303-49ed-9caf-1968d3e57fe8&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=430c4cd2-e303-49ed-9caf-1968d3e57fe8"
+   }
+  ],
+  "end": "2026-09-22T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "430c4cd2-e303-49ed-9caf-1968d3e57fe8",
+  "location": "Electronic Webinar via Zoom",
+  "name": "Strategic Priorities Committee",
+  "start": "2026-09-22T17:00:00-07:00",
+  "type": "Strategic Priorities Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=430c4cd2-e303-49ed-9caf-1968d3e57fe8&Agenda=Agenda&lang=English"
+ },
+ "43ba01df-b0c7-4a3e-8e4b-27f45b3d40c3": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27973"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27972"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=43ba01df-b0c7-4a3e-8e4b-27f45b3d40c3&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=43ba01df-b0c7-4a3e-8e4b-27f45b3d40c3"
+   }
+  ],
+  "end": "2026-05-19T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "43ba01df-b0c7-4a3e-8e4b-27f45b3d40c3",
+  "location": "Electronic Webinar via Zoom",
+  "name": "Strategic Priorities Committee",
+  "start": "2026-05-19T17:00:00-07:00",
+  "type": "Strategic Priorities Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=43ba01df-b0c7-4a3e-8e4b-27f45b3d40c3&Agenda=Agenda&lang=English"
+ },
+ "468acdf1-bf4f-4a30-8741-30fe0b59f2ac": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28068"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28067"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=468acdf1-bf4f-4a30-8741-30fe0b59f2ac&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-06-11T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "468acdf1-bf4f-4a30-8741-30fe0b59f2ac",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Seniors Focus Committee",
+  "start": "2026-06-11T19:00:00-07:00",
+  "type": "Seniors Focus Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=468acdf1-bf4f-4a30-8741-30fe0b59f2ac&Agenda=Agenda&lang=English"
+ },
+ "47241ca3-7ece-4a4f-bb4f-03a8338232d9": {
+  "documents": [
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28670"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=47241ca3-7ece-4a4f-bb4f-03a8338232d9&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-09-29T18:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "47241ca3-7ece-4a4f-bb4f-03a8338232d9",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Special Council (to Close)",
+  "start": "2026-09-29T16:00:00-07:00",
+  "type": "Special Council (to Close)",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=47241ca3-7ece-4a4f-bb4f-03a8338232d9&Agenda=Agenda&lang=English"
  },
  "498291ef-8d9e-4a0b-a1f8-356f6c9b2396": {
   "documents": [
@@ -249,6 +1626,7 @@
    }
   ],
   "end": "2026-12-01T20:30:00-07:00",
+  "has_agenda": true,
   "has_video": true,
   "id": "498291ef-8d9e-4a0b-a1f8-356f6c9b2396",
   "location": "Electronic Webinar via Zoom",
@@ -276,6 +1654,7 @@
    }
   ],
   "end": "2026-11-24T22:00:00-07:00",
+  "has_agenda": true,
   "has_video": true,
   "id": "49c5edc1-014c-41ef-9032-99b9d3d159cc",
   "location": "Council Chambers, 100 Newport Drive, Port Moody",
@@ -283,6 +1662,46 @@
   "start": "2026-11-24T19:00:00-07:00",
   "type": "Regular Council",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=49c5edc1-014c-41ef-9032-99b9d3d159cc&Agenda=Agenda&lang=English"
+ },
+ "4a9b8152-268e-49ac-8559-1a617e781dc6": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=26824"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=26823"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=4a9b8152-268e-49ac-8559-1a617e781dc6&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-01-08T20:00:00-08:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "4a9b8152-268e-49ac-8559-1a617e781dc6",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Arts, Culture, and Heritage Committee",
+  "start": "2026-01-08T19:00:00-08:00",
+  "type": "Arts, Culture, and Heritage Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=4a9b8152-268e-49ac-8559-1a617e781dc6&Agenda=Agenda&lang=English"
+ },
+ "4b0fc7d7-ea7b-422e-a373-f3e533b5bf3b": {
+  "documents": [],
+  "end": "2026-04-08T19:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "4b0fc7d7-ea7b-422e-a373-f3e533b5bf3b",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Youth Focus Committee",
+  "start": "2026-04-08T17:00:00-07:00",
+  "type": "Youth Focus Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/"
  },
  "4bd81c41-b106-467a-8b66-10d41e46c662": {
   "documents": [
@@ -308,6 +1727,7 @@
    }
   ],
   "end": "2026-11-20T16:00:00-07:00",
+  "has_agenda": true,
   "has_video": true,
   "id": "4bd81c41-b106-467a-8b66-10d41e46c662",
   "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
@@ -315,6 +1735,79 @@
   "start": "2026-11-20T09:00:00-07:00",
   "type": "Finance Committee",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=4bd81c41-b106-467a-8b66-10d41e46c662&Agenda=Agenda&lang=English"
+ },
+ "4c7fd96f-e542-4819-b996-d7671dd7097d": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27433"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27432"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=4c7fd96f-e542-4819-b996-d7671dd7097d&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=4c7fd96f-e542-4819-b996-d7671dd7097d"
+   }
+  ],
+  "end": "2026-03-31T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "4c7fd96f-e542-4819-b996-d7671dd7097d",
+  "location": "Electronic Webinar via Zoom",
+  "name": "City Initiatives and Planning Committee",
+  "start": "2026-03-31T17:00:00-07:00",
+  "type": "City Initiatives and Planning Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=4c7fd96f-e542-4819-b996-d7671dd7097d&Agenda=Agenda&lang=English"
+ },
+ "51a1f3c8-ef8a-474b-a33d-42b8607f471d": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=26959"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=26958"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=51a1f3c8-ef8a-474b-a33d-42b8607f471d&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-01-26T21:00:00-08:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "51a1f3c8-ef8a-474b-a33d-42b8607f471d",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Climate Action Committee",
+  "start": "2026-01-26T19:00:00-08:00",
+  "type": "Climate Action Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=51a1f3c8-ef8a-474b-a33d-42b8607f471d&Agenda=Agenda&lang=English"
+ },
+ "5460a360-11d8-4191-b032-1389fb8f0c97": {
+  "documents": [],
+  "end": "2026-05-07T21:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "5460a360-11d8-4191-b032-1389fb8f0c97",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Seniors Focus Committee",
+  "start": "2026-05-07T19:00:00-07:00",
+  "type": "Seniors Focus Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/"
  },
  "55eca4d5-58d0-43e1-be3a-32f72102ca1f": {
   "documents": [
@@ -330,6 +1823,7 @@
    }
   ],
   "end": "2026-11-23T21:00:00-07:00",
+  "has_agenda": true,
   "has_video": false,
   "id": "55eca4d5-58d0-43e1-be3a-32f72102ca1f",
   "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
@@ -337,6 +1831,142 @@
   "start": "2026-11-23T19:00:00-07:00",
   "type": "Land Use Committee",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=55eca4d5-58d0-43e1-be3a-32f72102ca1f&Agenda=Agenda&lang=English"
+ },
+ "56aca00c-6090-4bbc-ac05-610425a3f8e5": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28060"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28059"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=56aca00c-6090-4bbc-ac05-610425a3f8e5&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-06-10T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "56aca00c-6090-4bbc-ac05-610425a3f8e5",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Parks and Environment Committee",
+  "start": "2026-06-10T19:00:00-07:00",
+  "type": "Parks and Environment Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=56aca00c-6090-4bbc-ac05-610425a3f8e5&Agenda=Agenda&lang=English"
+ },
+ "5880af45-2ec1-4af5-8176-33a8998f3b99": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27718"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27717"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=5880af45-2ec1-4af5-8176-33a8998f3b99&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-05-05T18:30:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "5880af45-2ec1-4af5-8176-33a8998f3b99",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Public and Social Media Communications Guidelines Task Force",
+  "start": "2026-05-05T17:00:00-07:00",
+  "type": "Public and Social Media Communications Guidelines Task Force",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=5880af45-2ec1-4af5-8176-33a8998f3b99&Agenda=Agenda&lang=English"
+ },
+ "5967fab2-508f-444d-a299-f42871c3cc34": {
+  "documents": [],
+  "end": "2026-05-11T21:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "5967fab2-508f-444d-a299-f42871c3cc34",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Inclusion, Diversity, Equity, and Accessibility Committee",
+  "start": "2026-05-11T19:00:00-07:00",
+  "type": "Inclusion, Diversity, Equity, and Accessibility Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/"
+ },
+ "5a715075-6751-4912-bce7-1de1c2a2ec9b": {
+  "documents": [
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28030"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=5a715075-6751-4912-bce7-1de1c2a2ec9b&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-06-01T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "5a715075-6751-4912-bce7-1de1c2a2ec9b",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Land Use Committee",
+  "start": "2026-06-01T19:00:00-07:00",
+  "type": "Land Use Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=5a715075-6751-4912-bce7-1de1c2a2ec9b&Agenda=Agenda&lang=English"
+ },
+ "5ed45e3a-5860-4fdb-8e19-1672575e079a": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27831"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27915"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=5ed45e3a-5860-4fdb-8e19-1672575e079a&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=5ed45e3a-5860-4fdb-8e19-1672575e079a"
+   }
+  ],
+  "end": "2026-05-12T22:00:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "5ed45e3a-5860-4fdb-8e19-1672575e079a",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "name": "Regular Council",
+  "start": "2026-05-12T19:00:00-07:00",
+  "type": "Regular Council",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=5ed45e3a-5860-4fdb-8e19-1672575e079a&Agenda=Agenda&lang=English"
+ },
+ "5fe4dab5-81e6-4630-8f78-44a64a96296c": {
+  "documents": [],
+  "end": "2026-10-08T21:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "5fe4dab5-81e6-4630-8f78-44a64a96296c",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Arts, Culture, and Heritage Committee",
+  "start": "2026-10-08T19:00:00-07:00",
+  "type": "Arts, Culture, and Heritage Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/"
  },
  "673ec2ad-6bb6-47ba-a3be-d2d24762dd2f": {
   "documents": [
@@ -352,6 +1982,7 @@
    }
   ],
   "end": "2026-11-19T16:00:00-07:00",
+  "has_agenda": true,
   "has_video": false,
   "id": "673ec2ad-6bb6-47ba-a3be-d2d24762dd2f",
   "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
@@ -359,6 +1990,214 @@
   "start": "2026-11-19T09:00:00-07:00",
   "type": "Special Finance Committee (to Close)",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=673ec2ad-6bb6-47ba-a3be-d2d24762dd2f&Agenda=Agenda&lang=English"
+ },
+ "6894ebee-9cfa-4f05-a96d-7d8a4b3d6f8c": {
+  "documents": [
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27791"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=6894ebee-9cfa-4f05-a96d-7d8a4b3d6f8c&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-05-12T18:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "6894ebee-9cfa-4f05-a96d-7d8a4b3d6f8c",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Special Council (to Close)",
+  "start": "2026-05-12T16:00:00-07:00",
+  "type": "Special Council (to Close)",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=6894ebee-9cfa-4f05-a96d-7d8a4b3d6f8c&Agenda=Agenda&lang=English"
+ },
+ "6896b9d1-8c23-46c6-929c-51ee4d48ff71": {
+  "documents": [
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27108"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=6896b9d1-8c23-46c6-929c-51ee4d48ff71&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-02-06T19:00:00-08:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "6896b9d1-8c23-46c6-929c-51ee4d48ff71",
+  "location": "Inlet Fire Hall – 4th Floor Training Room, 150 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Special Council (to Close)",
+  "start": "2026-02-06T16:30:00-08:00",
+  "type": "Special Council (to Close)",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=6896b9d1-8c23-46c6-929c-51ee4d48ff71&Agenda=Agenda&lang=English"
+ },
+ "68b5cb16-ad12-4ac2-9f45-71717cd8300c": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27482"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27481"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=68b5cb16-ad12-4ac2-9f45-71717cd8300c&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-03-30T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "68b5cb16-ad12-4ac2-9f45-71717cd8300c",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Climate Action Committee",
+  "start": "2026-03-30T19:00:00-07:00",
+  "type": "Climate Action Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=68b5cb16-ad12-4ac2-9f45-71717cd8300c&Agenda=Agenda&lang=English"
+ },
+ "6b3ed6f5-45ec-4559-9fd1-63e2b40c00ef": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28166"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28154"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=6b3ed6f5-45ec-4559-9fd1-63e2b40c00ef&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=6b3ed6f5-45ec-4559-9fd1-63e2b40c00ef"
+   }
+  ],
+  "end": "2026-06-16T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "6b3ed6f5-45ec-4559-9fd1-63e2b40c00ef",
+  "location": "Electronic Webinar via Zoom",
+  "name": "Strategic Priorities Committee",
+  "start": "2026-06-16T17:00:00-07:00",
+  "type": "Strategic Priorities Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=6b3ed6f5-45ec-4559-9fd1-63e2b40c00ef&Agenda=Agenda&lang=English"
+ },
+ "6e8d5c90-b6f9-43d6-8310-63e89ea5b546": {
+  "documents": [],
+  "end": "2026-10-15T18:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "6e8d5c90-b6f9-43d6-8310-63e89ea5b546",
+  "location": "Electronic Meeting via Zoom",
+  "name": "Board of Variance",
+  "start": "2026-10-15T16:00:00-07:00",
+  "type": "Board of Variance",
+  "url": "https://pub-portmoody.escribemeetings.com/"
+ },
+ "70a8d242-5e93-455f-bdb5-e8c2be2dfdac": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27228"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27227"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=70a8d242-5e93-455f-bdb5-e8c2be2dfdac&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=70a8d242-5e93-455f-bdb5-e8c2be2dfdac"
+   }
+  ],
+  "end": "2026-02-17T21:00:00-08:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "70a8d242-5e93-455f-bdb5-e8c2be2dfdac",
+  "location": "Electronic Webinar via Zoom",
+  "name": "Strategic Priorities Committee",
+  "start": "2026-02-17T17:00:00-08:00",
+  "type": "Strategic Priorities Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=70a8d242-5e93-455f-bdb5-e8c2be2dfdac&Agenda=Agenda&lang=English"
+ },
+ "713c40e0-f8b1-4d42-912a-13a7df754fe0": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27626"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27625"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=713c40e0-f8b1-4d42-912a-13a7df754fe0&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=713c40e0-f8b1-4d42-912a-13a7df754fe0"
+   }
+  ],
+  "end": "2026-04-21T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "713c40e0-f8b1-4d42-912a-13a7df754fe0",
+  "location": "Electronic Webinar via Zoom",
+  "name": "Finance Committee",
+  "start": "2026-04-21T17:00:00-07:00",
+  "type": "Finance Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=713c40e0-f8b1-4d42-912a-13a7df754fe0&Agenda=Agenda&lang=English"
+ },
+ "7457b4a5-acd4-4e1e-8016-eec3bf01b555": {
+  "documents": [
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27589"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=7457b4a5-acd4-4e1e-8016-eec3bf01b555&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-04-16T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "7457b4a5-acd4-4e1e-8016-eec3bf01b555",
+  "location": "Parkview Room, 2nd Floor, 100 Newport Drive, Port Moody",
+  "name": "Land Use Committee",
+  "start": "2026-04-16T19:00:00-07:00",
+  "type": "Land Use Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=7457b4a5-acd4-4e1e-8016-eec3bf01b555&Agenda=Agenda&lang=English"
  },
  "7463dd28-1444-4b8c-9226-22d389caee81": {
   "documents": [
@@ -379,6 +2218,7 @@
    }
   ],
   "end": "2026-11-12T19:00:00-07:00",
+  "has_agenda": true,
   "has_video": false,
   "id": "7463dd28-1444-4b8c-9226-22d389caee81",
   "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
@@ -386,6 +2226,146 @@
   "start": "2026-11-12T17:00:00-07:00",
   "type": "Youth Focus Committee",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=7463dd28-1444-4b8c-9226-22d389caee81&Agenda=Agenda&lang=English"
+ },
+ "758b9535-f2ca-4f0d-b229-03bbf740520b": {
+  "documents": [
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27762"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=758b9535-f2ca-4f0d-b229-03bbf740520b&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-05-14T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "758b9535-f2ca-4f0d-b229-03bbf740520b",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Arts, Culture, and Heritage Committee",
+  "start": "2026-05-14T19:00:00-07:00",
+  "type": "Arts, Culture, and Heritage Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=758b9535-f2ca-4f0d-b229-03bbf740520b&Agenda=Agenda&lang=English"
+ },
+ "78b012b7-c4e7-4926-ba3d-79c331d2eb73": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27237"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27229"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=78b012b7-c4e7-4926-ba3d-79c331d2eb73&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-02-18T21:00:00-08:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "78b012b7-c4e7-4926-ba3d-79c331d2eb73",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Transportation Committee",
+  "start": "2026-02-18T19:00:00-08:00",
+  "type": "Transportation Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=78b012b7-c4e7-4926-ba3d-79c331d2eb73&Agenda=Agenda&lang=English"
+ },
+ "7a0fadc4-d938-4885-8566-0c49effe16e5": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28591"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28590"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=7a0fadc4-d938-4885-8566-0c49effe16e5&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=7a0fadc4-d938-4885-8566-0c49effe16e5"
+   }
+  ],
+  "end": "2026-09-22T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "7a0fadc4-d938-4885-8566-0c49effe16e5",
+  "location": "Electronic Webinar via Zoom",
+  "name": "Council Standing Committee",
+  "start": "2026-09-22T17:00:00-07:00",
+  "type": "Council Standing Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=7a0fadc4-d938-4885-8566-0c49effe16e5&Agenda=Agenda&lang=English"
+ },
+ "7ac5098c-6532-41ff-9b2a-7a85e26f4a62": {
+  "documents": [
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28205"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=7ac5098c-6532-41ff-9b2a-7a85e26f4a62&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-06-22T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "7ac5098c-6532-41ff-9b2a-7a85e26f4a62",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Climate Action Committee",
+  "start": "2026-06-22T19:00:00-07:00",
+  "type": "Climate Action Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=7ac5098c-6532-41ff-9b2a-7a85e26f4a62&Agenda=Agenda&lang=English"
+ },
+ "7e6c7fe9-df23-46a5-96a3-f4182fbc06f0": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28427"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28409"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=7e6c7fe9-df23-46a5-96a3-f4182fbc06f0&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=7e6c7fe9-df23-46a5-96a3-f4182fbc06f0"
+   }
+  ],
+  "end": "2026-07-21T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "7e6c7fe9-df23-46a5-96a3-f4182fbc06f0",
+  "location": "Electronic Webinar via Zoom",
+  "name": "Finance Committee",
+  "start": "2026-07-21T17:00:00-07:00",
+  "type": "Finance Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=7e6c7fe9-df23-46a5-96a3-f4182fbc06f0&Agenda=Agenda&lang=English"
  },
  "7f281083-4cb0-42cc-b8a6-3b69cb2f7da3": {
   "documents": [
@@ -411,6 +2391,7 @@
    }
   ],
   "end": "2026-10-27T22:00:00-07:00",
+  "has_agenda": true,
   "has_video": true,
   "id": "7f281083-4cb0-42cc-b8a6-3b69cb2f7da3",
   "location": "Council Chambers, 100 Newport Drive, Port Moody",
@@ -418,6 +2399,175 @@
   "start": "2026-10-27T19:00:00-07:00",
   "type": "Regular Council",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=7f281083-4cb0-42cc-b8a6-3b69cb2f7da3&Agenda=Agenda&lang=English"
+ },
+ "8082aff4-45e2-473c-817e-e18526376efb": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27403"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27402"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=8082aff4-45e2-473c-817e-e18526376efb&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-04-01T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "8082aff4-45e2-473c-817e-e18526376efb",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Economic Development and Tourism Committee",
+  "start": "2026-04-01T19:00:00-07:00",
+  "type": "Economic Development and Tourism Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=8082aff4-45e2-473c-817e-e18526376efb&Agenda=Agenda&lang=English"
+ },
+ "82d116a8-1f0d-4c6a-a2ce-24f62d1f7f0d": {
+  "documents": [],
+  "end": "2026-03-02T21:00:00-08:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "82d116a8-1f0d-4c6a-a2ce-24f62d1f7f0d",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Land Use Committee",
+  "start": "2026-03-02T19:00:00-08:00",
+  "type": "Land Use Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/"
+ },
+ "830082e7-78bc-4579-8c77-bec5a8fc513b": {
+  "documents": [],
+  "end": "2026-09-09T21:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "830082e7-78bc-4579-8c77-bec5a8fc513b",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Parks and Environment Committee",
+  "start": "2026-09-09T19:00:00-07:00",
+  "type": "Parks and Environment Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/"
+ },
+ "840f8a49-fb2a-402a-b02f-cc8e5d3c1126": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27747"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27746"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=840f8a49-fb2a-402a-b02f-cc8e5d3c1126&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-05-06T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "840f8a49-fb2a-402a-b02f-cc8e5d3c1126",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Economic Development and Tourism Committee",
+  "start": "2026-05-06T19:00:00-07:00",
+  "type": "Economic Development and Tourism Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=840f8a49-fb2a-402a-b02f-cc8e5d3c1126&Agenda=Agenda&lang=English"
+ },
+ "86f22194-d436-42b3-9c0c-c3fe64a6a473": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27489"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27488"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=86f22194-d436-42b3-9c0c-c3fe64a6a473&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-04-08T19:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "86f22194-d436-42b3-9c0c-c3fe64a6a473",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Youth Focus Committee",
+  "start": "2026-04-08T17:00:00-07:00",
+  "type": "Youth Focus Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=86f22194-d436-42b3-9c0c-c3fe64a6a473&Agenda=Agenda&lang=English"
+ },
+ "873f6889-cd81-44b8-a567-254dcdcee448": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28167"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28163"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=873f6889-cd81-44b8-a567-254dcdcee448&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=873f6889-cd81-44b8-a567-254dcdcee448"
+   }
+  ],
+  "end": "2026-06-16T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "873f6889-cd81-44b8-a567-254dcdcee448",
+  "location": "Electronic Webinar via Zoom",
+  "name": "Governance and Legislation Committee",
+  "start": "2026-06-16T17:00:00-07:00",
+  "type": "Governance and Legislation Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=873f6889-cd81-44b8-a567-254dcdcee448&Agenda=Agenda&lang=English"
+ },
+ "8758435c-8b0e-496d-9eaa-fdc82cb90fcd": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27595"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27594"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=8758435c-8b0e-496d-9eaa-fdc82cb90fcd&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-04-15T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "8758435c-8b0e-496d-9eaa-fdc82cb90fcd",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Transportation Committee",
+  "start": "2026-04-15T19:00:00-07:00",
+  "type": "Transportation Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=8758435c-8b0e-496d-9eaa-fdc82cb90fcd&Agenda=Agenda&lang=English"
  },
  "87d45d4d-f5c7-485a-b8ff-3d05cb8d6079": {
   "documents": [
@@ -443,6 +2593,7 @@
    }
   ],
   "end": "2026-11-20T16:00:00-07:00",
+  "has_agenda": true,
   "has_video": true,
   "id": "87d45d4d-f5c7-485a-b8ff-3d05cb8d6079",
   "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
@@ -451,9 +2602,854 @@
   "type": "Council Standing Committee",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=87d45d4d-f5c7-485a-b8ff-3d05cb8d6079&Agenda=Agenda&lang=English"
  },
+ "885fa919-f7ae-4701-b48b-27527d3e7930": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27565"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27564"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=885fa919-f7ae-4701-b48b-27527d3e7930&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=885fa919-f7ae-4701-b48b-27527d3e7930"
+   }
+  ],
+  "end": "2026-04-14T22:00:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "885fa919-f7ae-4701-b48b-27527d3e7930",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "name": "Regular Council",
+  "start": "2026-04-14T19:00:00-07:00",
+  "type": "Regular Council",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=885fa919-f7ae-4701-b48b-27527d3e7930&Agenda=Agenda&lang=English"
+ },
+ "88e50ef4-51e1-41f3-bf77-0b6fbfd65099": {
+  "documents": [
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=26886"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=88e50ef4-51e1-41f3-bf77-0b6fbfd65099&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-01-13T18:00:00-08:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "88e50ef4-51e1-41f3-bf77-0b6fbfd65099",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Special Council (to Close)",
+  "start": "2026-01-13T16:00:00-08:00",
+  "type": "Special Council (to Close)",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=88e50ef4-51e1-41f3-bf77-0b6fbfd65099&Agenda=Agenda&lang=English"
+ },
+ "8a68deed-e317-4736-9305-0e1610f6949d": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28179"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28178"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=8a68deed-e317-4736-9305-0e1610f6949d&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=8a68deed-e317-4736-9305-0e1610f6949d"
+   }
+  ],
+  "end": "2026-06-16T16:30:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "8a68deed-e317-4736-9305-0e1610f6949d",
+  "location": "Electronic Webinar via Zoom",
+  "name": "Special Council",
+  "start": "2026-06-16T16:00:00-07:00",
+  "type": "Special Council",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=8a68deed-e317-4736-9305-0e1610f6949d&Agenda=Agenda&lang=English"
+ },
+ "8b2049ce-8315-498e-a1b9-2154301db162": {
+  "documents": [],
+  "end": "2026-03-11T19:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "8b2049ce-8315-498e-a1b9-2154301db162",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Youth Focus Committee",
+  "start": "2026-03-11T17:00:00-07:00",
+  "type": "Youth Focus Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/"
+ },
+ "8ce2807d-dcd6-4b6f-965c-8099f98a4c31": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27753"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27752"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=8ce2807d-dcd6-4b6f-965c-8099f98a4c31&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-05-13T19:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "8ce2807d-dcd6-4b6f-965c-8099f98a4c31",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Youth Focus Committee",
+  "start": "2026-05-13T17:00:00-07:00",
+  "type": "Youth Focus Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=8ce2807d-dcd6-4b6f-965c-8099f98a4c31&Agenda=Agenda&lang=English"
+ },
+ "8eb0b399-d954-4144-94b5-197f112a6ef1": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28428"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28424"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=8eb0b399-d954-4144-94b5-197f112a6ef1&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=8eb0b399-d954-4144-94b5-197f112a6ef1"
+   }
+  ],
+  "end": "2026-07-21T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "8eb0b399-d954-4144-94b5-197f112a6ef1",
+  "location": "Electronic Webinar via Zoom",
+  "name": "City Initiatives and Planning Committee",
+  "start": "2026-07-21T17:00:00-07:00",
+  "type": "City Initiatives and Planning Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=8eb0b399-d954-4144-94b5-197f112a6ef1&Agenda=Agenda&lang=English"
+ },
+ "8f7001cd-a5f6-4452-9870-69b7060b2380": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27077"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27068"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=8f7001cd-a5f6-4452-9870-69b7060b2380&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-02-03T18:30:00-08:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "8f7001cd-a5f6-4452-9870-69b7060b2380",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Public and Social Media Communications Guidelines Task Force",
+  "start": "2026-02-03T17:00:00-08:00",
+  "type": "Public and Social Media Communications Guidelines Task Force",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=8f7001cd-a5f6-4452-9870-69b7060b2380&Agenda=Agenda&lang=English"
+ },
+ "90e1d91a-f8b3-4e13-95d8-2a1051c6a5b4": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28425"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28385"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=90e1d91a-f8b3-4e13-95d8-2a1051c6a5b4&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=90e1d91a-f8b3-4e13-95d8-2a1051c6a5b4"
+   }
+  ],
+  "end": "2026-07-21T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "90e1d91a-f8b3-4e13-95d8-2a1051c6a5b4",
+  "location": "Electronic Webinar via Zoom",
+  "name": "Council Standing Committee",
+  "start": "2026-07-21T17:00:00-07:00",
+  "type": "Council Standing Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=90e1d91a-f8b3-4e13-95d8-2a1051c6a5b4&Agenda=Agenda&lang=English"
+ },
+ "91a375d6-c1d8-44a1-ad2e-76c2cc627256": {
+  "documents": [],
+  "end": "2026-07-16T18:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "91a375d6-c1d8-44a1-ad2e-76c2cc627256",
+  "location": "Electronic Meeting via Zoom",
+  "name": "Board of Variance",
+  "start": "2026-07-16T16:00:00-07:00",
+  "type": "Board of Variance",
+  "url": "https://pub-portmoody.escribemeetings.com/"
+ },
+ "922d12a1-529b-4347-9b80-14c2fee8e4d8": {
+  "documents": [
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28256"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=922d12a1-529b-4347-9b80-14c2fee8e4d8&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-06-23T18:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "922d12a1-529b-4347-9b80-14c2fee8e4d8",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Special Council (to Close)",
+  "start": "2026-06-23T16:00:00-07:00",
+  "type": "Special Council (to Close)",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=922d12a1-529b-4347-9b80-14c2fee8e4d8&Agenda=Agenda&lang=English"
+ },
+ "9288d2c8-717c-450f-965d-1235e7273838": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28165"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28146"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=9288d2c8-717c-450f-965d-1235e7273838&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=9288d2c8-717c-450f-965d-1235e7273838"
+   }
+  ],
+  "end": "2026-06-16T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "9288d2c8-717c-450f-965d-1235e7273838",
+  "location": "Electronic Webinar via Zoom",
+  "name": "City Initiatives and Planning Committee",
+  "start": "2026-06-16T17:00:00-07:00",
+  "type": "City Initiatives and Planning Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=9288d2c8-717c-450f-965d-1235e7273838&Agenda=Agenda&lang=English"
+ },
+ "9324f34c-8393-4911-9c0b-7ccf6886e18d": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27153"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27152"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=9324f34c-8393-4911-9c0b-7ccf6886e18d&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=9324f34c-8393-4911-9c0b-7ccf6886e18d"
+   }
+  ],
+  "end": "2026-02-10T22:00:00-08:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "9324f34c-8393-4911-9c0b-7ccf6886e18d",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "name": "Regular Council",
+  "start": "2026-02-10T19:00:00-08:00",
+  "type": "Regular Council",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=9324f34c-8393-4911-9c0b-7ccf6886e18d&Agenda=Agenda&lang=English"
+ },
+ "9425e50c-150e-4ebb-b696-447bc7a561c8": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28164"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28136"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=9425e50c-150e-4ebb-b696-447bc7a561c8&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=9425e50c-150e-4ebb-b696-447bc7a561c8"
+   }
+  ],
+  "end": "2026-06-16T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "9425e50c-150e-4ebb-b696-447bc7a561c8",
+  "location": "Electronic Webinar via Zoom",
+  "name": "Finance Committee",
+  "start": "2026-06-16T17:00:00-07:00",
+  "type": "Finance Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=9425e50c-150e-4ebb-b696-447bc7a561c8&Agenda=Agenda&lang=English"
+ },
+ "97fd8a11-332b-4f82-aa0a-196dbadb3d28": {
+  "documents": [],
+  "end": "2026-01-14T19:00:00-08:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "97fd8a11-332b-4f82-aa0a-196dbadb3d28",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Youth Focus Committee",
+  "start": "2026-01-14T17:00:00-08:00",
+  "type": "Youth Focus Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/"
+ },
+ "99b8d7ad-28de-4121-b742-c4ee4c2cec31": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28287"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28286"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=99b8d7ad-28de-4121-b742-c4ee4c2cec31&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=99b8d7ad-28de-4121-b742-c4ee4c2cec31"
+   }
+  ],
+  "end": "2026-07-07T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "99b8d7ad-28de-4121-b742-c4ee4c2cec31",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "name": "Special Council (with PH)",
+  "start": "2026-07-07T19:00:00-07:00",
+  "type": "Special Council (with PH)",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=99b8d7ad-28de-4121-b742-c4ee4c2cec31&Agenda=Agenda&lang=English"
+ },
+ "9a890876-ff92-4663-9a13-ff9de9cabd17": {
+  "documents": [
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28318"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=9a890876-ff92-4663-9a13-ff9de9cabd17&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-07-14T18:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "9a890876-ff92-4663-9a13-ff9de9cabd17",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Special Council (to Close)",
+  "start": "2026-07-14T16:00:00-07:00",
+  "type": "Special Council (to Close)",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=9a890876-ff92-4663-9a13-ff9de9cabd17&Agenda=Agenda&lang=English"
+ },
+ "9b2ff29d-040a-4a22-981d-8bd518577db4": {
+  "documents": [
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=26963"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=9b2ff29d-040a-4a22-981d-8bd518577db4&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-01-27T18:00:00-08:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "9b2ff29d-040a-4a22-981d-8bd518577db4",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Special Council (to Close)",
+  "start": "2026-01-27T16:00:00-08:00",
+  "type": "Special Council (to Close)",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=9b2ff29d-040a-4a22-981d-8bd518577db4&Agenda=Agenda&lang=English"
+ },
+ "9b609d60-cd6c-4f42-bfd0-977ea310633c": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27985"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27984"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=9b609d60-cd6c-4f42-bfd0-977ea310633c&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=9b609d60-cd6c-4f42-bfd0-977ea310633c"
+   }
+  ],
+  "end": "2026-05-19T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "9b609d60-cd6c-4f42-bfd0-977ea310633c",
+  "location": "Electronic Webinar via Zoom",
+  "name": "Governance and Legislation Committee",
+  "start": "2026-05-19T17:00:00-07:00",
+  "type": "Governance and Legislation Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=9b609d60-cd6c-4f42-bfd0-977ea310633c&Agenda=Agenda&lang=English"
+ },
+ "9d00b3dd-c065-4b84-9fa7-46356abc84d3": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28319"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=9d00b3dd-c065-4b84-9fa7-46356abc84d3&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=9d00b3dd-c065-4b84-9fa7-46356abc84d3"
+   }
+  ],
+  "end": "2026-07-14T22:00:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "9d00b3dd-c065-4b84-9fa7-46356abc84d3",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "name": "Regular Council",
+  "start": "2026-07-14T19:00:00-07:00",
+  "type": "Regular Council",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=9d00b3dd-c065-4b84-9fa7-46356abc84d3&Agenda=Agenda&lang=English"
+ },
+ "9db95127-79e4-445c-b9f7-c2ea5c5b6921": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27948"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27940"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=9db95127-79e4-445c-b9f7-c2ea5c5b6921&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=9db95127-79e4-445c-b9f7-c2ea5c5b6921"
+   }
+  ],
+  "end": "2026-05-19T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "9db95127-79e4-445c-b9f7-c2ea5c5b6921",
+  "location": "Electronic Meeting via Zoom",
+  "name": "City Initiatives and Planning Committee",
+  "start": "2026-05-19T17:00:00-07:00",
+  "type": "City Initiatives and Planning Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=9db95127-79e4-445c-b9f7-c2ea5c5b6921&Agenda=Agenda&lang=English"
+ },
+ "9e1d1964-caaa-4b54-99fd-f2c482d891ea": {
+  "documents": [
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28712"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=9e1d1964-caaa-4b54-99fd-f2c482d891ea&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-10-13T18:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "9e1d1964-caaa-4b54-99fd-f2c482d891ea",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Special Council (to Close)",
+  "start": "2026-10-13T16:00:00-07:00",
+  "type": "Special Council (to Close)",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=9e1d1964-caaa-4b54-99fd-f2c482d891ea&Agenda=Agenda&lang=English"
+ },
+ "9ece24fd-d6f6-4e3f-8b91-532f937ea8ff": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27634"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27633"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=9ece24fd-d6f6-4e3f-8b91-532f937ea8ff&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=9ece24fd-d6f6-4e3f-8b91-532f937ea8ff"
+   }
+  ],
+  "end": "2026-04-21T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "9ece24fd-d6f6-4e3f-8b91-532f937ea8ff",
+  "location": "Electronic Webinar via Zoom",
+  "name": "Governance and Legislation Committee",
+  "start": "2026-04-21T17:00:00-07:00",
+  "type": "Governance and Legislation Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=9ece24fd-d6f6-4e3f-8b91-532f937ea8ff&Agenda=Agenda&lang=English"
+ },
+ "a0b19900-f0b5-4739-b812-d6ca499b63a7": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27176"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27175"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=a0b19900-f0b5-4739-b812-d6ca499b63a7&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=a0b19900-f0b5-4739-b812-d6ca499b63a7"
+   }
+  ],
+  "end": "2026-02-17T21:00:00-08:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "a0b19900-f0b5-4739-b812-d6ca499b63a7",
+  "location": "Electronic Webinar via Zoom",
+  "name": "Governance and Legislation Committee",
+  "start": "2026-02-17T17:00:00-08:00",
+  "type": "Governance and Legislation Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=a0b19900-f0b5-4739-b812-d6ca499b63a7&Agenda=Agenda&lang=English"
+ },
+ "a1cc11ab-fcb7-487d-b2c6-db38898ecb69": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27667"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27666"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=a1cc11ab-fcb7-487d-b2c6-db38898ecb69&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=a1cc11ab-fcb7-487d-b2c6-db38898ecb69"
+   }
+  ],
+  "end": "2026-04-21T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "a1cc11ab-fcb7-487d-b2c6-db38898ecb69",
+  "location": "Electronic Webinar via Zoom",
+  "name": "Council Standing Committee",
+  "start": "2026-04-21T17:00:00-07:00",
+  "type": "Council Standing Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=a1cc11ab-fcb7-487d-b2c6-db38898ecb69&Agenda=Agenda&lang=English"
+ },
+ "a26f95aa-fbb4-4c54-a44c-64174545be83": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27100"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27095"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=a26f95aa-fbb4-4c54-a44c-64174545be83&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-02-11T19:00:00-08:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "a26f95aa-fbb4-4c54-a44c-64174545be83",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Youth Focus Committee",
+  "start": "2026-02-11T17:00:00-08:00",
+  "type": "Youth Focus Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=a26f95aa-fbb4-4c54-a44c-64174545be83&Agenda=Agenda&lang=English"
+ },
+ "a2f43c5f-808c-42ae-b896-5c6863701106": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27038"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27028"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=a2f43c5f-808c-42ae-b896-5c6863701106&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-02-04T21:00:00-08:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "a2f43c5f-808c-42ae-b896-5c6863701106",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Economic Development and Tourism Committee",
+  "start": "2026-02-04T19:00:00-08:00",
+  "type": "Economic Development and Tourism Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=a2f43c5f-808c-42ae-b896-5c6863701106&Agenda=Agenda&lang=English"
+ },
+ "a59095a5-f23e-45c5-9f82-c76cb1d6c3c8": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27838"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27837"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=a59095a5-f23e-45c5-9f82-c76cb1d6c3c8&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-05-13T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "a59095a5-f23e-45c5-9f82-c76cb1d6c3c8",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Parks and Environment Committee",
+  "start": "2026-05-13T19:00:00-07:00",
+  "type": "Parks and Environment Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=a59095a5-f23e-45c5-9f82-c76cb1d6c3c8&Agenda=Agenda&lang=English"
+ },
+ "a6204a2a-0ef2-42d4-b119-c51663b1bcfe": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27466"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27460"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=a6204a2a-0ef2-42d4-b119-c51663b1bcfe&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=a6204a2a-0ef2-42d4-b119-c51663b1bcfe"
+   }
+  ],
+  "end": "2026-03-31T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "a6204a2a-0ef2-42d4-b119-c51663b1bcfe",
+  "location": "Electronic Webinar via Zoom",
+  "name": "Finance Committee",
+  "start": "2026-03-31T18:00:00-07:00",
+  "type": "Finance Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=a6204a2a-0ef2-42d4-b119-c51663b1bcfe&Agenda=Agenda&lang=English"
+ },
+ "aaeb040d-10eb-4925-9bf4-c140eb3c2922": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27947"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27946"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=aaeb040d-10eb-4925-9bf4-c140eb3c2922&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-05-20T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "aaeb040d-10eb-4925-9bf4-c140eb3c2922",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Transportation Committee",
+  "start": "2026-05-20T19:00:00-07:00",
+  "type": "Transportation Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=aaeb040d-10eb-4925-9bf4-c140eb3c2922&Agenda=Agenda&lang=English"
+ },
+ "ab964f64-febf-465f-81fb-9fc521be78dc": {
+  "documents": [],
+  "end": "2026-10-20T20:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "ab964f64-febf-465f-81fb-9fc521be78dc",
+  "location": "Electronic Webinar via Zoom",
+  "name": "Council Standing Committee",
+  "start": "2026-10-20T17:00:00-07:00",
+  "type": "Council Standing Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/"
+ },
+ "ac01245d-c0dc-477c-ad4e-98ff5604d691": {
+  "documents": [
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28585"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=ac01245d-c0dc-477c-ad4e-98ff5604d691&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-09-22T17:30:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "ac01245d-c0dc-477c-ad4e-98ff5604d691",
+  "location": "Electronic Meeting via Zoom",
+  "name": "Special Council (to Close)",
+  "start": "2026-09-22T16:30:00-07:00",
+  "type": "Special Council (to Close)",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=ac01245d-c0dc-477c-ad4e-98ff5604d691&Agenda=Agenda&lang=English"
+ },
  "acb4769f-34ff-4b83-92d9-88a932167254": {
   "documents": [],
   "end": "2026-10-26T21:00:00-07:00",
+  "has_agenda": false,
   "has_video": false,
   "id": "acb4769f-34ff-4b83-92d9-88a932167254",
   "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
@@ -461,6 +3457,72 @@
   "start": "2026-10-26T19:00:00-07:00",
   "type": "Climate Action Committee",
   "url": "https://pub-portmoody.escribemeetings.com/"
+ },
+ "afda4c7d-49c6-400e-bfaf-e2916bc58738": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28017"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28016"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=afda4c7d-49c6-400e-bfaf-e2916bc58738&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=afda4c7d-49c6-400e-bfaf-e2916bc58738"
+   }
+  ],
+  "end": "2026-05-26T22:00:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "afda4c7d-49c6-400e-bfaf-e2916bc58738",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "name": "Regular Council",
+  "start": "2026-05-26T19:00:00-07:00",
+  "type": "Regular Council",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=afda4c7d-49c6-400e-bfaf-e2916bc58738&Agenda=Agenda&lang=English"
+ },
+ "b02a145d-53d8-41ab-bc5d-e106a000ebcc": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=26941"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=26940"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=b02a145d-53d8-41ab-bc5d-e106a000ebcc&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=b02a145d-53d8-41ab-bc5d-e106a000ebcc"
+   }
+  ],
+  "end": "2026-01-20T21:00:00-08:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "b02a145d-53d8-41ab-bc5d-e106a000ebcc",
+  "location": "Electronic Webinar via Zoom",
+  "name": "Council Standing Committee",
+  "start": "2026-01-20T17:00:00-08:00",
+  "type": "Council Standing Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=b02a145d-53d8-41ab-bc5d-e106a000ebcc&Agenda=Agenda&lang=English"
  },
  "b0e24f87-db7e-4dbe-b53b-578efba0d4ae": {
   "documents": [
@@ -476,6 +3538,7 @@
    }
   ],
   "end": "2026-11-10T18:00:00-07:00",
+  "has_agenda": true,
   "has_video": false,
   "id": "b0e24f87-db7e-4dbe-b53b-578efba0d4ae",
   "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
@@ -483,6 +3546,314 @@
   "start": "2026-11-10T16:00:00-07:00",
   "type": "Special Council (to Close)",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=b0e24f87-db7e-4dbe-b53b-578efba0d4ae&Agenda=Agenda&lang=English"
+ },
+ "b1ad68b6-2f47-4f40-b582-a1b54c19d8d5": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28630"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28629"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=b1ad68b6-2f47-4f40-b582-a1b54c19d8d5&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-09-24T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "b1ad68b6-2f47-4f40-b582-a1b54c19d8d5",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Transportation Committee",
+  "start": "2026-09-24T19:00:00-07:00",
+  "type": "Transportation Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=b1ad68b6-2f47-4f40-b582-a1b54c19d8d5&Agenda=Agenda&lang=English"
+ },
+ "b2051ed1-64e3-4941-875e-619741c1ee09": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27707"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27706"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=b2051ed1-64e3-4941-875e-619741c1ee09&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=b2051ed1-64e3-4941-875e-619741c1ee09"
+   }
+  ],
+  "end": "2026-04-28T22:00:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "b2051ed1-64e3-4941-875e-619741c1ee09",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "name": "Regular Council",
+  "start": "2026-04-28T19:00:00-07:00",
+  "type": "Regular Council",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=b2051ed1-64e3-4941-875e-619741c1ee09&Agenda=Agenda&lang=English"
+ },
+ "b47435cc-84f7-41d3-b760-270bf3c6d67e": {
+  "documents": [
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28260"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=b47435cc-84f7-41d3-b760-270bf3c6d67e&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-06-25T17:30:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "b47435cc-84f7-41d3-b760-270bf3c6d67e",
+  "location": "Zoom/Parkview Room, 2nd Floor, City Hall,100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Special Council (to Close)",
+  "start": "2026-06-25T16:30:00-07:00",
+  "type": "Special Council (to Close)",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=b47435cc-84f7-41d3-b760-270bf3c6d67e&Agenda=Agenda&lang=English"
+ },
+ "b504ea99-1cd8-4b52-98f9-ad358487610d": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28708"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28703"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=b504ea99-1cd8-4b52-98f9-ad358487610d&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-10-14T19:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "b504ea99-1cd8-4b52-98f9-ad358487610d",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Youth Focus Committee",
+  "start": "2026-10-14T17:00:00-07:00",
+  "type": "Youth Focus Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=b504ea99-1cd8-4b52-98f9-ad358487610d&Agenda=Agenda&lang=English"
+ },
+ "b5a6f8fa-846b-432c-a3c6-b1611e3b8963": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28426"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28400"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=b5a6f8fa-846b-432c-a3c6-b1611e3b8963&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=b5a6f8fa-846b-432c-a3c6-b1611e3b8963"
+   }
+  ],
+  "end": "2026-07-21T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "b5a6f8fa-846b-432c-a3c6-b1611e3b8963",
+  "location": "Electronic Webinar via Zoom",
+  "name": "Strategic Priorities Committee",
+  "start": "2026-07-21T17:00:00-07:00",
+  "type": "Strategic Priorities Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=b5a6f8fa-846b-432c-a3c6-b1611e3b8963&Agenda=Agenda&lang=English"
+ },
+ "b5da4e7e-7b34-437a-9e35-816a30d92901": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27043"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27042"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=b5da4e7e-7b34-437a-9e35-816a30d92901&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-01-30T16:30:00-08:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "b5da4e7e-7b34-437a-9e35-816a30d92901",
+  "location": "Zoom/Parkview Room, 2nd Floor, City Hall,100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Special Council (to Close)",
+  "start": "2026-01-30T15:30:00-08:00",
+  "type": "Special Council (to Close)",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=b5da4e7e-7b34-437a-9e35-816a30d92901&Agenda=Agenda&lang=English"
+ },
+ "b6526d3b-b8b0-45c5-aef2-8e9f6fe65adc": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=26911"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=26910"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=b6526d3b-b8b0-45c5-aef2-8e9f6fe65adc&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-01-12T21:00:00-08:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "b6526d3b-b8b0-45c5-aef2-8e9f6fe65adc",
+  "location": "Parkview Room, 2nd Floor, 100 Newport Drive, Port Moody",
+  "name": "Inclusion, Diversity, Equity, and Accessibility Committee",
+  "start": "2026-01-12T19:00:00-08:00",
+  "type": "Inclusion, Diversity, Equity, and Accessibility Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=b6526d3b-b8b0-45c5-aef2-8e9f6fe65adc&Agenda=Agenda&lang=English"
+ },
+ "b98d5ba8-2edc-4c8a-9165-5bc00ecf9925": {
+  "documents": [
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27389"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=b98d5ba8-2edc-4c8a-9165-5bc00ecf9925&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-03-10T18:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "b98d5ba8-2edc-4c8a-9165-5bc00ecf9925",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Special Council (to Close)",
+  "start": "2026-03-10T16:00:00-07:00",
+  "type": "Special Council (to Close)",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=b98d5ba8-2edc-4c8a-9165-5bc00ecf9925&Agenda=Agenda&lang=English"
+ },
+ "bd3e9ea8-2b3d-4f10-b122-c7cba7efcc62": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28314"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28309"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=bd3e9ea8-2b3d-4f10-b122-c7cba7efcc62&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-07-15T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "bd3e9ea8-2b3d-4f10-b122-c7cba7efcc62",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Transportation Committee",
+  "start": "2026-07-15T19:00:00-07:00",
+  "type": "Transportation Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=bd3e9ea8-2b3d-4f10-b122-c7cba7efcc62&Agenda=Agenda&lang=English"
+ },
+ "be183bd1-42dd-433a-97c5-72ca338e746a": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=26894"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=26893"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=be183bd1-42dd-433a-97c5-72ca338e746a&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-01-14T21:00:00-08:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "be183bd1-42dd-433a-97c5-72ca338e746a",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Parks and Environment Committee",
+  "start": "2026-01-14T19:00:00-08:00",
+  "type": "Parks and Environment Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=be183bd1-42dd-433a-97c5-72ca338e746a&Agenda=Agenda&lang=English"
+ },
+ "bf1c9bd8-29c0-4bf1-8c48-61eac653a4d1": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27395"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27390"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=bf1c9bd8-29c0-4bf1-8c48-61eac653a4d1&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-03-12T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "bf1c9bd8-29c0-4bf1-8c48-61eac653a4d1",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Transportation Committee",
+  "start": "2026-03-12T19:00:00-07:00",
+  "type": "Transportation Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=bf1c9bd8-29c0-4bf1-8c48-61eac653a4d1&Agenda=Agenda&lang=English"
  },
  "c3086002-3ee1-4be1-ad12-0011f9f46b15": {
   "documents": [
@@ -508,6 +3879,7 @@
    }
   ],
   "end": "2026-11-03T20:00:00-07:00",
+  "has_agenda": true,
   "has_video": true,
   "id": "c3086002-3ee1-4be1-ad12-0011f9f46b15",
   "location": "Council Chambers, 100 Newport Drive, Port Moody",
@@ -515,6 +3887,186 @@
   "start": "2026-11-03T19:00:00-07:00",
   "type": "Special Council",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=c3086002-3ee1-4be1-ad12-0011f9f46b15&Agenda=Agenda&lang=English"
+ },
+ "c4f41da9-c34b-4a9f-bf09-0bfb866131eb": {
+  "documents": [
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27998"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=c4f41da9-c34b-4a9f-bf09-0bfb866131eb&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-05-26T18:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "c4f41da9-c34b-4a9f-bf09-0bfb866131eb",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Special Council (to Close)",
+  "start": "2026-05-26T16:00:00-07:00",
+  "type": "Special Council (to Close)",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=c4f41da9-c34b-4a9f-bf09-0bfb866131eb&Agenda=Agenda&lang=English"
+ },
+ "c50096e7-0f04-4dcf-8efe-b20dd49740f4": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27986"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27960"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=c50096e7-0f04-4dcf-8efe-b20dd49740f4&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=c50096e7-0f04-4dcf-8efe-b20dd49740f4"
+   }
+  ],
+  "end": "2026-05-19T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "c50096e7-0f04-4dcf-8efe-b20dd49740f4",
+  "location": "Electronic Webinar via Zoom",
+  "name": "Finance Committee",
+  "start": "2026-05-19T17:00:00-07:00",
+  "type": "Finance Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=c50096e7-0f04-4dcf-8efe-b20dd49740f4&Agenda=Agenda&lang=English"
+ },
+ "c5649953-e892-4ec9-a703-c5484bcc9575": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27502"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27501"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=c5649953-e892-4ec9-a703-c5484bcc9575&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-04-09T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "c5649953-e892-4ec9-a703-c5484bcc9575",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Arts, Culture, and Heritage Committee",
+  "start": "2026-04-09T19:00:00-07:00",
+  "type": "Arts, Culture, and Heritage Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=c5649953-e892-4ec9-a703-c5484bcc9575&Agenda=Agenda&lang=English"
+ },
+ "c5d0fcca-0da7-435f-8c39-3d083ad3c073": {
+  "documents": [
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=26825"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=c5d0fcca-0da7-435f-8c39-3d083ad3c073&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-01-07T21:00:00-08:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "c5d0fcca-0da7-435f-8c39-3d083ad3c073",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Economic Development and Tourism Committee",
+  "start": "2026-01-07T19:00:00-08:00",
+  "type": "Economic Development and Tourism Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=c5d0fcca-0da7-435f-8c39-3d083ad3c073&Agenda=Agenda&lang=English"
+ },
+ "c609d407-d383-4e64-8e43-1bbaf75998dd": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27649"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=c609d407-d383-4e64-8e43-1bbaf75998dd&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=c609d407-d383-4e64-8e43-1bbaf75998dd"
+   }
+  ],
+  "end": "2026-04-21T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "c609d407-d383-4e64-8e43-1bbaf75998dd",
+  "location": "Electronic Webinar via Zoom",
+  "name": "Strategic Priorities Committee",
+  "start": "2026-04-21T17:00:00-07:00",
+  "type": "Strategic Priorities Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=c609d407-d383-4e64-8e43-1bbaf75998dd&Agenda=Agenda&lang=English"
+ },
+ "c69e7771-568c-460d-ade5-71e992035436": {
+  "documents": [],
+  "end": "2026-03-12T21:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "c69e7771-568c-460d-ade5-71e992035436",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Arts, Culture, and Heritage Committee",
+  "start": "2026-03-12T19:00:00-07:00",
+  "type": "Arts, Culture, and Heritage Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/"
+ },
+ "c90836c2-2486-4516-bd21-8930499d9289": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28610"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28609"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=c90836c2-2486-4516-bd21-8930499d9289&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=c90836c2-2486-4516-bd21-8930499d9289"
+   }
+  ],
+  "end": "2026-09-22T22:00:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "c90836c2-2486-4516-bd21-8930499d9289",
+  "location": "Electronic Webinar via Zoom",
+  "name": "City Initiatives and Planning Committee",
+  "start": "2026-09-22T17:00:00-07:00",
+  "type": "City Initiatives and Planning Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=c90836c2-2486-4516-bd21-8930499d9289&Agenda=Agenda&lang=English"
  },
  "c965f6ba-4958-4d64-91a7-79c496b5974d": {
   "documents": [
@@ -530,6 +4082,7 @@
    }
   ],
   "end": "2026-11-24T18:00:00-07:00",
+  "has_agenda": true,
   "has_video": false,
   "id": "c965f6ba-4958-4d64-91a7-79c496b5974d",
   "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
@@ -537,6 +4090,114 @@
   "start": "2026-11-24T16:00:00-07:00",
   "type": "Special Council (to Close)",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=c965f6ba-4958-4d64-91a7-79c496b5974d&Agenda=Agenda&lang=English"
+ },
+ "c96b6d84-c874-4bc1-9f71-54ad88f686b3": {
+  "documents": [],
+  "end": "2026-02-11T19:00:00-08:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "c96b6d84-c874-4bc1-9f71-54ad88f686b3",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Youth Focus Committee",
+  "start": "2026-02-11T17:00:00-08:00",
+  "type": "Youth Focus Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/"
+ },
+ "cc3fa2d8-9f83-4d44-abc9-7650a447b133": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27167"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27158"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=cc3fa2d8-9f83-4d44-abc9-7650a447b133&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-02-12T21:00:00-08:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "cc3fa2d8-9f83-4d44-abc9-7650a447b133",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Arts, Culture, and Heritage Committee",
+  "start": "2026-02-12T19:00:00-08:00",
+  "type": "Arts, Culture, and Heritage Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=cc3fa2d8-9f83-4d44-abc9-7650a447b133&Agenda=Agenda&lang=English"
+ },
+ "cc562987-a89d-464c-b2e7-cb00e837ef07": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27058"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27056"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=cc562987-a89d-464c-b2e7-cb00e837ef07&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=cc562987-a89d-464c-b2e7-cb00e837ef07"
+   }
+  ],
+  "end": "2026-02-03T22:00:00-08:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "cc562987-a89d-464c-b2e7-cb00e837ef07",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "name": "Public Hearing",
+  "start": "2026-02-03T19:00:00-08:00",
+  "type": "Public Hearing",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=cc562987-a89d-464c-b2e7-cb00e837ef07&Agenda=Agenda&lang=English"
+ },
+ "d0f8483b-9688-4be1-ba50-594acf02cf75": {
+  "documents": [
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28702"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=d0f8483b-9688-4be1-ba50-594acf02cf75&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-10-07T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "d0f8483b-9688-4be1-ba50-594acf02cf75",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Economic Development and Tourism Committee",
+  "start": "2026-10-07T19:00:00-07:00",
+  "type": "Economic Development and Tourism Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=d0f8483b-9688-4be1-ba50-594acf02cf75&Agenda=Agenda&lang=English"
+ },
+ "d146d365-3da1-4208-90e8-63ed47049255": {
+  "documents": [],
+  "end": "2026-03-11T19:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "d146d365-3da1-4208-90e8-63ed47049255",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Youth Focus Committee",
+  "start": "2026-03-11T17:00:00-07:00",
+  "type": "Youth Focus Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/"
  },
  "d1ace700-b819-4acf-a194-089d89dd2169": {
   "documents": [
@@ -557,6 +4218,7 @@
    }
   ],
   "end": "2026-12-08T21:00:00-07:00",
+  "has_agenda": true,
   "has_video": false,
   "id": "d1ace700-b819-4acf-a194-089d89dd2169",
   "location": "Council Chambers, 100 Newport Drive, Port Moody",
@@ -579,6 +4241,7 @@
    }
   ],
   "end": "2026-11-06T16:00:00-07:00",
+  "has_agenda": true,
   "has_video": false,
   "id": "d2a4d9e9-5866-4740-86f9-5481c8fe570f",
   "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
@@ -586,6 +4249,67 @@
   "start": "2026-11-06T09:00:00-07:00",
   "type": "Special Council (to Close)",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=d2a4d9e9-5866-4740-86f9-5481c8fe570f&Agenda=Agenda&lang=English"
+ },
+ "d399a3ba-63b0-459d-b203-8c75f388a283": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28380"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28370"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=d399a3ba-63b0-459d-b203-8c75f388a283&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-07-16T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "d399a3ba-63b0-459d-b203-8c75f388a283",
+  "location": "Parkview Room, 2nd Floor, 100 Newport Drive, Port Moody",
+  "name": "Economic Development and Tourism Committee",
+  "start": "2026-07-16T19:00:00-07:00",
+  "type": "Economic Development and Tourism Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=d399a3ba-63b0-459d-b203-8c75f388a283&Agenda=Agenda&lang=English"
+ },
+ "d427c840-f95e-45fd-adfc-a07ba3edfe69": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28754"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28753"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=d427c840-f95e-45fd-adfc-a07ba3edfe69&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=d427c840-f95e-45fd-adfc-a07ba3edfe69"
+   }
+  ],
+  "end": "2026-10-13T22:00:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "d427c840-f95e-45fd-adfc-a07ba3edfe69",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "name": "Regular Council",
+  "start": "2026-10-13T19:00:00-07:00",
+  "type": "Regular Council",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=d427c840-f95e-45fd-adfc-a07ba3edfe69&Agenda=Agenda&lang=English"
  },
  "d5129673-2e82-4b66-9d7a-32d492697d3a": {
   "documents": [
@@ -606,6 +4330,7 @@
    }
   ],
   "end": "2026-11-17T20:00:00-07:00",
+  "has_agenda": true,
   "has_video": true,
   "id": "d5129673-2e82-4b66-9d7a-32d492697d3a",
   "location": "Electronic Webinar via Zoom",
@@ -613,6 +4338,108 @@
   "start": "2026-11-17T17:00:00-07:00",
   "type": "Finance Committee",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=d5129673-2e82-4b66-9d7a-32d492697d3a&Agenda=Agenda&lang=English"
+ },
+ "d536c5cf-77ac-4677-8bf7-361e615691c5": {
+  "documents": [
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28075"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=d536c5cf-77ac-4677-8bf7-361e615691c5&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-06-11T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "d536c5cf-77ac-4677-8bf7-361e615691c5",
+  "location": "Parkview Room, 2nd Floor, 100 Newport Drive, Port Moody",
+  "name": "Arts, Culture, and Heritage Committee",
+  "start": "2026-06-11T19:00:00-07:00",
+  "type": "Arts, Culture, and Heritage Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=d536c5cf-77ac-4677-8bf7-361e615691c5&Agenda=Agenda&lang=English"
+ },
+ "d85a59d9-14a9-47ec-864c-dcbae6dddd60": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28581"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28580"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=d85a59d9-14a9-47ec-864c-dcbae6dddd60&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-09-23T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "d85a59d9-14a9-47ec-864c-dcbae6dddd60",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Inclusion, Diversity, Equity, and Accessibility Committee",
+  "start": "2026-09-23T19:00:00-07:00",
+  "type": "Inclusion, Diversity, Equity, and Accessibility Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=d85a59d9-14a9-47ec-864c-dcbae6dddd60&Agenda=Agenda&lang=English"
+ },
+ "d929576a-c842-4ff1-a50f-d32490abb375": {
+  "documents": [
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27157"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=d929576a-c842-4ff1-a50f-d32490abb375&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-02-10T18:00:00-08:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "d929576a-c842-4ff1-a50f-d32490abb375",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Special Council (to Close)",
+  "start": "2026-02-10T16:00:00-08:00",
+  "type": "Special Council (to Close)",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=d929576a-c842-4ff1-a50f-d32490abb375&Agenda=Agenda&lang=English"
+ },
+ "d98ce0eb-9f8e-455c-80bc-0c910daf242b": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27245"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27238"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=d98ce0eb-9f8e-455c-80bc-0c910daf242b&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-02-23T21:00:00-08:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "d98ce0eb-9f8e-455c-80bc-0c910daf242b",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Climate Action Committee",
+  "start": "2026-02-23T19:00:00-08:00",
+  "type": "Climate Action Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=d98ce0eb-9f8e-455c-80bc-0c910daf242b&Agenda=Agenda&lang=English"
  },
  "dcec52ea-e35c-4fce-9559-8bb3db899f56": {
   "documents": [
@@ -638,6 +4465,7 @@
    }
   ],
   "end": "2026-12-01T20:30:00-07:00",
+  "has_agenda": true,
   "has_video": true,
   "id": "dcec52ea-e35c-4fce-9559-8bb3db899f56",
   "location": "Electronic Webinar via Zoom",
@@ -645,6 +4473,39 @@
   "start": "2026-12-01T17:30:00-07:00",
   "type": "Council Standing Committee",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=dcec52ea-e35c-4fce-9559-8bb3db899f56&Agenda=Agenda&lang=English"
+ },
+ "de29fbec-51ec-4dcb-8ece-032217f0c523": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27467"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27452"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=de29fbec-51ec-4dcb-8ece-032217f0c523&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=de29fbec-51ec-4dcb-8ece-032217f0c523"
+   }
+  ],
+  "end": "2026-03-31T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "de29fbec-51ec-4dcb-8ece-032217f0c523",
+  "location": "Electronic Webinar via Zoom",
+  "name": "Strategic Priorities Committee",
+  "start": "2026-03-31T17:00:00-07:00",
+  "type": "Strategic Priorities Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=de29fbec-51ec-4dcb-8ece-032217f0c523&Agenda=Agenda&lang=English"
  },
  "dec250c5-3908-43f3-985d-d6753ac34870": {
   "documents": [
@@ -670,6 +4531,7 @@
    }
   ],
   "end": "2026-11-17T20:00:00-07:00",
+  "has_agenda": true,
   "has_video": true,
   "id": "dec250c5-3908-43f3-985d-d6753ac34870",
   "location": "Electronic Webinar via Zoom",
@@ -677,6 +4539,268 @@
   "start": "2026-11-17T17:00:00-07:00",
   "type": "Governance and Legislation Committee",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=dec250c5-3908-43f3-985d-d6753ac34870&Agenda=Agenda&lang=English"
+ },
+ "e00f4c6d-226a-42df-b086-ed6763fc0891": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28053"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28052"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=e00f4c6d-226a-42df-b086-ed6763fc0891&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-06-10T19:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "e00f4c6d-226a-42df-b086-ed6763fc0891",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Youth Focus Committee",
+  "start": "2026-06-10T17:00:00-07:00",
+  "type": "Youth Focus Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=e00f4c6d-226a-42df-b086-ed6763fc0891&Agenda=Agenda&lang=English"
+ },
+ "e094da4c-a51b-404d-bf1b-6d76e66c75ba": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27465"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27464"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=e094da4c-a51b-404d-bf1b-6d76e66c75ba&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-03-31T17:30:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "e094da4c-a51b-404d-bf1b-6d76e66c75ba",
+  "location": "Zoom/Brovold Room, 3rd Floor, City Hall,100 Newport Drive, Port Moody",
+  "name": "Special Council (to Close)",
+  "start": "2026-03-31T16:30:00-07:00",
+  "type": "Special Council (to Close)",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=e094da4c-a51b-404d-bf1b-6d76e66c75ba&Agenda=Agenda&lang=English"
+ },
+ "e1baf36c-f7cb-4f5a-b34e-19fc3b484261": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27023"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27022"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=e1baf36c-f7cb-4f5a-b34e-19fc3b484261&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=e1baf36c-f7cb-4f5a-b34e-19fc3b484261"
+   }
+  ],
+  "end": "2026-01-27T22:00:00-08:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "e1baf36c-f7cb-4f5a-b34e-19fc3b484261",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "name": "Regular Council",
+  "start": "2026-01-27T19:00:00-08:00",
+  "type": "Regular Council",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=e1baf36c-f7cb-4f5a-b34e-19fc3b484261&Agenda=Agenda&lang=English"
+ },
+ "e346b8f1-7977-4f4c-a025-1e9e2e6ea962": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27661"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27660"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=e346b8f1-7977-4f4c-a025-1e9e2e6ea962&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-04-27T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "e346b8f1-7977-4f4c-a025-1e9e2e6ea962",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Climate Action Committee",
+  "start": "2026-04-27T19:00:00-07:00",
+  "type": "Climate Action Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=e346b8f1-7977-4f4c-a025-1e9e2e6ea962&Agenda=Agenda&lang=English"
+ },
+ "e3aa8090-54a7-4997-b134-1e182a66ccd5": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27182"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27181"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=e3aa8090-54a7-4997-b134-1e182a66ccd5&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=e3aa8090-54a7-4997-b134-1e182a66ccd5"
+   }
+  ],
+  "end": "2026-02-17T21:00:00-08:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "e3aa8090-54a7-4997-b134-1e182a66ccd5",
+  "location": "Electronic Webinar via Zoom",
+  "name": "Council Standing Committee",
+  "start": "2026-02-17T17:00:00-08:00",
+  "type": "Council Standing Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=e3aa8090-54a7-4997-b134-1e182a66ccd5&Agenda=Agenda&lang=English"
+ },
+ "e417ad77-b56a-48de-ab4b-46c52c7acdd9": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28515"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=e417ad77-b56a-48de-ab4b-46c52c7acdd9&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=e417ad77-b56a-48de-ab4b-46c52c7acdd9"
+   }
+  ],
+  "end": "2026-07-28T22:00:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "e417ad77-b56a-48de-ab4b-46c52c7acdd9",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "name": "Regular Council",
+  "start": "2026-07-28T19:00:00-07:00",
+  "type": "Regular Council",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=e417ad77-b56a-48de-ab4b-46c52c7acdd9&Agenda=Agenda&lang=English"
+ },
+ "e46f38be-9cad-4a0a-a8c0-be7e45aeb282": {
+  "documents": [
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28104"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=e46f38be-9cad-4a0a-a8c0-be7e45aeb282&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-06-09T18:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "e46f38be-9cad-4a0a-a8c0-be7e45aeb282",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Special Council (to Close)",
+  "start": "2026-06-09T16:00:00-07:00",
+  "type": "Special Council (to Close)",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=e46f38be-9cad-4a0a-a8c0-be7e45aeb282&Agenda=Agenda&lang=English"
+ },
+ "e5f5d15d-7fc4-4b16-aef3-e689f319da9b": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27333"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27332"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=e5f5d15d-7fc4-4b16-aef3-e689f319da9b&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-03-05T21:00:00-08:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "e5f5d15d-7fc4-4b16-aef3-e689f319da9b",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Seniors Focus Committee",
+  "start": "2026-03-05T19:00:00-08:00",
+  "type": "Seniors Focus Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=e5f5d15d-7fc4-4b16-aef3-e689f319da9b&Agenda=Agenda&lang=English"
+ },
+ "ec950da5-2425-4c73-858a-df1acf434c0f": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28100"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28099"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=ec950da5-2425-4c73-858a-df1acf434c0f&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=ec950da5-2425-4c73-858a-df1acf434c0f"
+   }
+  ],
+  "end": "2026-06-09T22:00:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "ec950da5-2425-4c73-858a-df1acf434c0f",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "name": "Regular Council",
+  "start": "2026-06-09T19:00:00-07:00",
+  "type": "Regular Council",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=ec950da5-2425-4c73-858a-df1acf434c0f&Agenda=Agenda&lang=English"
  },
  "ee11e474-f0ba-4006-9364-5b5a63491b45": {
   "documents": [
@@ -702,6 +4826,7 @@
    }
   ],
   "end": "2026-11-17T20:00:00-07:00",
+  "has_agenda": true,
   "has_video": true,
   "id": "ee11e474-f0ba-4006-9364-5b5a63491b45",
   "location": "Electronic Webinar via Zoom",
@@ -709,5 +4834,252 @@
   "start": "2026-11-17T17:00:00-07:00",
   "type": "City Initiatives and Planning Committee",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=ee11e474-f0ba-4006-9364-5b5a63491b45&Agenda=Agenda&lang=English"
+ },
+ "ee2f5dca-9c5f-4381-a5cf-ab28a0e87e37": {
+  "documents": [],
+  "end": "2026-10-07T20:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "ee2f5dca-9c5f-4381-a5cf-ab28a0e87e37",
+  "location": "Parkview Room, 2nd Floor, 100 Newport Drive, Port Moody",
+  "name": "Closed Economic Development and Tourism Committee",
+  "start": "2026-10-07T19:00:00-07:00",
+  "type": "Closed Economic Development and Tourism Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/"
+ },
+ "f0846ec6-7922-4098-942b-97a2afde7f23": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27216"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27215"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=f0846ec6-7922-4098-942b-97a2afde7f23&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=f0846ec6-7922-4098-942b-97a2afde7f23"
+   }
+  ],
+  "end": "2026-02-17T21:00:00-08:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "f0846ec6-7922-4098-942b-97a2afde7f23",
+  "location": "Electronic Webinar via Zoom",
+  "name": "Finance Committee",
+  "start": "2026-02-17T17:00:00-08:00",
+  "type": "Finance Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=f0846ec6-7922-4098-942b-97a2afde7f23&Agenda=Agenda&lang=English"
+ },
+ "f119a234-d740-4f77-b01c-cb657e85d029": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28660"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28659"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=f119a234-d740-4f77-b01c-cb657e85d029&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=f119a234-d740-4f77-b01c-cb657e85d029"
+   }
+  ],
+  "end": "2026-09-29T22:00:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "f119a234-d740-4f77-b01c-cb657e85d029",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "name": "Regular Council",
+  "start": "2026-09-29T19:00:00-07:00",
+  "type": "Regular Council",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=f119a234-d740-4f77-b01c-cb657e85d029&Agenda=Agenda&lang=English"
+ },
+ "f57dfe27-36b2-4475-bf59-75895dc45a89": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27994"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27993"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=f57dfe27-36b2-4475-bf59-75895dc45a89&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-05-25T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "f57dfe27-36b2-4475-bf59-75895dc45a89",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Climate Action Committee",
+  "start": "2026-05-25T19:00:00-07:00",
+  "type": "Climate Action Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=f57dfe27-36b2-4475-bf59-75895dc45a89&Agenda=Agenda&lang=English"
+ },
+ "f8936d96-dccc-4c0b-bc26-9cea1554c73e": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28293"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28288"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=f8936d96-dccc-4c0b-bc26-9cea1554c73e&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-07-09T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "f8936d96-dccc-4c0b-bc26-9cea1554c73e",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Arts, Culture, and Heritage Committee",
+  "start": "2026-07-09T19:00:00-07:00",
+  "type": "Arts, Culture, and Heritage Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=f8936d96-dccc-4c0b-bc26-9cea1554c73e&Agenda=Agenda&lang=English"
+ },
+ "f900d198-5fde-4d15-9937-7a360f27577c": {
+  "documents": [],
+  "end": "2026-03-09T21:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "f900d198-5fde-4d15-9937-7a360f27577c",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Inclusion, Diversity, Equity, and Accessibility Committee",
+  "start": "2026-03-09T19:00:00-07:00",
+  "type": "Inclusion, Diversity, Equity, and Accessibility Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/"
+ },
+ "fb37377d-b0f0-43ed-b33d-4b0e9fb252c5": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27409"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27408"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=fb37377d-b0f0-43ed-b33d-4b0e9fb252c5&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=fb37377d-b0f0-43ed-b33d-4b0e9fb252c5"
+   }
+  ],
+  "end": "2026-03-31T21:00:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "fb37377d-b0f0-43ed-b33d-4b0e9fb252c5",
+  "location": "Electronic Webinar via Zoom",
+  "name": "Council Standing Committee",
+  "start": "2026-03-31T17:00:00-07:00",
+  "type": "Council Standing Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=fb37377d-b0f0-43ed-b33d-4b0e9fb252c5&Agenda=Agenda&lang=English"
+ },
+ "fd407ccc-7fbf-4c4f-8727-ad7b2046c8ba": {
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28252"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=28251"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=fd407ccc-7fbf-4c4f-8727-ad7b2046c8ba&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=fd407ccc-7fbf-4c4f-8727-ad7b2046c8ba"
+   }
+  ],
+  "end": "2026-06-23T22:00:00-07:00",
+  "has_agenda": true,
+  "has_video": true,
+  "id": "fd407ccc-7fbf-4c4f-8727-ad7b2046c8ba",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "name": "Regular Council",
+  "start": "2026-06-23T19:00:00-07:00",
+  "type": "Regular Council",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=fd407ccc-7fbf-4c4f-8727-ad7b2046c8ba&Agenda=Agenda&lang=English"
+ },
+ "fead751b-995a-4f26-adca-63c1c1365cb1": {
+  "documents": [],
+  "end": "2026-05-13T19:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "fead751b-995a-4f26-adca-63c1c1365cb1",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Youth Focus Committee",
+  "start": "2026-05-13T17:00:00-07:00",
+  "type": "Youth Focus Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/"
+ },
+ "ff6b3901-e702-4c9b-baca-990bb8209c31": {
+  "documents": [
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=27569"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=ff6b3901-e702-4c9b-baca-990bb8209c31&Agenda=Agenda&lang=English"
+   }
+  ],
+  "end": "2026-04-14T18:00:00-07:00",
+  "has_agenda": true,
+  "has_video": false,
+  "id": "ff6b3901-e702-4c9b-baca-990bb8209c31",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Special Council (to Close)",
+  "start": "2026-04-14T16:00:00-07:00",
+  "type": "Special Council (to Close)",
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=ff6b3901-e702-4c9b-baca-990bb8209c31&Agenda=Agenda&lang=English"
  }
 }
