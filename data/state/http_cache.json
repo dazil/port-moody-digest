@@ -1,7 +1,7 @@
 {
  "https://globalnews.ca/bc/feed/": {
-  "etag": "W/\"6112fe14c0740674c03c689865d6d6c8\"",
-  "last_modified": "Sun, 06 Dec 2026 17:55:37 GMT"
+  "etag": "W/\"69ac7932f77532ad889364a9643f8366\"",
+  "last_modified": "Sun, 06 Dec 2026 18:23:24 GMT"
  },
  "https://mossomcreek.org/feed/": {
   "etag": "\"193b421f931db22075d8090b4eb91938\"",
@@ -27,15 +27,15 @@
   "last_modified": "Sun, 29 Nov 2026 21:25:21 GMT"
  },
  "https://vancouver.citynews.ca/?s=port+moody&feed=rss2": {
-  "etag": "\"fadacfa4a58196e77a1338d82ef27406\"",
-  "last_modified": "Sun, 06 Dec 2026 17:24:34 GMT"
+  "etag": "\"218f89e79760c3dba23b8e60a2336163\"",
+  "last_modified": "Sun, 06 Dec 2026 19:11:56 GMT"
  },
  "https://weather.gc.ca/rss/alerts/49.283_-122.829_e.xml": {
   "etag": "W/\"5e1-R/oD4U0bDH0JGmHn+oByGhAagec-gzip\"",
   "last_modified": "Fri, 04 Dec 2026 19:37:14 GMT"
  },
  "https://www.biv.com/rss": {
-  "last_modified": "Sun, 06 Dec 2026 18:16:57 GMT"
+  "last_modified": "Sun, 06 Dec 2026 19:17:01 GMT"
  },
  "https://www.burkemountainnaturalists.ca/feed/": {
   "etag": "\"1f4144bb1d6540a6e83b8756ed2d506e\"",
@@ -50,6 +50,6 @@
   "last_modified": "Wed, 02 Dec 2026 16:42:13 GMT"
  },
  "https://www.vancouverisawesome.com/rss/local-news": {
-  "last_modified": "Sun, 06 Dec 2026 18:15:34 GMT"
+  "last_modified": "Sun, 06 Dec 2026 19:15:29 GMT"
  }
 }
