@@ -1,7 +1,7 @@
 {
  "https://globalnews.ca/bc/feed/": {
-  "etag": "W/\"01f291f253699fc4f86d0297b99ae417\"",
-  "last_modified": "Tue, 08 Dec 2026 02:10:02 GMT"
+  "etag": "W/\"79562f560deef2fa558c4df223779535\"",
+  "last_modified": "Tue, 08 Dec 2026 03:00:40 GMT"
  },
  "https://mossomcreek.org/feed/": {
   "etag": "\"193b421f931db22075d8090b4eb91938\"",
@@ -20,36 +20,36 @@
   "last_modified": "Mon, 07 Dec 2026 15:58:22 GMT"
  },
  "https://thetyee.ca/rss2.xml": {
-  "etag": "\"7a5d-66213690dba9e-gzip\"",
-  "last_modified": "Mon, 07 Dec 2026 23:16:06 GMT"
+  "etag": "\"7a5d-662162fa30b91-gzip\"",
+  "last_modified": "Tue, 08 Dec 2026 02:34:48 GMT"
  },
  "https://tricitiespride.ca/feed/": {
   "last_modified": "Sun, 29 Nov 2026 21:25:21 GMT"
  },
  "https://vancouver.citynews.ca/?s=port+moody&feed=rss2": {
-  "etag": "\"0798bd0c9d6de199971777e48806e3cd\"",
-  "last_modified": "Tue, 08 Dec 2026 01:43:22 GMT"
+  "etag": "\"596293963d5b3720505fe48d767f2b3b\"",
+  "last_modified": "Tue, 08 Dec 2026 03:11:34 GMT"
  },
  "https://weather.gc.ca/rss/alerts/49.283_-122.829_e.xml": {
   "etag": "W/\"dfb-D5eeEIkU/dUJkhlkd+8yvqZ3KIA-gzip\"",
   "last_modified": "Fri, 04 Dec 2026 19:37:14 GMT"
  },
  "https://www.biv.com/rss": {
-  "last_modified": "Tue, 08 Dec 2026 02:15:51 GMT"
+  "last_modified": "Tue, 08 Dec 2026 03:16:03 GMT"
  },
  "https://www.burkemountainnaturalists.ca/feed/": {
   "etag": "\"1f4144bb1d6540a6e83b8756ed2d506e\"",
   "last_modified": "Tue, 01 Dec 2026 16:17:03 GMT"
  },
  "https://www.freshetnews.ca/?s=%22port+moody%22&feed=rss2": {
-  "etag": "W/\"7be8805f54f3e957c71c46da92151625\"",
-  "last_modified": "Mon, 07 Dec 2026 23:31:07 GMT"
+  "etag": "W/\"7de5508c4ab28ad4f081ca085d96d281\"",
+  "last_modified": "Tue, 08 Dec 2026 03:00:24 GMT"
  },
  "https://www.tricitieschamber.com/feed/": {
   "etag": "W/\"6ba3b5cea36df560bce4321de79dc20b\"",
   "last_modified": "Mon, 07 Dec 2026 18:53:09 GMT"
  },
  "https://www.vancouverisawesome.com/rss/local-news": {
-  "last_modified": "Tue, 08 Dec 2026 02:15:48 GMT"
+  "last_modified": "Tue, 08 Dec 2026 03:16:02 GMT"
  }
 }
