@@ -7,7 +7,7 @@
    "number": "1.",
    "recommendations": [],
    "title": "Call to Order",
-   "video_start": null
+   "video_start": 330
   },
   {
    "attachments": [],
@@ -16,7 +16,7 @@
    "number": "2.",
    "recommendations": [],
    "title": "Territorial Land Acknowledgement",
-   "video_start": null
+   "video_start": 339
   },
   {
    "attachments": [],
@@ -36,7 +36,7 @@
     "THAT the agenda of the Regular Council meeting of December 8, 2026, be adopted as circulated;\nAND THAT the on-table package dated December 8, 2026, be received and the materials contained therein added to their respective items accordingly."
    ],
    "title": "Agenda",
-   "video_start": null
+   "video_start": 360
   },
   {
    "attachments": [],
@@ -54,7 +54,7 @@
    "number": "4.1",
    "recommendations": [],
    "title": "Art at Council",
-   "video_start": null
+   "video_start": 376
   },
   {
    "attachments": [],
@@ -63,7 +63,7 @@
    "number": "4.2",
    "recommendations": [],
    "title": "2026 Staff Long Service and Retirements Recognition",
-   "video_start": null
+   "video_start": 1034
   },
   {
    "attachments": [],
@@ -72,7 +72,7 @@
    "number": "4.3",
    "recommendations": [],
    "title": "2026 Highlights",
-   "video_start": null
+   "video_start": 1514
   },
   {
    "attachments": [],
@@ -81,7 +81,7 @@
    "number": "5.",
    "recommendations": [],
    "title": "Public Input",
-   "video_start": null
+   "video_start": 2536
   },
   {
    "attachments": [],
@@ -101,7 +101,7 @@
     "THAT the recommendations contained in the following items on the December 8, 2026, Regular Council Consent Agenda be approved:\n7.1 – Adoption – City of Port Moody Council Procedure Bylaw, 2025, No. 3510, Amendment Bylaw No. 2, 2026, No. 3563;\n7.2 – 2026 Annual Report – Arts, Culture, and Heritage Committee;\n7.3 – 2026 Annual Report – Climate Action Committee;\n7.4 – 2026 Annual Report – Economic Development and Tourism Committee;\n7.5 – 2026 Annual Report – Inclusion, Diversity, Equity, and Accessibility (IDEA) Committee;\n7.6 – 2026 Annual Report – Parks and Environment Committee;\n7.7 – 2026 Annual Report – Seniors Focus Committee; and\n7.8 – 2026 Annual Report – Transportation Committee."
    ],
    "title": "Consent Agenda",
-   "video_start": null
+   "video_start": 2594
   },
   {
    "attachments": [
@@ -129,7 +129,7 @@
     "THAT City of Port Moody Council Procedure Bylaw, 2025, No. 3510, Amendment Bylaw No. 2, 2026, No. 3563 be now adopted as recommended in the memo dated December 8, 2026, from the Legislative Services Division regarding Adoption – City of Port Moody Council Procedure Bylaw, 2025,\nNo. 3510, Amendment Bylaw No. 2, 2026, No. 3563."
    ],
    "title": "Adoption – City of Port Moody Council Procedure Bylaw, 2025, No. 3510, Amendment Bylaw No. 2, 2026, No. 3563",
-   "video_start": null
+   "video_start": 2626
   },
   {
    "attachments": [
@@ -344,7 +344,7 @@
     "THAT the 2027 Acting Mayor Schedule be approved."
    ],
    "title": "2027 Acting Mayor Schedule",
-   "video_start": null
+   "video_start": 3078
   },
   {
    "attachments": [],
@@ -371,7 +371,7 @@
    "number": "13.1",
    "recommendations": [],
    "title": "Council Verbal Reports",
-   "video_start": null
+   "video_start": 3165
   },
   {
    "attachments": [],
@@ -380,7 +380,7 @@
    "number": "13.2",
    "recommendations": [],
    "title": "Staff Verbal Reports",
-   "video_start": null
+   "video_start": 4003
   },
   {
    "attachments": [],
@@ -398,7 +398,7 @@
    "number": "15.",
    "recommendations": [],
    "title": "Public Input",
-   "video_start": null
+   "video_start": 4010
   },
   {
    "attachments": [],
@@ -407,7 +407,7 @@
    "number": "16.",
    "recommendations": [],
    "title": "Adjournment",
-   "video_start": null
+   "video_start": 4118
   }
  ],
  "preview": {
@@ -573,5 +573,5 @@
   "overview_rejected_for": [],
   "prompt_version": "2"
  },
- "video_file": null
+ "video_file": "Council_2026-12-08-07-54.mp4"
 }

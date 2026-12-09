@@ -1051,5 +1051,88 @@
   ],
   "title": "Anime and Manga Club",
   "url": "https://portmoodylibrary.ca/events"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-18T19:30:00-07:00",
+  "id": "056c6fc667abda1f",
+  "source": "library-events",
+  "start": "2027-01-18T18:30:00-07:00",
+  "tags": [
+   "Adults",
+   "Seniors",
+   "Registration required"
+  ],
+  "title": "Evening Book Club",
+  "url": "https://portmoodylibrary.ca/events"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-19T11:00:00-07:00",
+  "id": "611c9c75042e9ec5",
+  "source": "library-events",
+  "start": "2027-01-19T10:30:00-07:00",
+  "tags": [
+   "Families",
+   "Drop-in"
+  ],
+  "title": "Storytime",
+  "url": "https://portmoodylibrary.ca/events"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-19T12:30:00-07:00",
+  "id": "b5dfa80371515fa3",
+  "source": "library-events",
+  "start": "2027-01-19T11:00:00-07:00",
+  "tags": [
+   "Adults",
+   "Seniors",
+   "Drop-in"
+  ],
+  "title": "English Practice Group: Beginners",
+  "url": "https://portmoodylibrary.ca/events"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-19T14:30:00-07:00",
+  "id": "2073287d5bf0c15a",
+  "source": "library-events",
+  "start": "2027-01-19T13:00:00-07:00",
+  "tags": [
+   "Adults",
+   "Seniors",
+   "Register for series",
+   "Register"
+  ],
+  "title": "English Learners' Book Club",
+  "url": "https://portmoodylibrary.ca/events"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-19T17:00:00-07:00",
+  "id": "3aa297318bac9e90",
+  "source": "library-events",
+  "start": "2027-01-19T16:00:00-07:00",
+  "tags": [
+   "Kids",
+   "Register for series"
+  ],
+  "title": "Book Buddies",
+  "url": "https://portmoodylibrary.ca/events"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-19T18:15:00-07:00",
+  "id": "4b652fb075aaf6ea",
+  "source": "library-events",
+  "start": "2027-01-19T17:15:00-07:00",
+  "tags": [
+   "Teens",
+   "Registration required",
+   "Register"
+  ],
+  "title": "Teen Writing Club",
+  "url": "https://portmoodylibrary.ca/events"
  }
 ]
