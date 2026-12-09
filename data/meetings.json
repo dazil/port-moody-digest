@@ -27,6 +27,18 @@
   "type": "Parks and Environment Committee",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=011476ce-b2af-45b9-88f5-513f5391d9c1&Agenda=Agenda&lang=English"
  },
+ "013bab9c-d52f-409d-846c-895836f7865d": {
+  "documents": [],
+  "end": "2027-02-16T20:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "013bab9c-d52f-409d-846c-895836f7865d",
+  "location": "Electronic Webinar via Zoom",
+  "name": "Finance Committee",
+  "start": "2027-02-16T17:00:00-07:00",
+  "type": "Finance Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/"
+ },
  "02040d9b-1e16-477f-ae10-3b5b2fd02faa": {
   "documents": [
    {
@@ -188,7 +200,7 @@
   "has_agenda": true,
   "has_video": true,
   "id": "0d27d945-e291-45b5-b203-976aa7239827",
-  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody, BC V3H 5C3",
   "name": "Public Hearing",
   "start": "2026-07-07T19:00:00-07:00",
   "type": "Public Hearing",
@@ -272,7 +284,7 @@
   "has_agenda": true,
   "has_video": true,
   "id": "10da9dc8-09ad-4942-9d05-702ac1f75bba",
-  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody, BC V3H 5C3",
   "name": "Regular Council",
   "start": "2026-02-24T19:00:00-08:00",
   "type": "Regular Council",
@@ -470,7 +482,7 @@
   "has_agenda": true,
   "has_video": true,
   "id": "1aa9caa5-fa1f-492a-ae90-8f37d3d0b2af",
-  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody, BC V3H 5C3",
   "name": "Regular Council",
   "start": "2026-01-13T19:00:00-08:00",
   "type": "Regular Council",
@@ -746,7 +758,7 @@
   "has_agenda": true,
   "has_video": true,
   "id": "23dda8f1-ffe4-4a5f-82b8-4e92f970f661",
-  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody, BC V3H 5C3",
   "name": "Special Council (with PH)",
   "start": "2026-02-03T19:00:00-08:00",
   "type": "Special Council (with PH)",
@@ -784,6 +796,18 @@
   "start": "2026-02-17T17:00:00-08:00",
   "type": "City Initiatives and Planning Committee",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=2443ee58-1d79-490c-a0a9-37d61b38392e&Agenda=Agenda&lang=English"
+ },
+ "24b88884-b94b-4610-b6b2-39f312c73b59": {
+  "documents": [],
+  "end": "2027-02-23T21:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "24b88884-b94b-4610-b6b2-39f312c73b59",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Regular Council",
+  "start": "2027-02-23T19:00:00-07:00",
+  "type": "Regular Council",
+  "url": "https://pub-portmoody.escribemeetings.com/"
  },
  "24d8825d-c96d-4117-bfde-7823d91c48a8": {
   "documents": [
@@ -953,7 +977,7 @@
   "has_agenda": true,
   "has_video": true,
   "id": "2e51490c-cca6-48d6-86e0-09ef323f843e",
-  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody, BC V3H 5C3",
   "name": "Regular Council",
   "start": "2025-12-09T19:00:00-08:00",
   "type": "Regular Council",
@@ -1149,7 +1173,7 @@
   "has_agenda": true,
   "has_video": true,
   "id": "35886f66-0ced-4a36-8561-37e1993d97bf",
-  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody, BC V3H 5C3",
   "name": "Regular Council",
   "start": "2026-03-10T19:00:00-07:00",
   "type": "Regular Council",
@@ -1182,7 +1206,7 @@
   "has_agenda": true,
   "has_video": true,
   "id": "371af2ff-6681-4f82-8275-29330a16e7c5",
-  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody, BC V3H 5C3",
   "name": "Regular Council",
   "start": "2026-11-10T19:00:00-07:00",
   "type": "Regular Council",
@@ -1238,6 +1262,18 @@
   "start": "2026-04-28T16:00:00-07:00",
   "type": "Special Council (to Close)",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=3870daa6-662d-4687-9eff-d3a52447fd74&Agenda=Agenda&lang=English"
+ },
+ "38924ae9-dfb9-4eca-bb2e-b9b014fd69e0": {
+  "documents": [],
+  "end": "2027-01-19T20:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "38924ae9-dfb9-4eca-bb2e-b9b014fd69e0",
+  "location": "Electronic Webinar via Zoom",
+  "name": "Council in Committee",
+  "start": "2027-01-19T17:00:00-07:00",
+  "type": "Council in Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/"
  },
  "3a72d1ce-1364-4413-be0d-9af52a9d92fa": {
   "documents": [
@@ -1334,6 +1370,18 @@
   "start": "2026-07-02T19:00:00-07:00",
   "type": "Seniors Focus Committee",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=3cd0e1f5-7947-4a4d-8b3a-e24915739e3a&Agenda=Agenda&lang=English"
+ },
+ "3d0df4c9-e406-4cdf-8857-49ba583809ad": {
+  "documents": [],
+  "end": "2027-01-19T20:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "3d0df4c9-e406-4cdf-8857-49ba583809ad",
+  "location": "Electronic Webinar via Zoom",
+  "name": "Finance Committee",
+  "start": "2027-01-19T17:00:00-07:00",
+  "type": "Finance Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/"
  },
  "4018f47a-c6ad-43c1-a371-cd0996efbcd3": {
   "documents": [
@@ -1657,7 +1705,7 @@
   "has_agenda": true,
   "has_video": true,
   "id": "49c5edc1-014c-41ef-9032-99b9d3d159cc",
-  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody, BC V3H 5C3",
   "name": "Regular Council",
   "start": "2026-11-24T19:00:00-07:00",
   "type": "Regular Council",
@@ -1923,6 +1971,18 @@
   "type": "Land Use Committee",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=5a715075-6751-4912-bce7-1de1c2a2ec9b&Agenda=Agenda&lang=English"
  },
+ "5d0d7978-0005-436b-a05b-c25728d305da": {
+  "documents": [],
+  "end": "2027-01-19T20:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "5d0d7978-0005-436b-a05b-c25728d305da",
+  "location": "Electronic Webinar via Zoom",
+  "name": "Council Standing Committee",
+  "start": "2027-01-19T17:00:00-07:00",
+  "type": "Council Standing Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/"
+ },
  "5ed45e3a-5860-4fdb-8e19-1672575e079a": {
   "documents": [
    {
@@ -1950,7 +2010,7 @@
   "has_agenda": true,
   "has_video": true,
   "id": "5ed45e3a-5860-4fdb-8e19-1672575e079a",
-  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody, BC V3H 5C3",
   "name": "Regular Council",
   "start": "2026-05-12T19:00:00-07:00",
   "type": "Regular Council",
@@ -2098,6 +2158,30 @@
   "type": "Strategic Priorities Committee",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=6b3ed6f5-45ec-4559-9fd1-63e2b40c00ef&Agenda=Agenda&lang=English"
  },
+ "6b4c180b-956d-4696-a70b-dc2d54f23829": {
+  "documents": [],
+  "end": "2027-01-19T18:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "6b4c180b-956d-4696-a70b-dc2d54f23829",
+  "location": "Zoom/Parkview Room, 2nd Floor, City Hall,100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Special Council (to Close)",
+  "start": "2027-01-19T16:00:00-07:00",
+  "type": "Special Council (to Close)",
+  "url": "https://pub-portmoody.escribemeetings.com/"
+ },
+ "6c84a95b-6cab-452a-8e3e-29faee2f7b66": {
+  "documents": [],
+  "end": "2027-02-16T20:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "6c84a95b-6cab-452a-8e3e-29faee2f7b66",
+  "location": "Electronic Webinar via Zoom",
+  "name": "Council in Committee",
+  "start": "2027-02-16T17:00:00-07:00",
+  "type": "Council in Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/"
+ },
  "6e8d5c90-b6f9-43d6-8310-63e89ea5b546": {
   "documents": [],
   "end": "2026-10-15T18:00:00-07:00",
@@ -2108,6 +2192,18 @@
   "name": "Board of Variance",
   "start": "2026-10-15T16:00:00-07:00",
   "type": "Board of Variance",
+  "url": "https://pub-portmoody.escribemeetings.com/"
+ },
+ "6fd59317-bce2-4622-ac0e-d786fb6b2a4b": {
+  "documents": [],
+  "end": "2027-01-12T21:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "6fd59317-bce2-4622-ac0e-d786fb6b2a4b",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Regular Council",
+  "start": "2027-01-12T19:00:00-07:00",
+  "type": "Regular Council",
   "url": "https://pub-portmoody.escribemeetings.com/"
  },
  "70a8d242-5e93-455f-bdb5-e8c2be2dfdac": {
@@ -2394,7 +2490,7 @@
   "has_agenda": true,
   "has_video": true,
   "id": "7f281083-4cb0-42cc-b8a6-3b69cb2f7da3",
-  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody, BC V3H 5C3",
   "name": "Regular Council",
   "start": "2026-10-27T19:00:00-07:00",
   "type": "Regular Council",
@@ -2479,6 +2575,18 @@
   "start": "2026-05-06T19:00:00-07:00",
   "type": "Economic Development and Tourism Committee",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=840f8a49-fb2a-402a-b02f-cc8e5d3c1126&Agenda=Agenda&lang=English"
+ },
+ "84fdc04c-f151-4ea8-9246-9c2b6dc66cd9": {
+  "documents": [],
+  "end": "2027-02-23T18:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "84fdc04c-f151-4ea8-9246-9c2b6dc66cd9",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Special Council (to Close)",
+  "start": "2027-02-23T16:00:00-07:00",
+  "type": "Special Council (to Close)",
+  "url": "https://pub-portmoody.escribemeetings.com/"
  },
  "86f22194-d436-42b3-9c0c-c3fe64a6a473": {
   "documents": [
@@ -2629,7 +2737,7 @@
   "has_agenda": true,
   "has_video": true,
   "id": "885fa919-f7ae-4701-b48b-27527d3e7930",
-  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody, BC V3H 5C3",
   "name": "Regular Council",
   "start": "2026-04-14T19:00:00-07:00",
   "type": "Regular Council",
@@ -2657,6 +2765,18 @@
   "start": "2026-01-13T16:00:00-08:00",
   "type": "Special Council (to Close)",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=88e50ef4-51e1-41f3-bf77-0b6fbfd65099&Agenda=Agenda&lang=English"
+ },
+ "8900a916-e083-408e-9011-ece67fa12366": {
+  "documents": [],
+  "end": "2027-01-12T18:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "8900a916-e083-408e-9011-ece67fa12366",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Special Council (to Close)",
+  "start": "2027-01-12T16:00:00-07:00",
+  "type": "Special Council (to Close)",
+  "url": "https://pub-portmoody.escribemeetings.com/"
  },
  "8a68deed-e317-4736-9305-0e1610f6949d": {
   "documents": [
@@ -2920,7 +3040,7 @@
   "has_agenda": true,
   "has_video": true,
   "id": "9324f34c-8393-4911-9c0b-7ccf6886e18d",
-  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody, BC V3H 5C3",
   "name": "Regular Council",
   "start": "2026-02-10T19:00:00-08:00",
   "type": "Regular Council",
@@ -2958,6 +3078,18 @@
   "start": "2026-06-16T17:00:00-07:00",
   "type": "Finance Committee",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=9425e50c-150e-4ebb-b696-447bc7a561c8&Agenda=Agenda&lang=English"
+ },
+ "94356a53-f9ef-464a-a78b-021fbaf8db49": {
+  "documents": [],
+  "end": "2027-01-26T21:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "94356a53-f9ef-464a-a78b-021fbaf8db49",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Regular Council",
+  "start": "2027-01-26T19:00:00-07:00",
+  "type": "Regular Council",
+  "url": "https://pub-portmoody.escribemeetings.com/"
  },
  "97fd8a11-332b-4f82-aa0a-196dbadb3d28": {
   "documents": [],
@@ -2998,7 +3130,7 @@
   "has_agenda": true,
   "has_video": true,
   "id": "99b8d7ad-28de-4121-b742-c4ee4c2cec31",
-  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody, BC V3H 5C3",
   "name": "Special Council (with PH)",
   "start": "2026-07-07T19:00:00-07:00",
   "type": "Special Council (with PH)",
@@ -3105,7 +3237,7 @@
   "has_agenda": true,
   "has_video": true,
   "id": "9d00b3dd-c065-4b84-9fa7-46356abc84d3",
-  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody, BC V3H 5C3",
   "name": "Regular Council",
   "start": "2026-07-14T19:00:00-07:00",
   "type": "Regular Council",
@@ -3322,6 +3454,18 @@
   "type": "Economic Development and Tourism Committee",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=a2f43c5f-808c-42ae-b896-5c6863701106&Agenda=Agenda&lang=English"
  },
+ "a5624e19-f95b-4072-beff-5f7f4c249fd1": {
+  "documents": [],
+  "end": "2027-02-09T21:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "a5624e19-f95b-4072-beff-5f7f4c249fd1",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Regular Council",
+  "start": "2027-02-09T19:00:00-07:00",
+  "type": "Regular Council",
+  "url": "https://pub-portmoody.escribemeetings.com/"
+ },
  "a59095a5-f23e-45c5-9f82-c76cb1d6c3c8": {
   "documents": [
    {
@@ -3485,7 +3629,7 @@
   "has_agenda": true,
   "has_video": true,
   "id": "afda4c7d-49c6-400e-bfaf-e2916bc58738",
-  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody, BC V3H 5C3",
   "name": "Regular Council",
   "start": "2026-05-26T19:00:00-07:00",
   "type": "Regular Council",
@@ -3602,7 +3746,7 @@
   "has_agenda": true,
   "has_video": true,
   "id": "b2051ed1-64e3-4941-875e-619741c1ee09",
-  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody, BC V3H 5C3",
   "name": "Regular Council",
   "start": "2026-04-28T19:00:00-07:00",
   "type": "Regular Council",
@@ -3748,6 +3892,18 @@
   "type": "Inclusion, Diversity, Equity, and Accessibility Committee",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=b6526d3b-b8b0-45c5-aef2-8e9f6fe65adc&Agenda=Agenda&lang=English"
  },
+ "b6b234a8-6264-4f3d-8ed3-5737e475bdd1": {
+  "documents": [],
+  "end": "2027-02-09T18:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "b6b234a8-6264-4f3d-8ed3-5737e475bdd1",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Special Council (to Close)",
+  "start": "2027-02-09T16:00:00-07:00",
+  "type": "Special Council (to Close)",
+  "url": "https://pub-portmoody.escribemeetings.com/"
+ },
  "b98d5ba8-2edc-4c8a-9165-5bc00ecf9925": {
   "documents": [
    {
@@ -3882,7 +4038,7 @@
   "has_agenda": true,
   "has_video": true,
   "id": "c3086002-3ee1-4be1-ad12-0011f9f46b15",
-  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody, BC V3H 5C3",
   "name": "Special Council",
   "start": "2026-11-03T19:00:00-07:00",
   "type": "Special Council",
@@ -4158,7 +4314,7 @@
   "has_agenda": true,
   "has_video": true,
   "id": "cc562987-a89d-464c-b2e7-cb00e837ef07",
-  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody, BC V3H 5C3",
   "name": "Public Hearing",
   "start": "2026-02-03T19:00:00-08:00",
   "type": "Public Hearing",
@@ -4221,7 +4377,7 @@
   "has_agenda": true,
   "has_video": false,
   "id": "d1ace700-b819-4acf-a194-089d89dd2169",
-  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody, BC V3H 5C3",
   "name": "Regular Council",
   "start": "2026-12-08T19:00:00-07:00",
   "type": "Regular Council",
@@ -4305,7 +4461,7 @@
   "has_agenda": true,
   "has_video": true,
   "id": "d427c840-f95e-45fd-adfc-a07ba3edfe69",
-  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody, BC V3H 5C3",
   "name": "Regular Council",
   "start": "2026-10-13T19:00:00-07:00",
   "type": "Regular Council",
@@ -4623,7 +4779,7 @@
   "has_agenda": true,
   "has_video": true,
   "id": "e1baf36c-f7cb-4f5a-b34e-19fc3b484261",
-  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody, BC V3H 5C3",
   "name": "Regular Council",
   "start": "2026-01-27T19:00:00-08:00",
   "type": "Regular Council",
@@ -4712,7 +4868,7 @@
   "has_agenda": true,
   "has_video": true,
   "id": "e417ad77-b56a-48de-ab4b-46c52c7acdd9",
-  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody, BC V3H 5C3",
   "name": "Regular Council",
   "start": "2026-07-28T19:00:00-07:00",
   "type": "Regular Council",
@@ -4796,7 +4952,7 @@
   "has_agenda": true,
   "has_video": true,
   "id": "ec950da5-2425-4c73-858a-df1acf434c0f",
-  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody, BC V3H 5C3",
   "name": "Regular Council",
   "start": "2026-06-09T19:00:00-07:00",
   "type": "Regular Council",
@@ -4845,6 +5001,18 @@
   "name": "Closed Economic Development and Tourism Committee",
   "start": "2026-10-07T19:00:00-07:00",
   "type": "Closed Economic Development and Tourism Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/"
+ },
+ "eebc002f-86c3-4acf-b058-e761f437b910": {
+  "documents": [],
+  "end": "2027-01-26T18:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "eebc002f-86c3-4acf-b058-e761f437b910",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Special Council (to Close)",
+  "start": "2027-01-26T16:00:00-07:00",
+  "type": "Special Council (to Close)",
   "url": "https://pub-portmoody.escribemeetings.com/"
  },
  "f0846ec6-7922-4098-942b-97a2afde7f23": {
@@ -4907,7 +5075,7 @@
   "has_agenda": true,
   "has_video": true,
   "id": "f119a234-d740-4f77-b01c-cb657e85d029",
-  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody, BC V3H 5C3",
   "name": "Regular Council",
   "start": "2026-09-29T19:00:00-07:00",
   "type": "Regular Council",
@@ -4940,6 +5108,18 @@
   "start": "2026-05-25T19:00:00-07:00",
   "type": "Climate Action Committee",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=f57dfe27-36b2-4475-bf59-75895dc45a89&Agenda=Agenda&lang=English"
+ },
+ "f70ad6bf-c745-4fce-ac67-b1db5a358a1b": {
+  "documents": [],
+  "end": "2027-02-16T20:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "f70ad6bf-c745-4fce-ac67-b1db5a358a1b",
+  "location": "Electronic Webinar via Zoom",
+  "name": "Council Standing Committee",
+  "start": "2027-02-16T17:00:00-07:00",
+  "type": "Council Standing Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/"
  },
  "f8936d96-dccc-4c0b-bc26-9cea1554c73e": {
   "documents": [
@@ -5041,7 +5221,7 @@
   "has_agenda": true,
   "has_video": true,
   "id": "fd407ccc-7fbf-4c4f-8727-ad7b2046c8ba",
-  "location": "Council Chambers, 100 Newport Drive, Port Moody",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody, BC V3H 5C3",
   "name": "Regular Council",
   "start": "2026-06-23T19:00:00-07:00",
   "type": "Regular Council",

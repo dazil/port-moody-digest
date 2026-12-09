@@ -1,7 +1,7 @@
 {
  "https://globalnews.ca/bc/feed/": {
-  "etag": "W/\"29496706c14bc91a9e07fd54ed3d6bd4\"",
-  "last_modified": "Tue, 08 Dec 2026 22:06:59 GMT"
+  "etag": "W/\"9cc73f257fc389bf6732b42e5b87065a\"",
+  "last_modified": "Wed, 09 Dec 2026 03:07:22 GMT"
  },
  "https://mossomcreek.org/feed/": {
   "etag": "\"193b421f931db22075d8090b4eb91938\"",
@@ -20,36 +20,36 @@
   "last_modified": "Tue, 08 Dec 2026 16:21:51 GMT"
  },
  "https://thetyee.ca/rss2.xml": {
-  "etag": "\"7856-66225720b9d4f-gzip\"",
-  "last_modified": "Tue, 08 Dec 2026 20:47:06 GMT"
+  "etag": "\"7856-66226e0ba859e-gzip\"",
+  "last_modified": "Tue, 08 Dec 2026 22:29:38 GMT"
  },
  "https://tricitiespride.ca/feed/": {
   "last_modified": "Sun, 29 Nov 2026 21:25:21 GMT"
  },
  "https://vancouver.citynews.ca/?s=port+moody&feed=rss2": {
-  "etag": "\"d051a3f9e4a6763ed95d766bcf0e2171\"",
-  "last_modified": "Tue, 08 Dec 2026 21:39:19 GMT"
+  "etag": "\"9a8165f8d3c980402305ea6e150cd77c\"",
+  "last_modified": "Wed, 09 Dec 2026 01:04:35 GMT"
  },
  "https://weather.gc.ca/rss/alerts/49.283_-122.829_e.xml": {
-  "etag": "W/\"dff-OW8km733EXjJgQHPlaKlS+HmM2g-gzip\"",
+  "etag": "W/\"94f-AZg84tGG7SOt3OWJQYAUa4XTqFA-gzip\"",
   "last_modified": "Fri, 04 Dec 2026 19:37:14 GMT"
  },
  "https://www.biv.com/rss": {
-  "last_modified": "Tue, 08 Dec 2026 22:16:18 GMT"
+  "last_modified": "Wed, 09 Dec 2026 03:17:15 GMT"
  },
  "https://www.burkemountainnaturalists.ca/feed/": {
   "etag": "\"1f4144bb1d6540a6e83b8756ed2d506e\"",
   "last_modified": "Tue, 01 Dec 2026 16:17:03 GMT"
  },
  "https://www.freshetnews.ca/?s=%22port+moody%22&feed=rss2": {
-  "etag": "W/\"faf58d1fc26827008efa49db8135543c\"",
-  "last_modified": "Tue, 08 Dec 2026 19:05:40 GMT"
+  "etag": "W/\"2e5201ed734c26953f5f4f51656bd5d4\"",
+  "last_modified": "Wed, 09 Dec 2026 03:00:47 GMT"
  },
  "https://www.tricitieschamber.com/feed/": {
   "etag": "W/\"e1fffe7d7ff71e4ee2ab5943738f029e\"",
   "last_modified": "Tue, 08 Dec 2026 21:50:53 GMT"
  },
  "https://www.vancouverisawesome.com/rss/local-news": {
-  "last_modified": "Tue, 08 Dec 2026 22:15:23 GMT"
+  "last_modified": "Wed, 09 Dec 2026 03:17:13 GMT"
  }
 }
