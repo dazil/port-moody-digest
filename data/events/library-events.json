@@ -1,92 +1,6 @@
 [
  {
   "all_day": false,
-  "end": "2026-12-08T11:00:00-07:00",
-  "id": "2d35217fab7f9eab",
-  "source": "library-events",
-  "start": "2026-12-08T10:30:00-07:00",
-  "tags": [
-   "Families",
-   "Drop-in"
-  ],
-  "title": "Storytime",
-  "url": "https://portmoodylibrary.ca/events"
- },
- {
-  "all_day": false,
-  "end": "2026-12-08T12:30:00-07:00",
-  "id": "49825961ab8dd624",
-  "source": "library-events",
-  "start": "2026-12-08T11:00:00-07:00",
-  "tags": [
-   "Adults",
-   "Seniors",
-   "Drop-in"
-  ],
-  "title": "English Practice Group: Beginners",
-  "url": "https://portmoodylibrary.ca/events"
- },
- {
-  "all_day": false,
-  "end": "2026-12-08T14:30:00-07:00",
-  "id": "04a6b76bf4b5fb3b",
-  "source": "library-events",
-  "start": "2026-12-08T13:00:00-07:00",
-  "tags": [
-   "Adults",
-   "Seniors",
-   "Register for series",
-   "Waitlist"
-  ],
-  "title": "English Learners' Book Club",
-  "url": "https://portmoodylibrary.ca/events"
- },
- {
-  "all_day": false,
-  "end": "2026-12-08T17:00:00-07:00",
-  "id": "66c3d1481e484371",
-  "source": "library-events",
-  "start": "2026-12-08T16:00:00-07:00",
-  "tags": [
-   "Kids",
-   "Registration required",
-   "Waitlist"
-  ],
-  "title": "Winter Paper Mosaics",
-  "url": "https://portmoodylibrary.ca/events"
- },
- {
-  "all_day": false,
-  "end": "2026-12-08T18:15:00-07:00",
-  "id": "7d8b275b097a180b",
-  "source": "library-events",
-  "start": "2026-12-08T17:15:00-07:00",
-  "tags": [
-   "Kids",
-   "Register for series",
-   "Waitlist"
-  ],
-  "title": "D&D For Kids",
-  "url": "https://portmoodylibrary.ca/events"
- },
- {
-  "all_day": false,
-  "end": "2026-12-08T19:30:00-07:00",
-  "id": "0000224feb9d2003",
-  "source": "library-events",
-  "start": "2026-12-08T18:30:00-07:00",
-  "tags": [
-   "Teens",
-   "Adults",
-   "Seniors",
-   "Register for series",
-   "Waitlist"
-  ],
-  "title": "Knit a Sweater",
-  "url": "https://portmoodylibrary.ca/events"
- },
- {
-  "all_day": false,
   "end": "2026-12-09T11:00:00-07:00",
   "id": "6c9924ed2a4b0239",
   "source": "library-events",
@@ -141,6 +55,93 @@
    "Waitlist"
   ],
   "title": "English Learners' Book Club",
+  "url": "https://portmoodylibrary.ca/events"
+ },
+ {
+  "all_day": false,
+  "end": "2026-12-09T17:15:00-07:00",
+  "id": "290b984d34e56027",
+  "source": "library-events",
+  "start": "2026-12-09T16:00:00-07:00",
+  "tags": [
+   "Kids",
+   "Registration required",
+   "Register"
+  ],
+  "title": "D&D For Young Adventurers",
+  "url": "https://portmoodylibrary.ca/events"
+ },
+ {
+  "all_day": false,
+  "end": "2026-12-09T20:30:00-07:00",
+  "id": "dc24bfee373a9872",
+  "source": "library-events",
+  "start": "2026-12-09T17:00:00-07:00",
+  "tags": [
+   "Families",
+   "Registration required",
+   "Waitlist"
+  ],
+  "title": "Holiday Photos",
+  "url": "https://portmoodylibrary.ca/events"
+ },
+ {
+  "all_day": false,
+  "end": "2026-12-09T20:00:00-07:00",
+  "id": "f18b7e5f608f9ab0",
+  "source": "library-events",
+  "start": "2026-12-09T18:30:00-07:00",
+  "tags": [
+   "Teens",
+   "Adults",
+   "Seniors",
+   "Registration required",
+   "Waitlist"
+  ],
+  "title": "Make a Suncatcher Plant",
+  "url": "https://portmoodylibrary.ca/events"
+ },
+ {
+  "all_day": false,
+  "end": "2026-12-10T11:00:00-07:00",
+  "id": "4c493445df7aec85",
+  "source": "library-events",
+  "start": "2026-12-10T10:30:00-07:00",
+  "tags": [
+   "Babies",
+   "Drop-in"
+  ],
+  "title": "Babytime",
+  "url": "https://portmoodylibrary.ca/events"
+ },
+ {
+  "all_day": false,
+  "end": "2026-12-10T12:30:00-07:00",
+  "id": "50f9dfd6cbe059d1",
+  "source": "library-events",
+  "start": "2026-12-10T11:00:00-07:00",
+  "tags": [
+   "Adults",
+   "Seniors",
+   "Drop-in"
+  ],
+  "title": "English Practice Group: Beginners",
+  "url": "https://portmoodylibrary.ca/events"
+ },
+ {
+  "all_day": false,
+  "end": "2026-12-10T14:30:00-07:00",
+  "id": "717e17b23963558c",
+  "source": "library-events",
+  "start": "2026-12-10T13:00:00-07:00",
+  "tags": [
+   "Teens",
+   "Adults",
+   "Seniors",
+   "Registration required",
+   "Waitlist"
+  ],
+  "title": "Design a Calendar",
   "url": "https://portmoodylibrary.ca/events"
  },
  {
