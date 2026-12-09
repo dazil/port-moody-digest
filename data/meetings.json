@@ -4371,11 +4371,16 @@
     "title": "Agenda (HTML)",
     "type": "Agenda",
     "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=d1ace700-b819-4acf-a194-089d89dd2169&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=d1ace700-b819-4acf-a194-089d89dd2169"
    }
   ],
   "end": "2026-12-08T21:00:00-07:00",
   "has_agenda": true,
-  "has_video": false,
+  "has_video": true,
   "id": "d1ace700-b819-4acf-a194-089d89dd2169",
   "location": "Council Chambers, 100 Newport Drive, Port Moody, BC V3H 5C3",
   "name": "Regular Council",
