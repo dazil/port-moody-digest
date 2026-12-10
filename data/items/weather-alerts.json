@@ -2,19 +2,9 @@
  {
   "author": null,
   "date_from_source": true,
-  "first_seen": "2026-12-10T14:17:02+00:00",
-  "id": "c6744f5c4bc419fe",
-  "published": "2026-12-10T11:56:23+00:00",
-  "source": "weather-alerts",
-  "title": "YELLOW WARNING - RAINFALL, Sea to Sky - Squamish to Whistler",
-  "url": "https://weather.gc.ca/warnings/report_highway_e.html?mesoCode=bcrm52"
- },
- {
-  "author": null,
-  "date_from_source": true,
-  "first_seen": "2026-12-10T14:17:02+00:00",
+  "first_seen": "2026-12-10T15:17:01+00:00",
   "id": "db03d7d4d07369de",
-  "published": "2026-12-10T10:25:02+00:00",
+  "published": "2026-12-10T14:50:32+00:00",
   "source": "weather-alerts",
   "title": "SPECIAL WEATHER STATEMENT, Coquihalla Highway - Merritt to Kamloops",
   "url": "https://weather.gc.ca/warnings/report_highway_e.html?mesoCode=bcrm47"
@@ -22,9 +12,9 @@
  {
   "author": null,
   "date_from_source": true,
-  "first_seen": "2026-12-10T14:17:02+00:00",
+  "first_seen": "2026-12-10T15:17:01+00:00",
   "id": "bf57126734779fd3",
-  "published": "2026-12-10T10:25:02+00:00",
+  "published": "2026-12-10T14:50:32+00:00",
   "source": "weather-alerts",
   "title": "SPECIAL WEATHER STATEMENT, Okanagan Connector - Merritt to Kelowna",
   "url": "https://weather.gc.ca/warnings/report_highway_e.html?mesoCode=bcrm48"
@@ -32,9 +22,9 @@
  {
   "author": null,
   "date_from_source": true,
-  "first_seen": "2026-12-10T14:17:02+00:00",
+  "first_seen": "2026-12-10T15:17:01+00:00",
   "id": "57b624f8b897c548",
-  "published": "2026-12-10T10:25:02+00:00",
+  "published": "2026-12-10T14:50:32+00:00",
   "source": "weather-alerts",
   "title": "SPECIAL WEATHER STATEMENT, Highway 3 - Hope to Princeton via Allison Pass",
   "url": "https://weather.gc.ca/warnings/report_highway_e.html?mesoCode=bcrm41"
@@ -42,11 +32,21 @@
  {
   "author": null,
   "date_from_source": true,
-  "first_seen": "2026-12-10T14:17:02+00:00",
+  "first_seen": "2026-12-10T15:17:01+00:00",
   "id": "40133e0fa2670659",
-  "published": "2026-12-10T10:25:02+00:00",
+  "published": "2026-12-10T14:50:32+00:00",
   "source": "weather-alerts",
   "title": "SPECIAL WEATHER STATEMENT, Coquihalla Highway - Hope to Merritt",
   "url": "https://weather.gc.ca/warnings/report_highway_e.html?mesoCode=bcrm46"
+ },
+ {
+  "author": null,
+  "date_from_source": true,
+  "first_seen": "2026-12-10T15:17:01+00:00",
+  "id": "c6744f5c4bc419fe",
+  "published": "2026-12-10T11:56:23+00:00",
+  "source": "weather-alerts",
+  "title": "YELLOW WARNING - RAINFALL, Sea to Sky - Squamish to Whistler",
+  "url": "https://weather.gc.ca/warnings/report_highway_e.html?mesoCode=bcrm52"
  }
 ]
