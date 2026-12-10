@@ -4927,16 +4927,32 @@
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=e46f38be-9cad-4a0a-a8c0-be7e45aeb282&Agenda=Agenda&lang=English"
  },
  "e5849b43-cb73-4701-8d5b-7dc143dd1eed": {
-  "documents": [],
+  "documents": [
+   {
+    "title": "Agenda Cover Page (PDF)",
+    "type": "AgendaCover",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=29073"
+   },
+   {
+    "title": "Agenda (PDF)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/FileStream.ashx?DocumentId=29072"
+   },
+   {
+    "title": "Agenda (HTML)",
+    "type": "Agenda",
+    "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=e5849b43-cb73-4701-8d5b-7dc143dd1eed&Agenda=Agenda&lang=English"
+   }
+  ],
   "end": "2026-12-15T20:00:00-07:00",
-  "has_agenda": false,
+  "has_agenda": true,
   "has_video": false,
   "id": "e5849b43-cb73-4701-8d5b-7dc143dd1eed",
   "location": "Electronic Webinar via Zoom",
   "name": "Special Council",
   "start": "2026-12-15T18:00:00-07:00",
   "type": "Special Council",
-  "url": "https://pub-portmoody.escribemeetings.com/"
+  "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=e5849b43-cb73-4701-8d5b-7dc143dd1eed&Agenda=Agenda&lang=English"
  },
  "e5f5d15d-7fc4-4b16-aef3-e689f319da9b": {
   "documents": [

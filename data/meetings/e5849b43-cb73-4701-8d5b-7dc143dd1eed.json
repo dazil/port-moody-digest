@@ -1,0 +1,216 @@
+{
+ "items": [
+  {
+   "attachments": [],
+   "description": "",
+   "key": "1",
+   "number": "1.",
+   "recommendations": [],
+   "title": "Call to Order",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "The City of Port Moody carries out our business on the ancestral and unceded homelands of the kʷikʷəƛ̓əm (Kwikwetlem), səlilwətaɬ (Tsleil-Waututh),\nxʷməθkʷəy̓əm (Musqueam), Sḵwx̱wú7mesh (Squamish), q̓ic̓əy̓ (Katzie),\nqʼʷa:n̓ ƛʼən̓ (Kwantlen), qiqéyt (Qayqayt), and Stó:lō (Sto:lo) Peoples, and extends appreciation for the opportunity to work on this territory.",
+   "key": "2",
+   "number": "2.",
+   "recommendations": [],
+   "title": "Territorial Land Acknowledgement",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "3",
+   "number": "3.",
+   "recommendations": [],
+   "title": "Adoption of the Agenda",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "4",
+   "number": "3.1",
+   "recommendations": [
+    "THAT the agenda of the Special Council meeting of December 15, 2026, be adopted as circulated;\nAND THAT the on-table package dated December 15, 2026, be received and the materials contained therein added to their respective items accordingly."
+   ],
+   "title": "Agenda",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "Please go to the Council Meetings page for information on how to participate.\nAs a reminder to members of the public, while we encourage civic engagement and welcome your participation in the public portion of our meeting, there are expectations regarding appropriate conduct and decorum at Council meetings. We ask all members of the public to ensure that matters raised with Council are constructively focused on issues and not individuals and that any engagement with or about City staff or Council is addressed in a manner that is consistent with these expectations so that we can all engage in this space in a manner that is respectful and constructive, and abides by the City’s Respectful Communications Policy and Respectful Workplace Policy.\n4.1 Verbal Submissions:\nMembers of the public wishing to address Council during the Public Input period will be allowed two minutes to speak.\n4.2 Written Submissions:\nWritten Public Input submissions will be provided on-table in accordance with Corporate Policy – 01-0550-2023-01 – Public Input – Written.",
+   "key": "13",
+   "number": "4.",
+   "recommendations": [],
+   "title": "Public Input",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "6",
+   "number": "5.",
+   "recommendations": [],
+   "title": "New Business",
+   "video_start": null
+  },
+  {
+   "attachments": [
+    {
+     "title": "Follow-up on the November 24, 2026, Council Resolution Regarding Small-Scale Multi-Unit Housing.pdf",
+     "url": "https://pub-portmoody.escribemeetings.com/filestream.ashx?DocumentId=29068"
+    }
+   ],
+   "description": "Memo: Development Planning Division",
+   "key": "8",
+   "number": "5.1",
+   "recommendations": [
+    "FURTHER to the Council resolution passed on November 24, 2026, staff have conducted a preliminary review and recommend replacing resolution RC26/193 with the following alternate approach:\nTHAT staff be directed to report back with options and timelines for revisions to SSMUH development to address concerns and return to Council for direction at a future Council meeting;\nAND THAT, in the interim, staff be directed to notify current and prospective applicants that further changes may be pending to development regulations/guidelines."
+   ],
+   "title": "Follow-up on the November 24, 2026, Council Resolution Regarding Small-Scale Multi-Unit Housing",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "9",
+   "number": "6.",
+   "recommendations": [
+    "THAT, pursuant to section 90 of the Community Charter, Council move into a meeting that is closed to the public as the subject matters being considered relate to the following:\n90(1)(a) – personal information about an identifiable individual who holds or is being considered for a position as an officer, employee, or agent of the municipality or another position appointed by the municipality;\n90(1)(c) – labour relations or other employee relations; and\n90(1)(i) – the receipt of advice that is subject to solicitor-client privilege, including communications necessary for that purpose."
+   ],
+   "title": "Resolution to Exclude the Public",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "Closed to the public pursuant to section 90(1)(c) of the Community Charter.",
+   "key": "11",
+   "number": "6.1",
+   "recommendations": [],
+   "title": "Labour Relations",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "Closed to the public pursuant to section 90(1)(i) of the Community Charter.",
+   "key": "10",
+   "number": "6.2",
+   "recommendations": [],
+   "title": "Legal Opinion",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "Closed to the public pursuant to sections 90(1)(a) and 90(1)(i) of the Community Charter.",
+   "key": "12",
+   "number": "6.3",
+   "recommendations": [],
+   "title": "Personal Information and Solicitor-Client Privilege",
+   "video_start": null
+  },
+  {
+   "attachments": [],
+   "description": "",
+   "key": "7",
+   "number": "7.",
+   "recommendations": [],
+   "title": "Adjournment",
+   "video_start": null
+  }
+ ],
+ "preview": {
+  "generated_at": "2026-12-10T23:17:02+00:00",
+  "input_hash": "63c18eb2757bdbc5",
+  "items": {
+   "10": {
+    "evidence": [
+     "Closed to the public pursuant to section 90(1)(i) of the Community Charter."
+    ],
+    "headline": "Legal opinion discussed in closed session",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council will consider a legal opinion in private, because it is advice protected by solicitor-client privilege. The agenda gives no further details."
+   },
+   "11": {
+    "evidence": [
+     "Closed to the public pursuant to section 90(1)(c) of the Community Charter."
+    ],
+    "headline": "Labour relations matter discussed in closed session",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council will discuss a labour relations matter in private. The agenda gives no further details."
+   },
+   "12": {
+    "evidence": [
+     "Closed to the public pursuant to sections 90(1)(a) and 90(1)(i) of the Community Charter."
+    ],
+    "headline": "Personal information and legal advice discussed in closed session",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council will discuss in private a matter involving personal information about an individual and legal advice protected by solicitor-client privilege. The agenda gives no further details."
+   },
+   "13": {
+    "evidence": [
+     "Members of the public wishing to address Council during the Public Input period will be allowed two minutes to speak."
+    ],
+    "headline": "Residents can speak to Council for two minutes",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Members of the public may speak to Council for two minutes each during the Public Input period. Written submissions will be handed out at the meeting under the City's policy on written public input. The agenda asks speakers to focus on issues rather than individuals and to follow the City's respectful communications and workplace policies."
+   },
+   "2": {
+    "evidence": [
+     "extends appreciation for the opportunity to work on this territory."
+    ],
+    "headline": "Council opens with a territorial land acknowledgement",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "The meeting opens by acknowledging that the City does its business on the ancestral and unceded homelands of several First Nations, including the kʷikʷəƛ̓əm (Kwikwetlem) and səlilwətaɬ (Tsleil-Waututh) Peoples."
+   },
+   "4": {
+    "evidence": [
+     "THAT the agenda of the Special Council meeting of December 15, 2026, be adopted as circulated;"
+    ],
+    "headline": "Council asked to adopt the meeting agenda",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to adopt the agenda for this meeting as circulated. It is also asked to receive the \"on-table package\" dated December 15, 2026, meaning extra materials handed out at the meeting, and add those materials to the agenda items they relate to."
+   },
+   "8": {
+    "evidence": [
+     "THAT staff be directed to report back with options and timelines for revisions to SSMUH development to address concerns and return to Council for direction at a future Council meeting;",
+     "staff be directed to notify current and prospective applicants that further changes may be pending to development regulations/guidelines."
+    ],
+    "headline": "Staff propose new approach to small-scale multi-unit housing rules",
+    "importance": "high",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "After a Council resolution passed on November 24, 2026, the Development Planning Division recommends replacing that resolution (RC26/193) with a different approach. Under the new approach, Council would direct staff to report back at a future meeting with options and timelines for revising the rules for small-scale multi-unit housing (SSMUH), so that Council can then give direction. In the meantime, staff would tell current and prospective applicants that development regulations or guidelines may change."
+   },
+   "9": {
+    "evidence": [
+     "Council move into a meeting that is closed to the public"
+    ],
+    "headline": "Council asked to move into a session closed to the public",
+    "importance": "low",
+    "ok": true,
+    "rejected_for": [],
+    "summary": "Council is asked to move into a session closed to the public under section 90 of the Community Charter, the provincial law that sets out when councils may meet privately. The listed reasons are personal information about a current or potential City officer or employee, labour or employee relations, and legal advice protected by solicitor-client privilege."
+   }
+  },
+  "model": "claude-opus-5-5",
+  "overview": "The main public item at this December 15, 2026 Special Council meeting is a staff memo on small-scale multi-unit housing (SSMUH). It recommends replacing a resolution Council passed on November 24, 2026 with a different approach: staff would report back on options for revising SSMUH rules, and in the meantime tell applicants that changes may be coming. Most of the rest of the meeting is routine or takes place in a session closed to the public, covering labour relations, a legal opinion, and personal information.",
+  "overview_ok": true,
+  "overview_rejected_for": [],
+  "prompt_version": "2"
+ },
+ "video_file": null
+}
