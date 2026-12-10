@@ -4757,6 +4757,18 @@
   "type": "Special Council (to Close)",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=e094da4c-a51b-404d-bf1b-6d76e66c75ba&Agenda=Agenda&lang=English"
  },
+ "e16ca781-3e92-4eff-8a00-443fc1c8018e": {
+  "documents": [],
+  "end": "2027-03-09T21:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "e16ca781-3e92-4eff-8a00-443fc1c8018e",
+  "location": "Council Chambers, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Regular Council",
+  "start": "2027-03-09T19:00:00-07:00",
+  "type": "Regular Council",
+  "url": "https://pub-portmoody.escribemeetings.com/"
+ },
  "e1baf36c-f7cb-4f5a-b34e-19fc3b484261": {
   "documents": [
    {
@@ -4789,6 +4801,18 @@
   "start": "2026-01-27T19:00:00-08:00",
   "type": "Regular Council",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=e1baf36c-f7cb-4f5a-b34e-19fc3b484261&Agenda=Agenda&lang=English"
+ },
+ "e2fb8388-9704-44bb-ba44-f02953d1cfee": {
+  "documents": [],
+  "end": "2027-03-09T18:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "e2fb8388-9704-44bb-ba44-f02953d1cfee",
+  "location": "Brovold Room, 3rd Floor, 100 Newport Drive, Port Moody, BC V3H 5C3",
+  "name": "Special Council (to Close)",
+  "start": "2027-03-09T16:00:00-07:00",
+  "type": "Special Council (to Close)",
+  "url": "https://pub-portmoody.escribemeetings.com/"
  },
  "e346b8f1-7977-4f4c-a025-1e9e2e6ea962": {
   "documents": [
