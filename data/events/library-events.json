@@ -141,81 +141,6 @@
  },
  {
   "all_day": false,
-  "end": "2026-12-14T12:50:00-07:00",
-  "id": "422401865e57bac5",
-  "source": "library-events",
-  "start": "2026-12-14T11:50:00-07:00",
-  "tags": [
-   "Adults",
-   "Seniors",
-   "Register for series",
-   "Waitlist"
-  ],
-  "title": "English Practice Small Conversation Group",
-  "url": "https://portmoodylibrary.ca/events"
- },
- {
-  "all_day": false,
-  "end": "2026-12-14T14:30:00-07:00",
-  "id": "b6f462f318430817",
-  "source": "library-events",
-  "start": "2026-12-14T13:00:00-07:00",
-  "tags": [
-   "Teens",
-   "Adults",
-   "Seniors",
-   "Registration required",
-   "Waitlist"
-  ],
-  "title": "Felting for Teens and Adults",
-  "url": "https://portmoodylibrary.ca/events"
- },
- {
-  "all_day": false,
-  "end": "2026-12-14T18:15:00-07:00",
-  "id": "7b28dea2d91b07c1",
-  "source": "library-events",
-  "start": "2026-12-14T17:15:00-07:00",
-  "tags": [
-   "Kids",
-   "Teens",
-   "Register for series",
-   "Waitlist"
-  ],
-  "title": "Anime and Manga Club",
-  "url": "https://portmoodylibrary.ca/events"
- },
- {
-  "all_day": false,
-  "end": "2026-12-14T20:30:00-07:00",
-  "id": "7549bf7e5c680df8",
-  "source": "library-events",
-  "start": "2026-12-14T18:30:00-07:00",
-  "tags": [
-   "Families",
-   "Adults",
-   "Seniors",
-   "Drop-in"
-  ],
-  "title": "Gift Wrapping",
-  "url": "https://portmoodylibrary.ca/events"
- },
- {
-  "all_day": false,
-  "end": "2026-12-15T12:30:00-07:00",
-  "id": "72853dbe0e5dfa1f",
-  "source": "library-events",
-  "start": "2026-12-15T11:00:00-07:00",
-  "tags": [
-   "Adults",
-   "Seniors",
-   "Drop-in"
-  ],
-  "title": "English Practice Group: Beginners",
-  "url": "https://portmoodylibrary.ca/events"
- },
- {
-  "all_day": false,
   "end": "2026-12-15T14:30:00-07:00",
   "id": "b5e59ad6903ebacd",
   "source": "library-events",
@@ -1126,6 +1051,74 @@
    "Registration required"
   ],
   "title": "All the World's a Stage Play Reading Series",
+  "url": "https://portmoodylibrary.ca/events"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-21T11:00:00-07:00",
+  "id": "ddb3b825514638b8",
+  "source": "library-events",
+  "start": "2027-01-21T10:30:00-07:00",
+  "tags": [
+   "Babies",
+   "Drop-in"
+  ],
+  "title": "Babytime",
+  "url": "https://portmoodylibrary.ca/events"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-21T12:30:00-07:00",
+  "id": "2ba3417655c85f5a",
+  "source": "library-events",
+  "start": "2027-01-21T11:00:00-07:00",
+  "tags": [
+   "Adults",
+   "Seniors",
+   "Drop-in"
+  ],
+  "title": "English Practice Group: Beginners",
+  "url": "https://portmoodylibrary.ca/events"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-21T13:50:00-07:00",
+  "id": "4abf9ace27bccfdf",
+  "source": "library-events",
+  "start": "2027-01-21T12:50:00-07:00",
+  "tags": [
+   "Adults",
+   "Seniors",
+   "Register for series",
+   "Waitlist"
+  ],
+  "title": "Advanced English Learners' Book Club",
+  "url": "https://portmoodylibrary.ca/events"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-21T17:00:00-07:00",
+  "id": "a28241591fbfacbd",
+  "source": "library-events",
+  "start": "2027-01-21T16:00:00-07:00",
+  "tags": [
+   "Kids",
+   "Register for series"
+  ],
+  "title": "Tutoring for Kids",
+  "url": "https://portmoodylibrary.ca/events"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-21T18:15:00-07:00",
+  "id": "fbe0a2e44260b854",
+  "source": "library-events",
+  "start": "2027-01-21T17:15:00-07:00",
+  "tags": [
+   "Kids",
+   "Register for series"
+  ],
+  "title": "D&D For Kids",
   "url": "https://portmoodylibrary.ca/events"
  }
 ]
