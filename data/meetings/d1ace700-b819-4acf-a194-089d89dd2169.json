@@ -1,4 +1,85 @@
 {
+ "decisions": {
+  "generated_at": "2026-12-11T23:17:02+00:00",
+  "input_hash": "7a74ff2abe738d51",
+  "items": {
+   "29": {
+    "decision": "Council adopted (gave final approval to) the Council Procedure Bylaw, which sets the rules for how Council meetings are run. The adopted version includes changes discussed at the November 24 meeting.",
+    "evidence": [
+     "This bylaw establishes the rules of procedure for Council Meetings.",
+     "Council adopted the bylaw, which includes revisions discussed at the November 24 meeting."
+    ],
+    "ok": false,
+    "rejected_for": [
+     "outcome word not in source: approv"
+    ]
+   },
+   "30": {
+    "decision": "Council received the 2026 annual reports from seven civic committees: Arts, Culture, and Heritage; Climate Action; Economic Development and Tourism; Inclusion, Diversity, Equity, and Accessibility; Parks and Environment; Seniors Focus; and Transportation.",
+    "evidence": [
+     "Council received annual reports from the following civic committees:"
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "37": {
+    "decision": "Mayor Lurbiecki recognized City staff who have reached major career milestones with the City, along with staff who retired in 2026.",
+    "evidence": [
+     "Mayor Lurbiecki recognized staff who have reached exceptional milestones in their careers with the City, and those who retired in 2026"
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "38": {
+    "decision": "The City Manager presented some of the City's achievements from the past year, including awards the City received, finished capital projects (major building and infrastructure work), important policy work and special events.",
+    "evidence": [
+     "presented a selection of achievements and highlights from this past year, including awards received by the City, capital projects completed, important policy work, special events, and more."
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "39": {
+    "decision": "Council approved the Acting Mayor Schedule for 2027.",
+    "evidence": [
+     "Council approved the 2027 Acting Mayor Schedule."
+    ],
+    "ok": true,
+    "rejected_for": []
+   },
+   "6": {
+    "decision": "Art at Council: the grade 4 and 5 choir from Aspenwood Elementary sang two songs for Council, accompanied by their teacher and a pianist. The choir sings at school assemblies and in the wider community, including at local shopping centres, seniors' residences and the CKNW Kids' Fund Pledge Day during the holiday season.",
+    "evidence": [
+     "The Aspenwood Elementary grade 4 and 5 choir",
+     "students have shared their music during the holiday season at local shopping centres, seniors' residences, and the CKNW Kids' Fund Pledge Day"
+    ],
+    "ok": true,
+    "rejected_for": []
+   }
+  },
+  "model": "claude-opus-5-5",
+  "prompt_version": "2"
+ },
+ "highlights": {
+  "29": {
+   "title": "Council Procedure Bylaw Adoption"
+  },
+  "30": {
+   "title": "Arts, Culture, and Heritage Committee"
+  },
+  "37": {
+   "title": "2026 Staff Long Service and Retirements Recognition"
+  },
+  "38": {
+   "title": "2026 Highlights"
+  },
+  "39": {
+   "title": "2027 Acting Mayor Schedule"
+  },
+  "6": {
+   "title": "Art at Council"
+  }
+ },
+ "highlights_url": "https://www.portmoody.ca/city-government/council/council-meetings/council-highlights/",
  "items": [
   {
    "attachments": [],
