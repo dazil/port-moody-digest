@@ -1,34 +1,6 @@
 [
  {
   "all_day": false,
-  "end": "2026-12-11T11:30:00-07:00",
-  "id": "0e358a9668cf38ca",
-  "source": "library-events",
-  "start": "2026-12-11T11:00:00-07:00",
-  "tags": [
-   "Babies",
-   "Drop-in"
-  ],
-  "title": "Babytime",
-  "url": "https://portmoodylibrary.ca/events"
- },
- {
-  "all_day": false,
-  "end": "2026-12-11T13:00:00-07:00",
-  "id": "6428f8b445b325e4",
-  "source": "library-events",
-  "start": "2026-12-11T12:00:00-07:00",
-  "tags": [
-   "Adults",
-   "Seniors",
-   "Register for series",
-   "Waitlist"
-  ],
-  "title": "English Practice Small Conversation Group",
-  "url": "https://portmoodylibrary.ca/events"
- },
- {
-  "all_day": false,
   "end": "2026-12-14T10:00:00-07:00",
   "id": "d9e28172fbf5b341",
   "source": "library-events",
@@ -1053,7 +1025,8 @@
   "tags": [
    "Adults",
    "Seniors",
-   "Registration required"
+   "Registration required",
+   "Register"
   ],
   "title": "All the World's a Stage Play Reading Series",
   "url": "https://portmoodylibrary.ca/events"
@@ -1124,6 +1097,33 @@
    "Register for series"
   ],
   "title": "D&D For Kids",
+  "url": "https://portmoodylibrary.ca/events"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-22T11:30:00-07:00",
+  "id": "0e2a4929dcaed65d",
+  "source": "library-events",
+  "start": "2027-01-22T11:00:00-07:00",
+  "tags": [
+   "Babies",
+   "Drop-in"
+  ],
+  "title": "Babytime",
+  "url": "https://portmoodylibrary.ca/events"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-22T13:00:00-07:00",
+  "id": "46aba91ddaeaa9f1",
+  "source": "library-events",
+  "start": "2027-01-22T12:00:00-07:00",
+  "tags": [
+   "Adults",
+   "Seniors",
+   "Register for series"
+  ],
+  "title": "English Practice Small Conversation Group",
   "url": "https://portmoodylibrary.ca/events"
  }
 ]
