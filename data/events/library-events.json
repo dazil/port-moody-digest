@@ -1,109 +1,6 @@
 [
  {
   "all_day": false,
-  "end": "2026-12-14T10:00:00-07:00",
-  "id": "d9e28172fbf5b341",
-  "source": "library-events",
-  "start": "2026-12-14T09:30:00-07:00",
-  "tags": [
-   "Babies",
-   "Registration required",
-   "Waitlist"
-  ],
-  "title": "Baby Ornament Making",
-  "url": "https://portmoodylibrary.ca/events"
- },
- {
-  "all_day": false,
-  "end": "2026-12-14T11:00:00-07:00",
-  "id": "f19dd5cdbd610cf0",
-  "source": "library-events",
-  "start": "2026-12-14T10:00:00-07:00",
-  "tags": [
-   "Adults",
-   "Seniors",
-   "Drop-in"
-  ],
-  "title": "Tech Help Drop-in",
-  "url": "https://portmoodylibrary.ca/events"
- },
- {
-  "all_day": false,
-  "end": "2026-12-14T11:00:00-07:00",
-  "id": "9d435b906de53c2e",
-  "source": "library-events",
-  "start": "2026-12-14T10:30:00-07:00",
-  "tags": [
-   "Babies",
-   "Registration required",
-   "Waitlist"
-  ],
-  "title": "Baby Ornament Making",
-  "url": "https://portmoodylibrary.ca/events"
- },
- {
-  "all_day": false,
-  "end": "2026-12-14T12:50:00-07:00",
-  "id": "422401865e57bac5",
-  "source": "library-events",
-  "start": "2026-12-14T11:50:00-07:00",
-  "tags": [
-   "Adults",
-   "Seniors",
-   "Register for series",
-   "Waitlist"
-  ],
-  "title": "English Practice Small Conversation Group",
-  "url": "https://portmoodylibrary.ca/events"
- },
- {
-  "all_day": false,
-  "end": "2026-12-14T14:30:00-07:00",
-  "id": "b6f462f318430817",
-  "source": "library-events",
-  "start": "2026-12-14T13:00:00-07:00",
-  "tags": [
-   "Teens",
-   "Adults",
-   "Seniors",
-   "Registration required",
-   "Waitlist"
-  ],
-  "title": "Felting for Teens and Adults",
-  "url": "https://portmoodylibrary.ca/events"
- },
- {
-  "all_day": false,
-  "end": "2026-12-14T18:15:00-07:00",
-  "id": "7b28dea2d91b07c1",
-  "source": "library-events",
-  "start": "2026-12-14T17:15:00-07:00",
-  "tags": [
-   "Kids",
-   "Teens",
-   "Register for series",
-   "Waitlist"
-  ],
-  "title": "Anime and Manga Club",
-  "url": "https://portmoodylibrary.ca/events"
- },
- {
-  "all_day": false,
-  "end": "2026-12-14T20:30:00-07:00",
-  "id": "7549bf7e5c680df8",
-  "source": "library-events",
-  "start": "2026-12-14T18:30:00-07:00",
-  "tags": [
-   "Families",
-   "Adults",
-   "Seniors",
-   "Drop-in"
-  ],
-  "title": "Gift Wrapping",
-  "url": "https://portmoodylibrary.ca/events"
- },
- {
-  "all_day": false,
   "end": "2026-12-15T12:30:00-07:00",
   "id": "72853dbe0e5dfa1f",
   "source": "library-events",
@@ -144,6 +41,108 @@
    "Drop-in"
   ],
   "title": "English Practice Group: Intermediate / Advanced",
+  "url": "https://portmoodylibrary.ca/events"
+ },
+ {
+  "all_day": false,
+  "end": "2026-12-16T13:30:00-07:00",
+  "id": "d444441899b561e6",
+  "source": "library-events",
+  "start": "2026-12-16T12:30:00-07:00",
+  "tags": [
+   "Adults",
+   "Seniors",
+   "Registration required",
+   "Waitlist"
+  ],
+  "title": "Vision Board Making",
+  "url": "https://portmoodylibrary.ca/events"
+ },
+ {
+  "all_day": false,
+  "end": "2026-12-17T12:30:00-07:00",
+  "id": "b04a86ce2ca81714",
+  "source": "library-events",
+  "start": "2026-12-17T11:00:00-07:00",
+  "tags": [
+   "Adults",
+   "Seniors",
+   "Drop-in"
+  ],
+  "title": "English Practice Group: Beginners",
+  "url": "https://portmoodylibrary.ca/events"
+ },
+ {
+  "all_day": false,
+  "end": "2026-12-17T14:30:00-07:00",
+  "id": "44a0602a539facd9",
+  "source": "library-events",
+  "start": "2026-12-17T13:00:00-07:00",
+  "tags": [
+   "Adults",
+   "Seniors",
+   "Registration required",
+   "Waitlist"
+  ],
+  "title": "Make A Puzzle for Adults",
+  "url": "https://portmoodylibrary.ca/events"
+ },
+ {
+  "all_day": false,
+  "end": "2026-12-18T10:00:00-07:00",
+  "id": "376709532fc7c682",
+  "source": "library-events",
+  "start": "2026-12-18T09:30:00-07:00",
+  "tags": [
+   "Babies",
+   "Registration required",
+   "Waitlist"
+  ],
+  "title": "Baby Ornament Making",
+  "url": "https://portmoodylibrary.ca/events"
+ },
+ {
+  "all_day": false,
+  "end": "2026-12-18T11:00:00-07:00",
+  "id": "05012c145d7c4688",
+  "source": "library-events",
+  "start": "2026-12-18T10:30:00-07:00",
+  "tags": [
+   "Babies",
+   "Registration required",
+   "Waitlist"
+  ],
+  "title": "Baby Ornament Making",
+  "url": "https://portmoodylibrary.ca/events"
+ },
+ {
+  "all_day": false,
+  "end": "2026-12-18T13:00:00-07:00",
+  "id": "cee856824079885e",
+  "source": "library-events",
+  "start": "2026-12-18T12:00:00-07:00",
+  "tags": [
+   "Adults",
+   "Seniors",
+   "Register for series",
+   "Waitlist"
+  ],
+  "title": "English Practice Small Conversation Group",
+  "url": "https://portmoodylibrary.ca/events"
+ },
+ {
+  "all_day": false,
+  "end": "2026-12-18T14:30:00-07:00",
+  "id": "d4a100115520bbbc",
+  "source": "library-events",
+  "start": "2026-12-18T13:15:00-07:00",
+  "tags": [
+   "Adults",
+   "Seniors",
+   "Registration required",
+   "Waitlist"
+  ],
+  "title": "Winter Tea Tasting",
   "url": "https://portmoodylibrary.ca/events"
  },
  {
