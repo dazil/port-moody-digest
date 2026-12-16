@@ -1,7 +1,7 @@
 {
  "https://globalnews.ca/bc/feed/": {
-  "etag": "W/\"b0d37171f21e7b07bb006905a227761f\"",
-  "last_modified": "Tue, 15 Dec 2026 17:15:30 GMT"
+  "etag": "W/\"628ec2df3ee061c05a50a70ceac7e76c\"",
+  "last_modified": "Wed, 16 Dec 2026 00:02:30 GMT"
  },
  "https://mossomcreek.org/feed/": {
   "etag": "\"193b421f931db22075d8090b4eb91938\"",
@@ -16,40 +16,40 @@
   "last_modified": "Sat, 05 Dec 2026 21:53:11 GMT"
  },
  "https://storeys.com/feeds/feed.rss": {
-  "etag": "\"4ae36ec01746d9423c49b498a9f701bc\"",
+  "etag": "\"a778817a07d3552fd572cb7fa31196a6\"",
   "last_modified": "Tue, 15 Dec 2026 16:10:32 GMT"
  },
  "https://thetyee.ca/rss2.xml": {
-  "etag": "\"7875-662a4dfd76499-gzip\"",
-  "last_modified": "Tue, 15 Dec 2026 04:48:49 GMT"
+  "etag": "\"7517-662b21ab105d8-gzip\"",
+  "last_modified": "Tue, 15 Dec 2026 20:35:51 GMT"
  },
  "https://tricitiespride.ca/feed/": {
-  "last_modified": "Tue, 15 Dec 2026 16:25:36 GMT"
+  "last_modified": "Tue, 15 Dec 2026 23:41:31 GMT"
  },
  "https://vancouver.citynews.ca/?s=port+moody&feed=rss2": {
-  "etag": "\"6969fc4bcef9feb54cc1df227f5b907a\"",
-  "last_modified": "Tue, 15 Dec 2026 17:11:58 GMT"
+  "etag": "\"48dad103135497ae3695473a2ea3ad0a\"",
+  "last_modified": "Tue, 15 Dec 2026 23:57:36 GMT"
  },
  "https://weather.gc.ca/rss/alerts/49.283_-122.829_e.xml": {
   "etag": "W/\"5e1-rwjE9E+xWCJ+I1YA3LnKxConAGc-gzip\"",
   "last_modified": "Thu, 10 Dec 2026 09:10:23 GMT"
  },
  "https://www.biv.com/rss": {
-  "last_modified": "Tue, 15 Dec 2026 17:16:09 GMT"
+  "last_modified": "Wed, 16 Dec 2026 00:17:28 GMT"
  },
  "https://www.burkemountainnaturalists.ca/feed/": {
   "etag": "\"1f4144bb1d6540a6e83b8756ed2d506e\"",
   "last_modified": "Tue, 01 Dec 2026 16:17:03 GMT"
  },
  "https://www.freshetnews.ca/?s=%22port+moody%22&feed=rss2": {
-  "etag": "W/\"ee869b1ca9c310baa8e2f82bcf5a7ec1\"",
-  "last_modified": "Tue, 15 Dec 2026 17:00:53 GMT"
+  "etag": "W/\"2efd5bf30c5c10965def37349c780590\"",
+  "last_modified": "Tue, 15 Dec 2026 22:16:33 GMT"
  },
  "https://www.tricitieschamber.com/feed/": {
-  "etag": "W/\"2e6e69d2c84c6ed79c74b24d88165c5e\"",
-  "last_modified": "Tue, 15 Dec 2026 17:17:15 GMT"
+  "etag": "W/\"05f3caed9aedb376f0ce58af91d44e10\"",
+  "last_modified": "Tue, 15 Dec 2026 17:26:11 GMT"
  },
  "https://www.vancouverisawesome.com/rss/local-news": {
-  "last_modified": "Tue, 15 Dec 2026 17:17:28 GMT"
+  "last_modified": "Wed, 16 Dec 2026 00:17:31 GMT"
  }
 }
