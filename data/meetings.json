@@ -4942,11 +4942,16 @@
     "title": "Agenda (HTML)",
     "type": "Agenda",
     "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=e5849b43-cb73-4701-8d5b-7dc143dd1eed&Agenda=Agenda&lang=English"
+   },
+   {
+    "title": "Video",
+    "type": "Video",
+    "url": "https://pub-portmoody.escribemeetings.com/Players/ISIStandAlonePlayer.aspx?Id=e5849b43-cb73-4701-8d5b-7dc143dd1eed"
    }
   ],
   "end": "2026-12-15T20:00:00-07:00",
   "has_agenda": true,
-  "has_video": false,
+  "has_video": true,
   "id": "e5849b43-cb73-4701-8d5b-7dc143dd1eed",
   "location": "Electronic Webinar via Zoom",
   "name": "Special Council",
