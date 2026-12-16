@@ -1103,5 +1103,33 @@
   ],
   "title": "PMPL Book Club",
   "url": "https://portmoodylibrary.ca/events"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-25T17:00:00-07:00",
+  "id": "6eb98e670350e500",
+  "source": "library-events",
+  "start": "2027-01-25T16:00:00-07:00",
+  "tags": [
+   "Kids",
+   "Register for series"
+  ],
+  "title": "Book Buddies",
+  "url": "https://portmoodylibrary.ca/events"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-25T18:15:00-07:00",
+  "id": "946d05c82449f9dd",
+  "source": "library-events",
+  "start": "2027-01-25T17:15:00-07:00",
+  "tags": [
+   "Kids",
+   "Teens",
+   "Register for series",
+   "Waitlist"
+  ],
+  "title": "Anime and Manga Club",
+  "url": "https://portmoodylibrary.ca/events"
  }
 ]
