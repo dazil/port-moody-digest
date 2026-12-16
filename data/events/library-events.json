@@ -1,36 +1,6 @@
 [
  {
   "all_day": false,
-  "end": "2026-12-15T12:30:00-07:00",
-  "id": "72853dbe0e5dfa1f",
-  "source": "library-events",
-  "start": "2026-12-15T11:00:00-07:00",
-  "tags": [
-   "Adults",
-   "Seniors",
-   "Drop-in"
-  ],
-  "title": "English Practice Group: Beginners",
-  "url": "https://portmoodylibrary.ca/events"
- },
- {
-  "all_day": false,
-  "end": "2026-12-15T14:30:00-07:00",
-  "id": "b5e59ad6903ebacd",
-  "source": "library-events",
-  "start": "2026-12-15T13:00:00-07:00",
-  "tags": [
-   "Teens",
-   "Adults",
-   "Seniors",
-   "Registration required",
-   "Register"
-  ],
-  "title": "Perler Beads for Teens and Adults",
-  "url": "https://portmoodylibrary.ca/events"
- },
- {
-  "all_day": false,
   "end": "2026-12-16T12:00:00-07:00",
   "id": "1121bef40aac0dac",
   "source": "library-events",
