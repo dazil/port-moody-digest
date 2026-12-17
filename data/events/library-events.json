@@ -1102,5 +1102,31 @@
   ],
   "title": "Anime and Manga Club",
   "url": "https://portmoodylibrary.ca/events"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-25T19:30:00-07:00",
+  "id": "9181504129a16292",
+  "source": "library-events",
+  "start": "2027-01-25T18:30:00-07:00",
+  "tags": [
+   "Teens",
+   "Drop-in"
+  ],
+  "title": "Teen Advisory Group Meeting",
+  "url": "https://portmoodylibrary.ca/events"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-26T11:00:00-07:00",
+  "id": "b32395ed0f1eef33",
+  "source": "library-events",
+  "start": "2027-01-26T10:30:00-07:00",
+  "tags": [
+   "Families",
+   "Drop-in"
+  ],
+  "title": "Storytime",
+  "url": "https://portmoodylibrary.ca/events"
  }
 ]
