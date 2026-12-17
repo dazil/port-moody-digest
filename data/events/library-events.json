@@ -122,7 +122,8 @@
   "tags": [
    "Adults",
    "Seniors",
-   "Register for series"
+   "Register for series",
+   "Waitlist"
   ],
   "title": "English Practice Small Conversation Group",
   "url": "https://portmoodylibrary.ca/events"
@@ -271,7 +272,8 @@
   "tags": [
    "Adults",
    "Seniors",
-   "Register for series"
+   "Register for series",
+   "Waitlist"
   ],
   "title": "English Practice Small Conversation Group",
   "url": "https://portmoodylibrary.ca/events"
@@ -290,6 +292,19 @@
    "Waitlist"
   ],
   "title": "Scrapbooking",
+  "url": "https://portmoodylibrary.ca/events"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-08T17:00:00-07:00",
+  "id": "b10d1f7753f363f5",
+  "source": "library-events",
+  "start": "2027-01-08T16:00:00-07:00",
+  "tags": [
+   "Kids",
+   "Registration required"
+  ],
+  "title": "French Tutoring for Kids",
   "url": "https://portmoodylibrary.ca/events"
  },
  {
@@ -314,7 +329,8 @@
   "tags": [
    "Adults",
    "Seniors",
-   "Register for series"
+   "Register for series",
+   "Waitlist"
   ],
   "title": "English Practice Small Conversation Group",
   "url": "https://portmoodylibrary.ca/events"
@@ -345,7 +361,7 @@
    "Kids",
    "Teens",
    "Register for series",
-   "Waitlist"
+   "Register"
   ],
   "title": "Anime and Manga Club",
   "url": "https://portmoodylibrary.ca/events"
@@ -570,7 +586,8 @@
   "tags": [
    "Adults",
    "Seniors",
-   "Register for series"
+   "Register for series",
+   "Waitlist"
   ],
   "title": "English Practice Small Conversation Group",
   "url": "https://portmoodylibrary.ca/events"
@@ -695,7 +712,7 @@
    "Kids",
    "Teens",
    "Register for series",
-   "Waitlist"
+   "Register"
   ],
   "title": "Anime and Manga Club",
   "url": "https://portmoodylibrary.ca/events"
@@ -1055,7 +1072,8 @@
   "tags": [
    "Adults",
    "Seniors",
-   "Register for series"
+   "Register for series",
+   "Waitlist"
   ],
   "title": "English Practice Small Conversation Group",
   "url": "https://portmoodylibrary.ca/events"
@@ -1098,7 +1116,7 @@
    "Kids",
    "Teens",
    "Register for series",
-   "Waitlist"
+   "Register"
   ],
   "title": "Anime and Manga Club",
   "url": "https://portmoodylibrary.ca/events"
@@ -1114,19 +1132,6 @@
    "Drop-in"
   ],
   "title": "Teen Advisory Group Meeting",
-  "url": "https://portmoodylibrary.ca/events"
- },
- {
-  "all_day": false,
-  "end": "2027-01-26T11:00:00-07:00",
-  "id": "b32395ed0f1eef33",
-  "source": "library-events",
-  "start": "2027-01-26T10:30:00-07:00",
-  "tags": [
-   "Families",
-   "Drop-in"
-  ],
-  "title": "Storytime",
   "url": "https://portmoodylibrary.ca/events"
  }
 ]
