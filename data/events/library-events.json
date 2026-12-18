@@ -1,35 +1,6 @@
 [
  {
   "all_day": false,
-  "end": "2026-12-17T12:30:00-07:00",
-  "id": "b04a86ce2ca81714",
-  "source": "library-events",
-  "start": "2026-12-17T11:00:00-07:00",
-  "tags": [
-   "Adults",
-   "Seniors",
-   "Drop-in"
-  ],
-  "title": "English Practice Group: Beginners",
-  "url": "https://portmoodylibrary.ca/events"
- },
- {
-  "all_day": false,
-  "end": "2026-12-17T14:30:00-07:00",
-  "id": "44a0602a539facd9",
-  "source": "library-events",
-  "start": "2026-12-17T13:00:00-07:00",
-  "tags": [
-   "Adults",
-   "Seniors",
-   "Registration required",
-   "Register"
-  ],
-  "title": "Make A Puzzle for Adults",
-  "url": "https://portmoodylibrary.ca/events"
- },
- {
-  "all_day": false,
   "end": "2026-12-18T10:00:00-07:00",
   "id": "376709532fc7c682",
   "source": "library-events",
@@ -684,7 +655,8 @@
   "tags": [
    "Adults",
    "Seniors",
-   "Register for series"
+   "Register for series",
+   "Waitlist"
   ],
   "title": "English Practice Small Conversation Group",
   "url": "https://portmoodylibrary.ca/events"
@@ -727,7 +699,7 @@
    "Adults",
    "Seniors",
    "Registration required",
-   "Register"
+   "Waitlist"
   ],
   "title": "Evening Book Club",
   "url": "https://portmoodylibrary.ca/events"
@@ -1132,6 +1104,33 @@
    "Drop-in"
   ],
   "title": "Teen Advisory Group Meeting",
+  "url": "https://portmoodylibrary.ca/events"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-26T11:00:00-07:00",
+  "id": "b32395ed0f1eef33",
+  "source": "library-events",
+  "start": "2027-01-26T10:30:00-07:00",
+  "tags": [
+   "Families",
+   "Drop-in"
+  ],
+  "title": "Storytime",
+  "url": "https://portmoodylibrary.ca/events"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-26T12:30:00-07:00",
+  "id": "9aaf441c70643a42",
+  "source": "library-events",
+  "start": "2027-01-26T11:00:00-07:00",
+  "tags": [
+   "Adults",
+   "Seniors",
+   "Drop-in"
+  ],
+  "title": "English Practice Group: Beginners",
   "url": "https://portmoodylibrary.ca/events"
  }
 ]
