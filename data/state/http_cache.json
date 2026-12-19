@@ -27,15 +27,15 @@
   "last_modified": "Sat, 19 Dec 2026 02:13:38 GMT"
  },
  "https://vancouver.citynews.ca/?s=port+moody&feed=rss2": {
-  "etag": "\"b8c4f07a39c2ca96c23c8cd5d58b1134\"",
-  "last_modified": "Sat, 19 Dec 2026 05:25:24 GMT"
+  "etag": "\"08f6cdbe654680f992740ff9c0ae36ae\"",
+  "last_modified": "Sat, 19 Dec 2026 08:05:06 GMT"
  },
  "https://weather.gc.ca/rss/alerts/49.283_-122.829_e.xml": {
   "etag": "W/\"981-ZSXftR0m5UTC+V7U0uCOvLbh6nA-gzip\"",
   "last_modified": "Thu, 10 Dec 2026 09:10:23 GMT"
  },
  "https://www.biv.com/rss": {
-  "last_modified": "Sat, 19 Dec 2026 07:15:11 GMT"
+  "last_modified": "Sat, 19 Dec 2026 08:16:56 GMT"
  },
  "https://www.burkemountainnaturalists.ca/feed/": {
   "etag": "\"1f4144bb1d6540a6e83b8756ed2d506e\"",
@@ -50,6 +50,6 @@
   "last_modified": "Thu, 17 Dec 2026 16:14:09 GMT"
  },
  "https://www.vancouverisawesome.com/rss/local-news": {
-  "last_modified": "Sat, 19 Dec 2026 07:17:05 GMT"
+  "last_modified": "Sat, 19 Dec 2026 08:15:31 GMT"
  }
 }
