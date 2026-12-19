@@ -1,62 +1,6 @@
 [
  {
   "all_day": false,
-  "end": "2026-12-18T10:00:00-07:00",
-  "id": "376709532fc7c682",
-  "source": "library-events",
-  "start": "2026-12-18T09:30:00-07:00",
-  "tags": [
-   "Babies",
-   "Registration required"
-  ],
-  "title": "Baby Ornament Making",
-  "url": "https://portmoodylibrary.ca/events"
- },
- {
-  "all_day": false,
-  "end": "2026-12-18T11:00:00-07:00",
-  "id": "05012c145d7c4688",
-  "source": "library-events",
-  "start": "2026-12-18T10:30:00-07:00",
-  "tags": [
-   "Babies",
-   "Registration required"
-  ],
-  "title": "Baby Ornament Making",
-  "url": "https://portmoodylibrary.ca/events"
- },
- {
-  "all_day": false,
-  "end": "2026-12-18T13:00:00-07:00",
-  "id": "cee856824079885e",
-  "source": "library-events",
-  "start": "2026-12-18T12:00:00-07:00",
-  "tags": [
-   "Adults",
-   "Seniors",
-   "Register for series",
-   "Waitlist"
-  ],
-  "title": "English Practice Small Conversation Group",
-  "url": "https://portmoodylibrary.ca/events"
- },
- {
-  "all_day": false,
-  "end": "2026-12-18T14:30:00-07:00",
-  "id": "d4a100115520bbbc",
-  "source": "library-events",
-  "start": "2026-12-18T13:15:00-07:00",
-  "tags": [
-   "Adults",
-   "Seniors",
-   "Registration required",
-   "Waitlist"
-  ],
-  "title": "Winter Tea Tasting",
-  "url": "https://portmoodylibrary.ca/events"
- },
- {
-  "all_day": false,
   "end": "2026-12-30T14:30:00-07:00",
   "id": "d6bcd6df63a9c640",
   "source": "library-events",
@@ -108,7 +52,7 @@
    "Adults",
    "Seniors",
    "Registration required",
-   "Register"
+   "Waitlist"
   ],
   "title": "Perler Beads for Teens and Adults",
   "url": "https://portmoodylibrary.ca/events"
@@ -1130,6 +1074,63 @@
    "Drop-in"
   ],
   "title": "English Practice Group: Beginners",
+  "url": "https://portmoodylibrary.ca/events"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-26T14:30:00-07:00",
+  "id": "864c02d43e0aebea",
+  "source": "library-events",
+  "start": "2027-01-26T13:00:00-07:00",
+  "tags": [
+   "Adults",
+   "Seniors",
+   "Register for series",
+   "Register"
+  ],
+  "title": "English Learners' Book Club",
+  "url": "https://portmoodylibrary.ca/events"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-26T17:00:00-07:00",
+  "id": "5c81d864b0e7330b",
+  "source": "library-events",
+  "start": "2027-01-26T16:00:00-07:00",
+  "tags": [
+   "Kids",
+   "Register for series"
+  ],
+  "title": "Book Buddies",
+  "url": "https://portmoodylibrary.ca/events"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-26T18:15:00-07:00",
+  "id": "55b1b530ac8b0bab",
+  "source": "library-events",
+  "start": "2027-01-26T17:15:00-07:00",
+  "tags": [
+   "Teens",
+   "Registration required",
+   "Register"
+  ],
+  "title": "Teen Writing Club",
+  "url": "https://portmoodylibrary.ca/events"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-26T20:00:00-07:00",
+  "id": "078d5210492845cf",
+  "source": "library-events",
+  "start": "2027-01-26T18:30:00-07:00",
+  "tags": [
+   "Adults",
+   "Seniors",
+   "Registration required",
+   "Waitlist"
+  ],
+  "title": "Make a Macramé Bookmark",
   "url": "https://portmoodylibrary.ca/events"
  }
 ]
