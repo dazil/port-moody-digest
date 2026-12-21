@@ -1,7 +1,7 @@
 {
  "https://globalnews.ca/bc/feed/": {
-  "etag": "W/\"55db0084e3bd469078ed7b56476aa24f\"",
-  "last_modified": "Mon, 21 Dec 2026 15:02:51 GMT"
+  "etag": "W/\"8a896bc8dfca6c3f2aea38a3b93d14c8\"",
+  "last_modified": "Mon, 21 Dec 2026 16:02:44 GMT"
  },
  "https://mossomcreek.org/feed/": {
   "etag": "\"193b421f931db22075d8090b4eb91938\"",
@@ -16,8 +16,8 @@
   "last_modified": "Sat, 05 Dec 2026 21:53:11 GMT"
  },
  "https://storeys.com/feeds/feed.rss": {
-  "etag": "\"c2a69e763df3f71b0c3052f3b4c33702\"",
-  "last_modified": "Thu, 17 Dec 2026 14:14:02 GMT"
+  "etag": "\"6957c76f4603ad564e9a4a5fb558dcc6\"",
+  "last_modified": "Mon, 21 Dec 2026 15:25:03 GMT"
  },
  "https://thetyee.ca/rss2.xml": {
   "etag": "\"6f45-6631d1967ce47-gzip\"",
@@ -27,29 +27,29 @@
   "last_modified": "Mon, 21 Dec 2026 14:43:05 GMT"
  },
  "https://vancouver.citynews.ca/?s=port+moody&feed=rss2": {
-  "etag": "\"8db2fbd1d9de0d29d403a9e90666279c\"",
-  "last_modified": "Mon, 21 Dec 2026 15:12:56 GMT"
+  "etag": "\"9143ec65d0ebf8ec04cf8a7342142b5c\"",
+  "last_modified": "Mon, 21 Dec 2026 15:51:26 GMT"
  },
  "https://weather.gc.ca/rss/alerts/49.283_-122.829_e.xml": {
   "etag": "W/\"6e4-HsTqIgQk5uMBI1KIy64/COqtKxs-gzip\"",
   "last_modified": "Thu, 10 Dec 2026 09:10:23 GMT"
  },
  "https://www.biv.com/rss": {
-  "last_modified": "Mon, 21 Dec 2026 15:16:46 GMT"
+  "last_modified": "Mon, 21 Dec 2026 16:16:07 GMT"
  },
  "https://www.burkemountainnaturalists.ca/feed/": {
   "etag": "\"1f4144bb1d6540a6e83b8756ed2d506e\"",
   "last_modified": "Tue, 01 Dec 2026 16:17:03 GMT"
  },
  "https://www.freshetnews.ca/?s=%22port+moody%22&feed=rss2": {
-  "etag": "W/\"523f82b10c7edd8e0672397832cc1c30\"",
-  "last_modified": "Mon, 21 Dec 2026 03:00:06 GMT"
+  "etag": "W/\"436c501bc3ea63bfe6b468702e2cc5f9\"",
+  "last_modified": "Mon, 21 Dec 2026 16:00:42 GMT"
  },
  "https://www.tricitieschamber.com/feed/": {
   "etag": "W/\"a8bf6ff38afb6addccedcc473a03c535\"",
   "last_modified": "Thu, 17 Dec 2026 16:14:09 GMT"
  },
  "https://www.vancouverisawesome.com/rss/local-news": {
-  "last_modified": "Mon, 21 Dec 2026 15:15:45 GMT"
+  "last_modified": "Mon, 21 Dec 2026 16:17:13 GMT"
  }
 }
