@@ -1,1 +1,5 @@
-{}
+{
+ "weather-alerts": {
+  "error": "RemoteProtocolError"
+ }
+}
