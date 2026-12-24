@@ -1,7 +1,7 @@
 {
  "https://globalnews.ca/bc/feed/": {
-  "etag": "W/\"f995c1ce191b46295585d0a1c974ac29\"",
-  "last_modified": "Thu, 24 Dec 2026 04:04:58 GMT"
+  "etag": "W/\"d25c3ef2716fb638dbe8765ad3e56198\"",
+  "last_modified": "Thu, 24 Dec 2026 05:29:47 GMT"
  },
  "https://mossomcreek.org/feed/": {
   "etag": "\"193b421f931db22075d8090b4eb91938\"",
@@ -12,8 +12,8 @@
   "last_modified": "Mon, 26 Oct 2026 19:35:09 GMT"
  },
  "https://soroptimisttricities.org/feed/": {
-  "etag": "\"062af0c20f4679f1d3f2d2350b888ca3\"",
-  "last_modified": "Sat, 05 Dec 2026 21:53:11 GMT"
+  "etag": "\"b76c80a91f8755c3df3ae231d09efcfc\"",
+  "last_modified": "Thu, 24 Dec 2026 05:28:04 GMT"
  },
  "https://storeys.com/feeds/feed.rss": {
   "etag": "\"5574131929354706360526527c315f7b\"",
@@ -24,7 +24,7 @@
   "last_modified": "Thu, 24 Dec 2026 04:37:09 GMT"
  },
  "https://tricitiespride.ca/feed/": {
-  "last_modified": "Thu, 24 Dec 2026 04:29:55 GMT"
+  "last_modified": "Thu, 24 Dec 2026 05:31:13 GMT"
  },
  "https://vancouver.citynews.ca/?s=port+moody&feed=rss2": {
   "etag": "\"e0dfc2339ed8929bb297e82e1b8d22a7\"",
@@ -35,21 +35,21 @@
   "last_modified": "Thu, 10 Dec 2026 09:10:23 GMT"
  },
  "https://www.biv.com/rss": {
-  "last_modified": "Thu, 24 Dec 2026 05:16:11 GMT"
+  "last_modified": "Thu, 24 Dec 2026 06:15:48 GMT"
  },
  "https://www.burkemountainnaturalists.ca/feed/": {
   "etag": "\"1f4144bb1d6540a6e83b8756ed2d506e\"",
   "last_modified": "Tue, 01 Dec 2026 16:17:03 GMT"
  },
  "https://www.freshetnews.ca/?s=%22port+moody%22&feed=rss2": {
-  "etag": "W/\"30674420c1358421b95aeece278a6793\"",
-  "last_modified": "Thu, 24 Dec 2026 03:00:19 GMT"
+  "etag": "W/\"e4580df7754b27a18d4dbddf2a265f2d\"",
+  "last_modified": "Thu, 24 Dec 2026 05:38:54 GMT"
  },
  "https://www.tricitieschamber.com/feed/": {
   "etag": "W/\"a8bf6ff38afb6addccedcc473a03c535\"",
   "last_modified": "Thu, 17 Dec 2026 16:14:09 GMT"
  },
  "https://www.vancouverisawesome.com/rss/local-news": {
-  "last_modified": "Thu, 24 Dec 2026 05:15:33 GMT"
+  "last_modified": "Thu, 24 Dec 2026 06:15:59 GMT"
  }
 }
