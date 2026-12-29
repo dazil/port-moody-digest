@@ -1,10 +1,11 @@
+import json
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 import pytest
 
 from digest import build, config, store
-from digest.adapters import escribe, rss, sd43
+from digest.adapters import escribe, events, rss, sd43
 
 TZ = ZoneInfo("America/Vancouver")
 NOW = datetime(2026, 12, 5, 12, 0, tzinfo=timezone.utc)
@@ -280,3 +281,34 @@ def test_home_items_drop_old_posts_and_limit_each_source():
     assert [i["title"] for i in build.home_items({"id": "community", "entries": entries}, NOW)] == ["1", "2", "4"]
     news = [post("What’s On: Dec. 22"), post("Story")]
     assert [i["title"] for i in build.home_items({"id": "news", "entries": news}, NOW)] == ["Story"]
+
+
+def tribe_event(title, **over):
+    return {"title": title, "url": "https://example.ca/e", "start_date": "2026-12-31 19:30:00", "end_date": "2026-12-31 22:30:00",
+            "utc_start_date": "2027-01-01 02:30:00", "all_day": False, "categories": [], "venue": [], **over}
+
+
+def test_tribe_events_use_local_time_and_filters():
+    page = json.dumps({"events": [
+        tribe_event("Rock &amp; Roll"), tribe_event("Class", categories=[{"name": "Adult Art Program"}]),
+        tribe_event("Duplicate", venue={"venue": "Evergreen Arts"}), tribe_event("Bad link", url="javascript:x")]})
+    src = source(exclude_categories=["Adult Art Program"], exclude_venues=["Evergreen Arts"])
+    [e] = events.parse_tribe(page, src, TZ, NOW.date())
+    assert e["title"] == "Rock & Roll" and e["start"].startswith("2026-12-31T19:30:00")
+
+
+def test_ldjson_events_skip_broken_blocks():
+    block = '<script type="application/ld+json">%s</script>'
+    all_day = {"@type": "Event", "name": "Bird count", "url": "https://example.ca/c", "startDate": "2027-01-02T00:00:00"}
+    page = block % "{oops" + block % json.dumps(all_day) + block % json.dumps({"@type": "Event", "name": "Bird walk", "url": "https://example.ca/b",
+                                                 "startDate": "2026-12-08T12:30:00-07:00"})
+    count, walk = events.parse_ldjson(page, source(), TZ, NOW.date())
+    assert (count["title"], count["all_day"], count["start"]) == ("Bird count", True, "2027-01-02")
+    assert (walk["title"], walk["all_day"]) == ("Bird walk", False)
+
+
+def test_home_events_limit_neighbouring_towns():
+    def e(title, nearby):
+        return {"title": title, "nearby": nearby}
+    days = [{"day": 1, "events": [e("n1", True), e("n2", True), e("n3", True), e("local", False)]}]
+    assert [x["title"] for x in build.home_events(days)] == ["n1", "n2", "local"]

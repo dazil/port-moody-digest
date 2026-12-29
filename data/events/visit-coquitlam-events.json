@@ -1,0 +1,42 @@
+[
+ {
+  "all_day": false,
+  "end": "2027-01-10T16:00:00-07:00",
+  "id": "43aba04ae58f0892",
+  "source": "visit-coquitlam-events",
+  "start": "2027-01-09T09:00:00-07:00",
+  "tags": [],
+  "title": "Kin Club Christmas Tree Chipping",
+  "url": "https://visitcoquitlam.ca/event/kin-club-christmas-tree-chipping/"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-10T16:00:00-07:00",
+  "id": "2704e37587a99d58",
+  "source": "visit-coquitlam-events",
+  "start": "2027-01-09T10:00:00-07:00",
+  "tags": [],
+  "title": "Friends of Mundy Park Christmas Tree Chipping",
+  "url": "https://visitcoquitlam.ca/event/friends-of-mundy-park-christmas-tree-chipping-6/"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-09T20:00:00-07:00",
+  "id": "84ea226f900a9cfe",
+  "source": "visit-coquitlam-events",
+  "start": "2027-01-09T17:00:00-07:00",
+  "tags": [],
+  "title": "Light up the Lake – Lights at Lafarge",
+  "url": "https://visitcoquitlam.ca/event/light-up-the-lake-lights-at-lafarge/"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-16T21:30:00-07:00",
+  "id": "c5127b287d5e3b3b",
+  "source": "visit-coquitlam-events",
+  "start": "2027-01-16T19:30:00-07:00",
+  "tags": [],
+  "title": "A Celebration of Robbie Burns with Blackthorn – Place des Arts",
+  "url": "https://visitcoquitlam.ca/event/a-celebration-of-robbie-burns-with-blackthorn-place-des-arts/"
+ }
+]

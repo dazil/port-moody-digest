@@ -139,10 +139,12 @@ Settings → Pages.
   page text only, which is often thin. Ask the City for document access when requesting permission.
 - **Decisions come from the City's Council Highlights page**, which covers Regular Council meetings
   only; committee meetings have no decisions shown.
-- **Events come from the library and PoMoArts pages plus council meetings.** The City's own events
-  calendar (`ecalendar.portmoody.ca`) returns 403 to the crawler, so City-run events are missing
-  until the City allows access. Event parsers are per-site (`digest/adapters/events.py`) and will
-  break if those sites change their markup; a broken one shows as a warning in the log.
+- **Events** come from the library, PoMoArts, Evergreen Cultural Centre, Visit Coquitlam, Burke Mountain
+  Naturalists and public council meetings. Sources marked `nearby: true` are outside Port Moody and limited
+  on the home page. The City's own calendar (`ecalendar.portmoody.ca`) returns 403 to the crawler, so
+  City-run events are missing until the City allows access. Any WordPress site using The Events Calendar can
+  be added with `parser: tribe`; the library and PoMoArts parsers (`digest/adapters/events.py`) are
+  per-site and will break if those sites change their markup.
 - Built so far: headlines and links, a 12-month meeting archive with agenda items, decisions and
   summaries, an events calendar, a weekly email. Not built yet: social posts, development
   applications, volunteer directory, event submissions, summaries from staff reports or video.

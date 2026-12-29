@@ -15,6 +15,7 @@ HOME_SMALL = 3
 HOME_PER_SOURCE = 2         # in the small sections, so one busy source cannot fill them
 HOME_MAX_AGE = timedelta(days=60)
 HOME_EVENTS = 5
+HOME_NEARBY_EVENTS = 2      # of those, at most this many from outside the municipality
 WHATS_ON = ("what’s on", "what's on")
 HOME_DECISIONS = 4
 SECTION_PAGE_LIMIT = 250
@@ -71,6 +72,21 @@ def home_items(section: dict, now: datetime) -> list[dict]:
         per_source[i["source"]] = per_source.get(i["source"], 0) + 1
         if section["id"] in HOME_PER_SECTION or per_source[i["source"]] <= HOME_PER_SOURCE:
             shown.append(i)
+    return shown
+
+
+def home_events(event_days: list[dict]) -> list[dict]:
+    """The next few events in date order, with only a couple from neighbouring towns."""
+    shown, nearby = [], 0
+    for day in event_days:
+        for e in day["events"]:
+            if e["nearby"]:
+                if nearby == HOME_NEARBY_EVENTS:
+                    continue
+                nearby += 1
+            shown.append({**e, "day": day["day"]})
+            if len(shown) == HOME_EVENTS:
+                return shown
     return shown
 
 
@@ -167,13 +183,14 @@ def gather(now: datetime | None = None) -> dict:
                 last = datetime.fromisoformat(e["end"]).date() if e["all_day"] and e["end"] else day
                 if last >= today:
                     events.append({**e, "day": max(day, today), "time": None if e["all_day"] else start.astimezone(tz),
-                                   "source_name": s["name"], "internal": False})
+                                   "source_name": s["name"], "internal": False,
+                                   "nearby": s.get("nearby", False)})
     for m in upcoming:
         if m["closed"]:
             continue
         events.append({"title": m["name"], "url": f"meetings/{m['id']}/index.html", "day": m["local"].date(),
                        "time": m["local"], "tags": ["City Hall"], "source_name": "City of Port Moody",
-                       "internal": True})
+                       "internal": True, "nearby": False})
     events.sort(key=lambda e: (e["day"], e["time"] is None, e["time"] or now, e["title"]))
     event_days = []
     for e in events:
@@ -234,7 +251,7 @@ def build_site() -> None:
     render("index.html", "index.html", root="", alerts=data["alerts"], next_meeting=next_meeting,
            decisions=home_decisions(past, data["now"]),
            last_decided=next((m for m in past if m["decisions"]), None),
-           events=[{**e, "day": d["day"]} for d in event_days for e in d["events"]][:HOME_EVENTS],
+           events=home_events(event_days),
            home={sec["id"]: home_items(sec, data["now"]) for sec in sections})
     for m in meetings:
         render("meeting.html", f"meetings/{m['id']}/index.html", root="../../", m=m)

@@ -4,6 +4,8 @@ Each parser is specific to one site's markup and returns only what a calendar
 needs: title, when, and a link back to the organizer's page.
 """
 
+import html
+import json
 import re
 from datetime import date, datetime, timedelta
 from urllib.parse import urljoin
@@ -87,7 +89,58 @@ def parse_pomoarts(page: str, source: dict, tz: ZoneInfo, today: date) -> list[d
     return events
 
 
-PARSERS = {"pmpl": parse_pmpl, "pomoarts": parse_pomoarts}
+def _link(url: str) -> str | None:
+    return url if (url or "").startswith(("http://", "https://")) else None
+
+
+def parse_tribe(page: str, source: dict, tz: ZoneInfo, today: date) -> list[dict]:
+    """The Events Calendar, a common WordPress plugin, through its public JSON listing.
+
+    Optional per-source filters: exclude_categories, and exclude_venues for events
+    that another source already lists.
+    """
+    skip_categories = set(source.get("exclude_categories", []))
+    skip_venues = set(source.get("exclude_venues", []))
+    events = []
+    for e in json.loads(page)["events"]:
+        tags = [html.unescape(c["name"]) for c in e.get("categories") or []]
+        venue = e.get("venue") if isinstance(e.get("venue"), dict) else {}
+        title, url = " ".join(html.unescape(e.get("title") or "").split()), _link(e.get("url"))
+        if not title or not url or skip_categories & set(tags) or html.unescape(venue.get("venue") or "") in skip_venues:
+            continue
+        # Local times: the site's UTC fields have been seen to use an outdated offset.
+        start, end = (datetime.fromisoformat(e[k]).replace(tzinfo=tz) for k in ("start_date", "end_date"))
+        if e.get("all_day"):
+            start, end = start.date(), end.date()
+        events.append(_event(source, title, url, start, end))
+    return events
+
+
+def parse_ldjson(page: str, source: dict, tz: ZoneInfo, today: date) -> list[dict]:
+    """schema.org Event blocks embedded in a calendar page."""
+    events = []
+    for script in BeautifulSoup(page, "html.parser").find_all("script", type="application/ld+json"):
+        try:
+            data = json.loads(script.get_text(), strict=False)
+        except ValueError:
+            continue
+        for e in data if isinstance(data, list) else [data]:
+            if not isinstance(e, dict) or not str(e.get("@type", "")).endswith("Event"):
+                continue
+            title, url = " ".join(html.unescape(e.get("name") or "").split()), _link(e.get("url"))
+            try:
+                start = datetime.fromisoformat(e["startDate"])
+            except (KeyError, TypeError, ValueError):
+                continue
+            start = start.astimezone(tz) if start.tzinfo else start.replace(tzinfo=tz)
+            if start.hour == start.minute == 0:      # midnight is how these pages mark an all-day event
+                start = start.date()
+            if title and url:
+                events.append(_event(source, title, url, start))
+    return events
+
+
+PARSERS = {"pmpl": parse_pmpl, "pomoarts": parse_pomoarts, "tribe": parse_tribe, "ldjson": parse_ldjson}
 
 
 def fetch(fetcher, source: dict, tz: ZoneInfo, now: datetime) -> list[dict]:

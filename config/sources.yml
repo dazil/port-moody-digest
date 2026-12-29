@@ -90,6 +90,44 @@ sources:
     permission: not-required
     terms: Event name and date only, linked to the PoMoArts event page. No images are taken.
 
+  - id: evergreen-events
+    name: Evergreen Cultural Centre, Coquitlam
+    homepage: https://evergreenarts.ca/calendar/
+    type: events
+    parser: tribe
+    url: https://evergreenarts.ca/wp-json/tribe/events/v1/events?per_page=50
+    exclude_categories: [Adult Art Program, Youth Arts Program]
+    nearby: true
+    section: events
+    enabled: true
+    permission: not-required
+    terms: Event name, time and link only. Multi-week classes are left out.
+
+  - id: visit-coquitlam-events
+    name: Visit Coquitlam
+    homepage: https://visitcoquitlam.ca/events
+    type: events
+    parser: tribe
+    url: https://visitcoquitlam.ca/wp-json/tribe/events/v1/events?per_page=50
+    exclude_venues: [Evergreen Arts]      # listed by the venue itself, above
+    nearby: true
+    section: events
+    enabled: true
+    permission: not-required
+    terms: Event name, time and link only.
+
+  - id: burke-naturalists-events
+    name: Burke Mountain Naturalists
+    homepage: https://www.burkemountainnaturalists.ca/events-calendar/
+    type: events
+    parser: ldjson
+    url: https://www.burkemountainnaturalists.ca/events-calendar/
+    nearby: true
+    section: events
+    enabled: true
+    permission: not-required
+    terms: Event name, time and link only.
+
   - id: city-calendar
     name: City of Port Moody – Events calendar
     homepage: https://ecalendar.portmoody.ca/
