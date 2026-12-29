@@ -59,7 +59,7 @@ python3 -m http.server -d dist 8000            # preview at http://localhost:800
 
 - `config/site.yml` – site name, owner, timezone, crawler user agent, local keywords, sections, and
   the `ai` block (on/off, model, effort, maximum model calls per run).
-  **Before launch, fill in `owner.name`.** `base_url` assumes the domain `pomodigest.ca`.
+  `owner.name` is optional for the site (the About page then says "a resident") but required for the email.
 - `config/sources.yml` – the source registry. Each source has an `enabled` flag, a `permission`
   status and a `terms` note; all of it is shown on the public Sources page.
 
@@ -95,10 +95,10 @@ The hourly job runs on the host that holds the Claude Code login (currently ubun
 `data/` and pushes them. If the host is off, nothing updates.
 
 `.github/workflows/update.yml` runs the tests on every push and, once publishing is switched on,
-builds and deploys `dist/` to GitHub Pages from the pushed data. The repo is private and the site is
-not published yet. To publish: make the repo public, set Settings → Pages → Source to "GitHub
-Actions", set the custom domain to `pomodigest.ca` (DNS as in GitHub's Pages docs), and add the
-repository variable `DEPLOY_PAGES` = `true`. Making the repo public exposes its whole history.
+builds and deploys `dist/` to GitHub Pages from the pushed data. The site is published at
+<https://pomodigest.ca> (domain and DNS at Cloudflare, records set to "DNS only"). To stop publishing,
+set the repository variable `DEPLOY_PAGES` to `false`; to take the site down, also unpublish it under
+Settings → Pages.
 
 ## Notes
 
@@ -107,7 +107,7 @@ repository variable `DEPLOY_PAGES` = `true`. Making the repo public exposes its 
   Dispatch or Daily Hive without written permission.
 - **Tri-Cities Pride is paused** (2026-12-29): its site appears hacked and its feed is full of casino
   spam. The spam headlines remain in `data/` history. Re-enable once the feed is clean.
-- **Terms still to read before launch:** sources marked `permission: unreviewed` (Global, CityNews,
+- **Terms still to read** (kept on at launch by the owner's decision): sources marked `permission: unreviewed` (Global, CityNews,
   The Tyee, BIV, Storeys, Vancouver Is Awesome).
 - **Permission requests to send:** Tri-Cities Dispatch, Freshet News (for future summaries), City of
   Port Moody (summaries of web content and council documents), Community Volunteer Connections.
@@ -140,4 +140,4 @@ repository variable `DEPLOY_PAGES` = `true`. Making the repo public exposes its 
 ---
 Documented: 2026-12-05
 Last verified: 2026-12-29
-Status: experimental
+Status: active

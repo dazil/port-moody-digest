@@ -164,7 +164,7 @@ sources:
     filter: keywords
     enabled: true
     permission: unreviewed
-    terms: Headline and link only. Full terms of use still to be reviewed before launch.
+    terms: Headline and link only. Full terms of use still to be reviewed.
 
   - id: citynews
     name: CityNews Vancouver
