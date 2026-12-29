@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block title %}Contact · {{ site.name }}{% endblock %}
+{% block main %}
+<h1>Contact and feedback</h1>
+<p>Report a mistake, suggest a source, ask for a headline to be removed, or tell us what would make this
+more useful.</p>
+<form class="contact" method="post" action="https://api.web3forms.com/submit">
+  <input type="hidden" name="access_key" value="{{ site.contact_form.access_key }}">
+  <input type="hidden" name="subject" value="{{ site.name }}: website message">
+  <input type="hidden" name="from_name" value="{{ site.name }}">
+  <input type="hidden" name="redirect" value="{{ site.base_url }}/contact/thanks/index.html">
+  <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+  <label for="c-topic">What is this about?</label>
+  <select id="c-topic" name="topic">
+    <option>Feedback or idea</option>
+    <option>Correction</option>
+    <option>Suggest a source or event</option>
+    <option>Removal request or right of reply</option>
+    <option>Something else</option>
+  </select>
+
+  <label for="c-message">Message</label>
+  <textarea id="c-message" name="message" required maxlength="5000"></textarea>
+
+  <label for="c-page">Page or headline <span class="hint">(optional)</span></label>
+  <input type="text" id="c-page" name="page" maxlength="500">
+
+  <label for="c-name">Your name <span class="hint">(optional)</span></label>
+  <input type="text" id="c-name" name="name" autocomplete="name" maxlength="200">
+
+  <label for="c-email">Your email <span class="hint">(optional, needed if you want a reply)</span></label>
+  <input type="email" id="c-email" name="email" autocomplete="email" maxlength="254">
+
+  <button type="submit">Send message</button>
+</form>
+<p class="note">Your message is delivered by <a href="https://web3forms.com" rel="noopener">Web3Forms</a> and
+used only to respond to you and improve this site. {{ site.name }} is not the City of
+{{ site.municipality }}: to reach the City or Council, contact them directly.</p>
+{% endblock %}

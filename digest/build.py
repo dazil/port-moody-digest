@@ -129,6 +129,13 @@ def gather(now: datetime | None = None) -> dict:
             "whats_on": whats_on}
 
 
+def contact_link(site: dict, prefix: str) -> str:
+    """The contact page if the form is set up, otherwise the fallback address."""
+    if (site.get("contact_form") or {}).get("access_key"):
+        return f"{prefix}contact/index.html"
+    return site["owner"].get("contact_url") or ""
+
+
 def template_env() -> Environment:
     env = Environment(loader=FileSystemLoader(TEMPLATE_DIR),
                       autoescape=select_autoescape(["html", "xml"]),
@@ -156,6 +163,7 @@ def build_site() -> None:
     def render(template: str, out: str, **ctx) -> None:
         path = DIST_DIR / out
         path.parent.mkdir(parents=True, exist_ok=True)
+        ctx["contact"] = contact_link(site, ctx["root"])
         path.write_text(env.get_template(template).render(**common, **ctx), encoding="utf-8")
 
     render("events.html", "events/index.html", root="../", event_days=event_days, whats_on=whats_on,
@@ -176,6 +184,9 @@ def build_site() -> None:
            status=data["status"], meeting_count=len(meetings))
     if site.get("newsletter", {}).get("username"):
         render("subscribe.html", "subscribe/index.html", root="../")
+    if (site.get("contact_form") or {}).get("access_key"):
+        render("contact.html", "contact/index.html", root="../")
+        render("thanks.html", "contact/thanks/index.html", root="../../")
     render("about.html", "about/index.html", root="../")
 
     feed_items = sorted((i for sec in sections for i in sec["entries"]),

@@ -36,6 +36,8 @@
      <a href="{{ root }}sources/index.html">All sources are credited</a>.</p>
   <p>Updated {{ now|day }} at {{ now|time }} ·
      <a href="{{ root }}about/index.html">How this works, corrections and removal requests</a> ·
+     {% if contact %}<a href="{{ contact }}">Contact and feedback</a> ·{% endif %}
+
      <a href="{{ root }}feed.xml">RSS</a>{% if site.repo_url %} ·
      <a href="{{ site.repo_url }}">Source code (MIT)</a>{% endif %}</p>
 </footer>

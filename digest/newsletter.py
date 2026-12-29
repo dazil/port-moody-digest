@@ -35,7 +35,7 @@ def due_issue(settings: dict, local_now: datetime) -> str | None:
 def missing_settings(site: dict) -> list[str]:
     """Settings without which an email would be unlawful or have broken links."""
     needed = {"base_url": site.get("base_url"), "owner.name": site["owner"].get("name"),
-              "owner.contact_url": site["owner"].get("contact_url"),
+              "owner.contact_url": build.contact_link(site, "/"),
               "newsletter.username": site["newsletter"].get("username"),
               "newsletter.mailing_address": site["newsletter"].get("mailing_address")}
     return [name for name, value in needed.items() if not value]
@@ -77,7 +77,8 @@ def compose(data: dict, already_decided: list[str]) -> dict | None:
     site = data["site"]
     local = now.astimezone(tz)
     body = env.get_template("newsletter.html").render(
-        site=site, base=site["base_url"].rstrip("/"), meetings=meetings, decided=decided,
+        site=site, base=site["base_url"].rstrip("/"),
+        contact=build.contact_link(site, site["base_url"].rstrip("/") + "/"), meetings=meetings, decided=decided,
         sections=sections, event_days=event_days)
     return {"subject": f"{site['name']}: {local:%B} {local.day}, {local.year}", "body": body,
             "decided_ids": [m["id"] for m in decided]}

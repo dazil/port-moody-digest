@@ -66,6 +66,13 @@ python3 -m http.server -d dist 8000            # preview at http://localhost:800
 To add a source, add an entry to `sources.yml`. To include a source that is waiting on permission,
 set `enabled: true` and `permission: granted` once consent is in writing.
 
+## Contact form
+
+`/contact/` posts to [Web3Forms](https://web3forms.com), which emails each message to the owner. Create an
+access key there with the address that should receive messages, and set `contact_form.access_key`. The key
+is public by design; **the address itself must never appear in this repo or on the site.** Without a key
+the page is not built and contact links go to `owner.contact_url`.
+
 ## Weekly email
 
 [Buttondown](https://buttondown.com) holds the subscriber list, confirms signups (double opt-in) and

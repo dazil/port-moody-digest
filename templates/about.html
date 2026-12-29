@@ -41,7 +41,7 @@ impossible. If a summary is wrong, please say so and it will be corrected and th
 <h2>Corrections, removal and right of reply</h2>
 <p>If something here is wrong, links to the wrong place, or you are a publisher who wants your
 headlines removed, tell us and it will be fixed or removed promptly.
-{% if site.owner.contact_url %}<a href="{{ site.owner.contact_url }}">Contact and corrections</a>.{% endif %}</p>
+{% if contact %}<a href="{{ contact }}">Contact and corrections</a>.{% endif %}</p>
 
 <h2>Who is responsible</h2>
 <p>{% if site.owner.name %}{{ site.name }} is run by {{ site.owner.name }}, a {{ site.municipality }} resident.{% else %}{{ site.name }} is run by a {{ site.municipality }} resident.{% endif %}

@@ -16,6 +16,12 @@ owner:
   name: ""            # TODO: set before launch
   contact_url: "https://github.com/dazil/port-moody-digest/issues"
 
+# Contact form, delivered by Web3Forms (https://web3forms.com). The access key is
+# meant to be public. The address it delivers to is known only to Web3Forms:
+# never write it in this repo. Until a key is set, contact links use contact_url.
+contact_form:
+  access_key: "f1065582-b062-412c-9e87-5c10e012888e"
+
 repo_url: "https://github.com/dazil/port-moody-digest"
 
 bot:
