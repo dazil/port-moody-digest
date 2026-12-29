@@ -66,15 +66,15 @@ def _meeting_view(m: dict, tz: ZoneInfo, cutoff: datetime, video_base: str) -> d
     }
 
 
-def build_site() -> None:
+def gather(now: datetime | None = None) -> dict:
+    """Everything the templates need, read from config/ and data/."""
     site = config.load_site()
     sources = config.load_sources()
     tz = ZoneInfo(site["timezone"])
-    now = datetime.now(timezone.utc)
+    now = now or datetime.now(timezone.utc)
     by_id = {s["id"]: s for s in sources}
     status = store.load_state("status")
 
-    # -- gather ---------------------------------------------------------------
     by_section: dict[str, list[dict]] = {}
     counts: dict[str, int] = {}
     for s in sources:
@@ -123,7 +123,13 @@ def build_site() -> None:
         event_days[-1]["events"].append(e)
     whats_on = next((i for i in by_section.get("news", []) if i["title"].lower().startswith(("what’s on", "what's on"))), None)
 
-    # -- render ---------------------------------------------------------------
+    return {"site": site, "sources": sources, "tz": tz, "now": now, "by_id": by_id, "status": status,
+            "counts": counts, "alerts": alerts, "meetings": meetings, "upcoming": upcoming, "past": past,
+            "meeting_source": meeting_source, "sections": sections, "event_days": event_days,
+            "whats_on": whats_on}
+
+
+def template_env() -> Environment:
     env = Environment(loader=FileSystemLoader(TEMPLATE_DIR),
                       autoescape=select_autoescape(["html", "xml"]),
                       trim_blocks=True, lstrip_blocks=True)
@@ -131,8 +137,17 @@ def build_site() -> None:
     env.filters["longday"] = lambda d: f"{d:%A}, {d:%B} {d.day}"
     env.filters["time"] = lambda d: f"{d:%I:%M %p}".lstrip("0").lower()
     env.filters["rfc822"] = format_datetime
+    return env
 
-    common = {"site": site, "now": now.astimezone(tz), "sections": sections}
+
+def build_site() -> None:
+    data = gather()
+    site, sources, sections = data["site"], data["sources"], data["sections"]
+    meetings, upcoming, past = data["meetings"], data["upcoming"], data["past"]
+    event_days, whats_on = data["event_days"], data["whats_on"]
+    env = template_env()
+
+    common = {"site": site, "now": data["now"].astimezone(data["tz"]), "sections": sections}
 
     if DIST_DIR.exists():
         shutil.rmtree(DIST_DIR)
@@ -145,7 +160,7 @@ def build_site() -> None:
 
     render("events.html", "events/index.html", root="../", event_days=event_days, whats_on=whats_on,
            event_sources=[s for s in sources if s["type"] == "events"])
-    render("index.html", "index.html", root="", alerts=alerts, upcoming=upcoming[:5],
+    render("index.html", "index.html", root="", alerts=data["alerts"], upcoming=upcoming[:5],
            event_days=event_days[:3], whats_on=whats_on,
            recent=past[:4], per_section=HOME_PER_SECTION,
            next_meeting=next((m for m in upcoming if m["entries"]), upcoming[0] if upcoming else None),
@@ -156,14 +171,16 @@ def build_site() -> None:
         render("section.html", f"{sec['id']}/index.html", root="../", section=sec,
                limit=SECTION_PAGE_LIMIT)
     render("meetings.html", "meetings/index.html", root="../", upcoming=upcoming, past=past,
-           meeting_source=meeting_source)
-    render("sources.html", "sources/index.html", root="../", sources=sources, counts=counts,
-           status=status, meeting_count=len(meetings))
+           meeting_source=data["meeting_source"])
+    render("sources.html", "sources/index.html", root="../", sources=sources, counts=data["counts"],
+           status=data["status"], meeting_count=len(meetings))
+    if site.get("newsletter", {}).get("username"):
+        render("subscribe.html", "subscribe/index.html", root="../")
     render("about.html", "about/index.html", root="../")
 
     feed_items = sorted((i for sec in sections for i in sec["entries"]),
                         key=lambda i: (i["dt"], i["id"]), reverse=True)[:FEED_LIMIT]
-    render("feed.xml", "feed.xml", root="", feed_items=feed_items, by_id=by_id)
+    render("feed.xml", "feed.xml", root="", feed_items=feed_items, by_id=data["by_id"])
 
     total = sum(len(sec["entries"]) for sec in sections)
-    print(f"built dist/: {total} items, {len(meetings)} meetings, {len(alerts)} alerts")
+    print(f"built dist/: {total} items, {len(meetings)} meetings, {len(data['alerts'])} alerts")

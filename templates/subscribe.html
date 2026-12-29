@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% from "_macros.html" import signup_form %}
+{% block title %}Weekly email · {{ site.name }}{% endblock %}
+{% block main %}
+<h1>Weekly email</h1>
+<p>One free email every {{ site.newsletter.weekday|capitalize }}: upcoming council meetings, newly published
+decisions, City notices, community posts and the week's events, each with a link to its source.</p>
+{{ signup_form(site) }}
+<p>You will get a message asking you to confirm. You are not subscribed until you click the link in it.
+Every issue has an unsubscribe link.</p>
+<h2>Your address</h2>
+<p>By subscribing you agree to receive this weekly email from {{ site.owner.name or site.name }}. Your
+address is used for nothing else and is not sold or shared. It is stored by
+<a href="https://buttondown.com/legal/privacy" rel="noopener">Buttondown</a>, the US company that sends the
+email for us, and not on this site or in its public code. Questions:
+<a href="{{ site.owner.contact_url }}">contact us</a>.</p>
+{% endblock %}

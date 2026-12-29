@@ -295,9 +295,9 @@ sources:
     url: https://tricitiespride.ca/feed/
     section: community
     filter: all
-    enabled: true
+    enabled: false
     permission: not-required
-    terms: Headline and link only.
+    terms: Paused 2026-12-29. The feed has been carrying unrelated gambling posts since mid-December. Will be restored once it is clean.
 
   - id: burke-naturalists
     name: Burke Mountain Naturalists

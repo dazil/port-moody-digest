@@ -12,6 +12,10 @@ echo "== $(date -Is)"
 .venv/bin/python -m digest run
 status=$?
 
+# Weekly email. The Buttondown key lives outside the repo; without it nothing is sent.
+[ -r "$HOME/.config/pomo-digest.env" ] && { set -a; . "$HOME/.config/pomo-digest.env"; set +a; }
+.venv/bin/python -m digest newsletter || echo "newsletter failed; will retry next run"
+
 git add data
 if ! git diff --cached --quiet; then
     git commit -q -m "Update data" && echo "committed data"

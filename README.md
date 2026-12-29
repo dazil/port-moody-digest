@@ -38,6 +38,8 @@ Environment variables:
 - None by default. Meeting summaries use the Claude Code CLI (`claude`) and whatever login it has on
   this machine (`ai.backend: claude-code` in `config/site.yml`).
 - `ANTHROPIC_API_KEY` – only if `ai.backend` is set to `api`.
+- `BUTTONDOWN_API_KEY` – only for the weekly email. Keep it in `~/.config/pomo-digest.env`
+  (`chmod 600`), which `scripts/update.sh` reads; never in this repo.
 
 Without a model available everything else works and meeting pages show the City's wording only.
 
@@ -48,6 +50,7 @@ Without a model available everything else works and meeting pages show the City'
 .venv/bin/python -m digest fetch               # update data/ only
 .venv/bin/python -m digest fetch --only police # one source
 .venv/bin/python -m digest build               # render dist/ from data/ (no network)
+.venv/bin/python -m digest newsletter --preview issue.html  # this week's email; sends nothing
 .venv/bin/pytest -q
 python3 -m http.server -d dist 8000            # preview at http://localhost:8000
 ```
@@ -56,12 +59,29 @@ python3 -m http.server -d dist 8000            # preview at http://localhost:800
 
 - `config/site.yml` – site name, owner, timezone, crawler user agent, local keywords, sections, and
   the `ai` block (on/off, model, effort, maximum model calls per run).
-  **Before launch, fill in `owner.name`, `owner.contact_url`, `repo_url` and `base_url`.**
+  **Before launch, fill in `owner.name`.** `base_url` assumes the domain `pomodigest.ca`.
 - `config/sources.yml` – the source registry. Each source has an `enabled` flag, a `permission`
   status and a `terms` note; all of it is shown on the public Sources page.
 
 To add a source, add an entry to `sources.yml`. To include a source that is waiting on permission,
 set `enabled: true` and `permission: granted` once consent is in writing.
+
+## Weekly email
+
+[Buttondown](https://buttondown.com) holds the subscriber list, confirms signups (double opt-in) and
+handles unsubscribes. Free up to 100 subscribers. The site only has a signup form and a job that writes
+the issue: upcoming meetings, new decisions, headlines and events.
+
+1. Create a Buttondown newsletter and set `newsletter.username`; the signup form and page then appear.
+2. Set `newsletter.mailing_address` (Canada's anti-spam law requires one; it is printed in every email,
+   so use a PO box if you do not want a home address public) and `owner.name`.
+3. Put `BUTTONDOWN_API_KEY=...` in `~/.config/pomo-digest.env`.
+4. Set `newsletter.mode: draft`. Each Saturday an issue appears in Buttondown as a draft to check and send
+   by hand. Change to `send` to email subscribers automatically.
+
+The hourly job creates each issue once, at or after the configured hour, and catches up for 48 hours if the
+host was off. Sources marked `unreviewed` or `pending` and all police items are left out of the email,
+because an email cannot be corrected after it is sent.
 
 ## Deployment
 
@@ -77,13 +97,16 @@ The hourly job runs on the host that holds the Claude Code login (currently ubun
 `.github/workflows/update.yml` runs the tests on every push and, once publishing is switched on,
 builds and deploys `dist/` to GitHub Pages from the pushed data. The repo is private and the site is
 not published yet. To publish: make the repo public, set Settings → Pages → Source to "GitHub
-Actions", and add the repository variable `DEPLOY_PAGES` = `true`.
+Actions", set the custom domain to `pomodigest.ca` (DNS as in GitHub's Pages docs), and add the
+repository variable `DEPLOY_PAGES` = `true`. Making the repo public exposes its whole history.
 
 ## Notes
 
 - **Sources that are switched off on purpose:** Tri-Cities Dispatch (its terms ban aggregating and
   deep linking without written consent), Daily Hive, The Province, CTV and CBC. Do not enable the
   Dispatch or Daily Hive without written permission.
+- **Tri-Cities Pride is paused** (2026-12-29): its site appears hacked and its feed is full of casino
+  spam. The spam headlines remain in `data/` history. Re-enable once the feed is clean.
 - **Terms still to read before launch:** sources marked `permission: unreviewed` (Global, CityNews,
   The Tyee, BIV, Storeys, Vancouver Is Awesome).
 - **Permission requests to send:** Tri-Cities Dispatch, Freshet News (for future summaries), City of
@@ -111,10 +134,10 @@ Actions", and add the repository variable `DEPLOY_PAGES` = `true`.
   until the City allows access. Event parsers are per-site (`digest/adapters/events.py`) and will
   break if those sites change their markup; a broken one shows as a warning in the log.
 - Built so far: headlines and links, a 12-month meeting archive with agenda items, decisions and
-  summaries, an events calendar. Not built yet: weekly email, social posts, development
+  summaries, an events calendar, a weekly email. Not built yet: social posts, development
   applications, volunteer directory, event submissions, summaries from staff reports or video.
 
 ---
 Documented: 2026-12-05
-Last verified: 2026-12-05
+Last verified: 2026-12-29
 Status: experimental

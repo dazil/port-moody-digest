@@ -45,3 +45,12 @@
 {% if d.events|length > per_day %}<p class="note">and {{ d.events|length - per_day }} more that day</p>{% endif %}
 {% endfor %}
 {% endmacro %}
+
+{% macro signup_form(site) %}
+<form class="signup" method="post" action="https://buttondown.com/api/emails/embed-subscribe/{{ site.newsletter.username }}">
+  <label for="signup-email">Email address</label>
+  <input type="email" name="email" id="signup-email" autocomplete="email" required>
+  <input type="hidden" name="embed" value="1">
+  <button type="submit">Subscribe</button>
+</form>
+{% endmacro %}

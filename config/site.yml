@@ -9,14 +9,14 @@ timezone: America/Vancouver
 language: en-CA
 
 # Public address of the deployed site (no trailing slash). Used in the feed.
-base_url: ""
+base_url: "https://pomodigest.ca"
 
 # The named, accountable owner shown on the About page.
 owner:
   name: ""            # TODO: set before launch
-  contact_url: ""     # TODO: corrections / right-of-reply channel (e.g. the repo's issue tracker)
+  contact_url: "https://github.com/dazil/port-moody-digest/issues"
 
-repo_url: ""          # TODO: public source repository
+repo_url: "https://github.com/dazil/port-moody-digest"
 
 bot:
   # Identifies the crawler honestly to every site it visits.
@@ -34,6 +34,18 @@ ai:
   model: claude-opus-5-5
   effort: medium
   max_calls_per_run: 40
+
+# Weekly email, through Buttondown, which stores the addresses, confirms each
+# signup by email and handles unsubscribes. No subscriber data is kept here.
+#   mode: off    nothing is handed over
+#   mode: draft  each issue is left as a draft in Buttondown for a person to send
+#   mode: send   each issue is emailed to all subscribers automatically
+newsletter:
+  username: ""          # TODO: Buttondown username; the signup form stays hidden until set
+  mode: "off"
+  weekday: saturday     # agendas are usually posted the Friday before a meeting
+  hour: 8               # local time
+  mailing_address: ""   # TODO: required by Canada's anti-spam law; printed in every email
 
 meetings:
   # Recordings are plain MP4 files; "#t=" opens them at an agenda item.

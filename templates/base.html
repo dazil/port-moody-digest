@@ -22,6 +22,8 @@
       {% endfor %}
       <a href="{{ root }}sources/index.html">Sources &amp; credits</a>
       <a href="{{ root }}about/index.html">About</a>
+      {% if site.newsletter.username %}<a href="{{ root }}subscribe/index.html">Weekly email</a>{% endif %}
+
     </nav>
   </div>
 </header>

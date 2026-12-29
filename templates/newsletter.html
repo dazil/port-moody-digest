@@ -1,0 +1,57 @@
+<!-- buttondown-editor-mode: fancy -->
+<p>{{ site.tagline }}.</p>
+{% if meetings %}
+<h2>Coming up at City Hall</h2>
+{% for m in meetings %}
+<h3><a href="{{ base }}/meetings/{{ m.id }}/index.html">{{ m.name|safe_text }}</a></h3>
+<p>{{ m.local|day }}, {{ m.local|time }}{% if not m.entries %}. The agenda has not been posted yet.{% endif %}</p>
+{% if m.overview %}<p>{{ m.overview|safe_text }} <em>(AI summary)</em></p>{% endif %}
+{% set shown = (m.key_items or m.notable)[:6] %}
+{% if shown %}
+<ul>
+{% for i in shown %}
+<li><a href="{{ base }}/meetings/{{ m.id }}/index.html#item-{{ i.key }}">{{ (i.ai.headline if i.ai else i.title)|safe_text }}</a>{% if i.ai %} <em>(AI summary)</em>{% endif %}</li>
+{% endfor %}
+</ul>
+{% endif %}
+{% endfor %}
+{% endif %}
+{% if decided %}
+<h2>Decisions published since the last email</h2>
+{% for m in decided %}
+<h3><a href="{{ base }}/meetings/{{ m.id }}/index.html">{{ m.name|safe_text }}, {{ m.local|day }}</a></h3>
+<ul>
+{% for d in m.decisions %}
+<li><a href="{{ base }}/meetings/{{ m.id }}/index.html#item-{{ d.key }}">{{ d.title|safe_text }}</a>{% if d.text %}: {{ d.text|safe_text }} <em>(AI summary)</em>{% endif %}</li>
+{% endfor %}
+</ul>
+{% endfor %}
+{% endif %}
+{% for sec in sections %}
+<h2>{{ sec.title }}</h2>
+<ul>
+{% for i in sec.entries %}
+<li><a href="{{ i.url }}">{{ i.title|safe_text }}</a><br>{{ i.source_name }}{% if i.author %}, {{ i.author|safe_text }}{% endif %}, {{ i.local|day }}</li>
+{% endfor %}
+</ul>
+{% if sec.more %}<p><a href="{{ base }}/{{ sec.id }}/index.html">{{ sec.more }} more on the site</a></p>{% endif %}
+{% endfor %}
+{% if event_days %}
+<h2>What's on this week</h2>
+{% for d in event_days %}
+<h3>{{ d.day|longday }}</h3>
+<ul>
+{% for e in d.events[:6] %}
+<li>{% if e.time %}{{ e.time|time }}: {% endif %}<a href="{{ e.url }}">{{ e.title|safe_text }}</a> ({{ e.source_name }})</li>
+{% endfor %}
+</ul>
+{% if d.events|length > 6 %}<p><a href="{{ base }}/events/index.html">{{ d.events|length - 6 }} more that day</a></p>{% endif %}
+{% endfor %}
+{% endif %}
+<hr>
+<p>Text marked AI summary is machine-written from the City's published text and checked automatically; it can
+still be wrong. The City's agenda and minutes are the record. <a href="{{ base }}/about/index.html">How this
+works and how to report a mistake</a>.</p>
+<p>{{ site.name }} is run by {{ site.owner.name }}, independent of the City of {{ site.municipality }}.<br>
+{{ site.newsletter.mailing_address }}<br>
+<a href="{{ site.owner.contact_url }}">Contact</a> · <a href="{% raw %}{{ unsubscribe_url }}{% endraw %}">Unsubscribe</a></p>

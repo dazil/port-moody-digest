@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "_macros.html" import item_list, meeting_list, event_list %}
+{% from "_macros.html" import item_list, meeting_list, event_list, signup_form %}
 {% block main %}
 {% if alerts %}
 <section class="alerts" aria-label="Weather alerts">
@@ -62,6 +62,13 @@
     {% endfor %}
   </div>
   <aside class="side-col">
+    {% if site.newsletter.username %}
+    <section>
+      <h2><a href="subscribe/index.html">Weekly email</a></h2>
+      <p class="note">Council, City news and events, once a week. Free.</p>
+      {{ signup_form(site) }}
+    </section>
+    {% endif %}
     <section>
       <h2><a href="events/index.html">What's on</a></h2>
       {% if event_days %}{{ event_list(event_days, "", 6) }}{% else %}<p class="empty">No events listed.</p>{% endif %}
