@@ -16,9 +16,9 @@ owner:
   name: ""            # TODO: set before launch
   contact_url: "https://github.com/dazil/port-moody-digest/issues"
 
-# Visitor counts through Cloudflare Web Analytics (free, no cookies). Off until a token is set.
+# Visitor counts through Cloudflare Web Analytics (free, no cookies). The token is public by design; empty turns it off.
 analytics:
-  cloudflare_token: ""
+  cloudflare_token: "775330b4f35e4f37ab463ffcba730efd"
 
 # Contact form, delivered by Web3Forms (https://web3forms.com). The access key is
 # meant to be public. The address it delivers to is known only to Web3Forms:
