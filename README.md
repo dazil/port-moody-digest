@@ -92,6 +92,11 @@ Built automatically with the site (`digest/discover.py` and the templates):
 - `static/share.png` is the preview image for shared links; `promo/` has a printable QR poster.
 - Visitor counts: set `analytics.cloudflare_token` to switch on Cloudflare Web Analytics.
 
+## Stall alert
+
+`.github/workflows/watch.yml` checks every 3 hours that data was updated in the last 6 and that the site answers.
+If not, it fails and GitHub emails the owner. GitHub pauses scheduled workflows after 60 days without repository activity.
+
 ## Weekly email
 
 [Buttondown](https://buttondown.com) holds the subscriber list, confirms signups (double opt-in) and

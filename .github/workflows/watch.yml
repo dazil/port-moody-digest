@@ -1,0 +1,30 @@
+name: Watch for stalled updates
+
+# The hourly update runs on the project's own machine. If it stops, this fails and
+# GitHub emails the repository owner.
+on:
+  schedule:
+    - cron: "41 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
+      - name: Data was updated in the last 6 hours
+        run: |
+          last=$(git log -1 --format=%ct -- data)
+          age=$(( ($(date +%s) - last) / 3600 ))
+          echo "Last data update: ${age}h ago"
+          if [ "$age" -ge 6 ]; then
+            echo "::error::No data update for ${age} hours. Check that ubuntu04 is on, and ~/.local/state/pomo-digest.log"
+            exit 1
+          fi
+      - name: Site answers
+        run: curl -fsS --retry 3 --retry-delay 20 -o /dev/null https://pomodigest.ca/
