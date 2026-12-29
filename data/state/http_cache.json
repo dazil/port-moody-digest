@@ -4,8 +4,8 @@
   "last_modified": "Tue, 22 Dec 2026 18:57:20 GMT"
  },
  "https://globalnews.ca/bc/feed/": {
-  "etag": "W/\"df9d4a2e5a7c7bf5c6324a43046588e0\"",
-  "last_modified": "Tue, 29 Dec 2026 15:54:52 GMT"
+  "etag": "W/\"920e27fea78125e9532cdc801ab3f5a0\"",
+  "last_modified": "Tue, 29 Dec 2026 17:08:06 GMT"
  },
  "https://mossomcreek.org/feed/": {
   "etag": "\"193b421f931db22075d8090b4eb91938\"",
@@ -20,8 +20,8 @@
   "last_modified": "Thu, 24 Dec 2026 05:28:04 GMT"
  },
  "https://storeys.com/feeds/feed.rss": {
-  "etag": "\"3c4bb2f18a5d666a8c16be85cab47d9c\"",
-  "last_modified": "Mon, 28 Dec 2026 17:26:05 GMT"
+  "etag": "\"1c83b799d58944a378655baee1e3f00a\"",
+  "last_modified": "Tue, 29 Dec 2026 16:23:05 GMT"
  },
  "https://thetyee.ca/rss2.xml": {
   "etag": "\"9878-663bddf0eddb9-gzip\"",
@@ -34,15 +34,15 @@
   "last_modified": "Fri, 18 Dec 2026 16:23:06 GMT"
  },
  "https://vancouver.citynews.ca/?s=port+moody&feed=rss2": {
-  "etag": "\"5bba67221095288f886bcfc78381d976\"",
-  "last_modified": "Tue, 29 Dec 2026 15:49:58 GMT"
+  "etag": "\"4a95e0d3815b6185f4eee8864098d29b\"",
+  "last_modified": "Tue, 29 Dec 2026 17:06:00 GMT"
  },
  "https://weather.gc.ca/rss/alerts/49.283_-122.829_e.xml": {
   "etag": "W/\"5e1-rwjE9E+xWCJ+I1YA3LnKxConAGc-gzip\"",
   "last_modified": "Thu, 10 Dec 2026 09:10:23 GMT"
  },
  "https://www.biv.com/rss": {
-  "last_modified": "Tue, 29 Dec 2026 16:17:06 GMT"
+  "last_modified": "Tue, 29 Dec 2026 17:17:09 GMT"
  },
  "https://www.burkemountainnaturalists.ca/feed/": {
   "etag": "\"bbaa5982dbc4e0279c0f6b3b74ef5ca0\"",
@@ -52,14 +52,14 @@
   "last_modified": "Tue, 29 Dec 2026 16:01:42 GMT"
  },
  "https://www.freshetnews.ca/?s=%22port+moody%22&feed=rss2": {
-  "etag": "W/\"fd16ab5f8795cd035f1eef0468073b4e\"",
-  "last_modified": "Tue, 29 Dec 2026 03:00:20 GMT"
+  "etag": "W/\"5de72ee0ed991e1804bb52258ba33450\"",
+  "last_modified": "Tue, 29 Dec 2026 17:00:12 GMT"
  },
  "https://www.tricitieschamber.com/feed/": {
   "etag": "W/\"a8bf6ff38afb6addccedcc473a03c535\"",
   "last_modified": "Thu, 17 Dec 2026 16:14:09 GMT"
  },
  "https://www.vancouverisawesome.com/rss/local-news": {
-  "last_modified": "Tue, 29 Dec 2026 16:15:52 GMT"
+  "last_modified": "Tue, 29 Dec 2026 17:16:02 GMT"
  }
 }
