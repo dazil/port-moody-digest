@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 {% from "_macros.html" import item_list %}
 {% block title %}{{ section.title }} · {{ site.name }}{% endblock %}
+{% block description %}{{ section.title }} for {{ site.municipality }}, {{ site.region }}. {{ section.note }}{% endblock %}
 {% block main %}
 <h1>{{ section.title }}</h1>
 <p class="note">{{ section.note }}</p>

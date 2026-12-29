@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>{{ site.municipality }} council decisions</title>
+<link>{{ site.base_url }}/decisions/</link>
+<description>What {{ site.municipality }} council decided. AI summaries checked against the City's published highlights.</description>
+<language>{{ site.language }}</language>
+{% for m in decided %}
+<item>
+<title>What council decided on {{ m.local|longday }}, {{ m.local.year }}</title>
+<link>{{ site.base_url }}/meetings/{{ m.id }}/</link>
+<guid isPermaLink="false">decisions-{{ m.id }}</guid>
+<pubDate>{{ m.dt|rfc822 }}</pubDate>
+<description>{% for d in m.decisions %}{{ d.title }}{% if d.text %}: {{ d.text }}{% endif %} {% endfor %}</description>
+</item>
+{% endfor %}
+</channel>
+</rss>

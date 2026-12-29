@@ -1,5 +1,6 @@
 {% extends "base.html" %}
-{% block title %}{{ m.name }}, {{ m.local|day }} · {{ site.name }}{% endblock %}
+{% block title %}{{ site.municipality }} {{ m.name }}, {{ m.local|day }} · {{ site.name }}{% endblock %}
+{% block description %}{% if m.decisions %}What {{ site.municipality }} council decided{% else %}Agenda{% endif %} at the {{ m.local|longday }}, {{ m.local.year }} {{ m.name }} meeting{% if m.entries %}: {{ m.item_count }} agenda items with staff recommendations and documents{% endif %}{% if m.video_url %}, plus video{% endif %}.{% endblock %}
 {% block main %}
 <p class="crumb"><a href="{{ root }}meetings/index.html">Council meetings</a></p>
 <h1>{{ m.name }}</h1>

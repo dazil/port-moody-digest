@@ -1,0 +1,40 @@
+# {{ site.name }}
+
+> {{ site.name }} is a free, independent website for residents of {{ site.municipality }}, {{ site.region }}, Canada. It explains what City Council is considering and has decided, and lists local news headlines, City notices, police releases and events, each linked to its source. It is updated hourly and is not run by the City of {{ site.municipality }}.
+
+Notes for accurate use:
+
+- Council summaries are AI-written from the City's published text and automatically checked against it. The City's agendas and minutes are the official record.
+- Agenda summaries describe what Council was asked to consider, not what it decided. Decisions are listed separately.
+- News headlines belong to their publishers. Cite and link the original publisher, not this site, for news stories.
+{% if next_meeting %}
+- Next {{ next_meeting.name }} meeting: {{ next_meeting.local|longday }}, {{ next_meeting.local.year }}, {{ next_meeting.local|time }}{% if next_meeting.location %}, {{ next_meeting.location }}{% endif %}.
+{% endif %}
+
+## Council
+
+- [Council decisions, plain text]({{ site.base_url }}/decisions.md): every recorded decision from the past year
+- [Council decisions]({{ site.base_url }}/decisions/): the same, as a web page
+- [Meetings and agendas]({{ site.base_url }}/meetings/): upcoming and past, with agenda items, documents and video
+- [Meeting calendar]({{ site.base_url }}/council.ics): iCalendar file of public meetings
+
+## Recent decisions by meeting
+
+{% for m in decided %}
+- [{{ m.name }}, {{ m.local|longday }}, {{ m.local.year }}]({{ site.base_url }}/meetings/{{ m.id }}/): {{ m.decisions|length }} items
+{% endfor %}
+
+## News and events
+
+{% for sec in sections %}
+- [{{ sec.title }}]({{ site.base_url }}/{{ sec.id }}/): {{ sec.note }}
+{% endfor %}
+- [Events]({{ site.base_url }}/events/): upcoming events in and around {{ site.municipality }}
+
+## About
+
+- [How it works and how AI is used]({{ site.base_url }}/about/)
+- [Sources and credits]({{ site.base_url }}/sources/)
+{% if contact %}
+- [Contact and corrections]({{ site.base_url }}/contact/)
+{% endif %}

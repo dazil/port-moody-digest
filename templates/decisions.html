@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}What {{ site.municipality }} council decided · {{ site.name }}{% endblock %}
+{% block description %}{{ site.municipality }} council decisions from the past year in plain language, meeting by meeting, each linked to the agenda item and the City's record.{% endblock %}
+{% block main %}
+<h1>What council decided</h1>
+<p class="note">Regular Council decisions, newest first. <span class="ai">AI summary</span> Each description is machine-written
+from the City's own published highlights and checked against them. The official minutes are the record.
+Follow along by <a href="{{ root }}decisions.xml">RSS</a>.</p>
+{% for m in decided %}
+<section>
+  <h2><a href="{{ root }}meetings/{{ m.id }}/index.html">{{ m.local|longday }}, {{ m.local.year }}</a></h2>
+  <ul class="decisions">
+    {% for d in m.decisions %}
+    <li><a class="headline" href="{{ root }}meetings/{{ m.id }}/index.html#item-{{ d.key }}">{{ d.title }}</a>{% if d.text %}<p>{{ d.text }}</p>{% endif %}</li>
+    {% endfor %}
+  </ul>
+</section>
+{% else %}<p class="empty">No decisions recorded yet.</p>
+{% endfor %}
+{% endblock %}

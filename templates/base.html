@@ -4,9 +4,34 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% block title %}{{ site.name }}{% endblock %}</title>
-<meta name="description" content="{{ site.tagline }}">
+{% set description %}{% block description %}{{ site.tagline }}.{% endblock %}{% endset %}
+<meta name="description" content="{{ description|striptags }}">
+{% if index %}<link rel="canonical" href="{{ canonical }}">
+{% else %}<meta name="robots" content="noindex">
+{% endif %}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:title" content="{{ self.title() }}">
+<meta property="og:description" content="{{ description|striptags }}">
+<meta property="og:url" content="{{ canonical }}">
+<meta property="og:image" content="{{ site.base_url }}/static/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ site.name }}: {{ site.tagline }}">
+<meta property="og:locale" content="en_CA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b5a6f">
+<link rel="icon" href="{{ root }}static/icon.svg" type="image/svg+xml">
+<link rel="icon" href="{{ root }}static/icon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="{{ root }}static/apple-touch-icon.png">
 <link rel="stylesheet" href="{{ root }}static/style.css">
 <link rel="alternate" type="application/rss+xml" title="{{ site.name }}" href="{{ root }}feed.xml">
+<link rel="alternate" type="application/rss+xml" title="{{ site.name }}: council decisions" href="{{ root }}decisions.xml">
+{% if ld %}<script type="application/ld+json">{{ ld|tojson }}</script>
+{% endif %}
+{% if site.analytics and site.analytics.cloudflare_token %}
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ site.analytics.cloudflare_token }}"}'></script>
+{% endif %}
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -42,6 +67,7 @@
      <a href="{{ root }}about/index.html">How this works, corrections and removal requests</a> ·
      {% if contact %}<a href="{{ contact }}">Contact and feedback</a> ·{% endif %}
 
+     <a href="{{ root }}sources/index.html">Sources</a> ·
      <a href="{{ root }}feed.xml">RSS</a>{% if site.repo_url %} ·
      <a href="{{ site.repo_url }}">Source code (MIT)</a>{% endif %}</p>
 </footer>

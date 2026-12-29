@@ -9,6 +9,8 @@
 </section>
 {% endfor %}
 {% endmacro %}
+{% block title %}{{ site.name }}: council, local news and events{% endblock %}
+{% block description %}What {{ site.municipality }} council is deciding, in plain language, with local news, City notices and upcoming events. Free, updated every hour, every item linked to its source.{% endblock %}
 {% block main %}
 <h1 class="sr">{{ site.name }}</h1>
 {% if alerts %}
@@ -55,8 +57,9 @@
     </div>
     {% endif %}
   </div>
-  <p class="more"><a href="meetings/index.html">All council and committee meetings</a>{% if last_decided %} ·
-    <a href="meetings/{{ last_decided.id }}/index.html">Everything decided {{ last_decided.local|shortday }}</a>{% endif %}</p>
+  <p class="more"><a href="decisions/index.html">All council decisions</a> ·
+    <a href="meetings/index.html">All meetings and agendas</a> ·
+    <a href="council.ics">Add meetings to your calendar</a></p>
 </section>
 
 <div class="columns">

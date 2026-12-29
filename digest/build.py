@@ -8,7 +8,7 @@ from zoneinfo import ZoneInfo
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from . import DIST_DIR, STATIC_DIR, TEMPLATE_DIR, ai, config, store
+from . import DIST_DIR, STATIC_DIR, TEMPLATE_DIR, ai, config, discover, store
 
 HOME_PER_SECTION = {"news": 6, "city": 4}      # other sections get HOME_SMALL
 HOME_SMALL = 3
@@ -214,7 +214,7 @@ def contact_link(site: dict, prefix: str) -> str:
 
 def template_env() -> Environment:
     env = Environment(loader=FileSystemLoader(TEMPLATE_DIR),
-                      autoescape=select_autoescape(["html", "xml"]),
+                      autoescape=select_autoescape(["html", "xml"], default=False),
                       trim_blocks=True, lstrip_blocks=True)
     env.filters["day"] = lambda d: f"{d:%a} {d:%b} {d.day}, {d.year}"
     env.filters["shortday"] = lambda d: f"{d:%b} {d.day}"
@@ -237,8 +237,14 @@ def build_site() -> None:
         shutil.rmtree(DIST_DIR)
     shutil.copytree(STATIC_DIR, DIST_DIR / "static")
 
-    def render(template: str, out: str, **ctx) -> None:
+    base = site["base_url"].rstrip("/")
+    listed = []             # pages offered to search engines
+
+    def render(template: str, out: str, index: bool = True, **ctx) -> None:
         path = DIST_DIR / out
+        ctx.update(canonical=discover.page_url(base, out), index=index)
+        if index and out.endswith(".html"):
+            listed.append(ctx["canonical"])
         path.parent.mkdir(parents=True, exist_ok=True)
         ctx["contact"] = contact_link(site, ctx["root"])
         path.write_text(env.get_template(template).render(**common, **ctx), encoding="utf-8")
@@ -248,13 +254,13 @@ def build_site() -> None:
     featured = site.get("meetings", {}).get("featured", [])
     public = [m for m in upcoming if not m["closed"]]
     next_meeting = next((m for m in public if m["name"] in featured), public[0] if public else None)
-    render("index.html", "index.html", root="", alerts=data["alerts"], next_meeting=next_meeting,
+    render("index.html", "index.html", root="", ld=discover.site_ld(site), alerts=data["alerts"], next_meeting=next_meeting,
            decisions=home_decisions(past, data["now"]),
-           last_decided=next((m for m in past if m["decisions"]), None),
            events=home_events(event_days),
            home={sec["id"]: home_items(sec, data["now"]) for sec in sections})
     for m in meetings:
-        render("meeting.html", f"meetings/{m['id']}/index.html", root="../../", m=m)
+        render("meeting.html", f"meetings/{m['id']}/index.html", root="../../", m=m, index=bool(m["entries"] or m["decisions"]) or not (m["past"] or m["closed"]),
+               ld=discover.meeting_ld(site, m, discover.page_url(base, f"meetings/{m['id']}/index.html")))
     for sec in sections:
         render("section.html", f"{sec['id']}/index.html", root="../", section=sec,
                limit=SECTION_PAGE_LIMIT)
@@ -266,12 +272,22 @@ def build_site() -> None:
         render("subscribe.html", "subscribe/index.html", root="../")
     if (site.get("contact_form") or {}).get("access_key"):
         render("contact.html", "contact/index.html", root="../")
-        render("thanks.html", "contact/thanks/index.html", root="../../")
+        render("thanks.html", "contact/thanks/index.html", root="../../", index=False)
+    decided = [m for m in past if m["decisions"]]
+    render("decisions.html", "decisions/index.html", root="../", decided=decided)
+    render("decisions.md", "decisions.md", root="", decided=decided)
+    render("decisions.xml", "decisions.xml", root="", decided=decided[:10])
+    render("404.html", "404.html", root="/", index=False)
     render("about.html", "about/index.html", root="../")
 
     feed_items = sorted((i for sec in sections for i in sec["entries"]),
                         key=lambda i: (i["dt"], i["id"]), reverse=True)[:FEED_LIMIT]
     render("feed.xml", "feed.xml", root="", feed_items=feed_items, by_id=data["by_id"])
+
+    render("llms.txt", "llms.txt", root="", next_meeting=next_meeting, decided=decided[:6])
+    for name, text in (("sitemap.xml", discover.sitemap(listed)), ("robots.txt", discover.robots(base)),
+                       ("council.ics", discover.calendar(site, public, data["now"]))):
+        (DIST_DIR / name).write_text(text, encoding="utf-8", newline="")
 
     total = sum(len(sec["entries"]) for sec in sections)
     print(f"built dist/: {total} items, {len(meetings)} meetings, {len(data['alerts'])} alerts")

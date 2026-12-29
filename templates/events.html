@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 {% from "_macros.html" import event_list %}
-{% block title %}Events · {{ site.name }}{% endblock %}
+{% block title %}Events in and around {{ site.municipality }} · {{ site.name }}{% endblock %}
+{% block description %}Upcoming events in and around {{ site.municipality }}: library programs, concerts, markets, family activities and public council meetings.{% endblock %}
 {% block main %}
 <h1>What's on in and around {{ site.municipality }}</h1>
 <p class="note">Listings come from each organizer's own calendar and link back to it; check with the organizer

@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% block title %}About · {{ site.name }}{% endblock %}
+{% block description %}How {{ site.name }} works, where its information comes from, how AI is used and checked, and how to report a mistake.{% endblock %}
 {% block main %}
 <h1>About {{ site.name }}</h1>
 
@@ -42,6 +43,11 @@ impossible. If a summary is wrong, please say so and it will be corrected and th
 <p>If something here is wrong, links to the wrong place, or you are a publisher who wants your
 headlines removed, tell us and it will be fixed or removed promptly.
 {% if contact %}<a href="{{ contact }}">Contact and corrections</a>.{% endif %}</p>
+
+<h2>Privacy</h2>
+<p>This site has no ads, accounts or cookies.{% if site.analytics and site.analytics.cloudflare_token %} Visits are counted with Cloudflare Web
+Analytics, which does not use cookies or track people across sites.{% endif %}{% if site.contact_form.access_key %} Messages sent through the contact form are
+delivered by Web3Forms.{% endif %}</p>
 
 <h2>Who is responsible</h2>
 <p>{% if site.owner.name %}{{ site.name }} is run by {{ site.owner.name }}, a {{ site.municipality }} resident.{% else %}{{ site.name }} is run by a {{ site.municipality }} resident.{% endif %}

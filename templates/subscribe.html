@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 {% from "_macros.html" import signup_form %}
 {% block title %}Weekly email · {{ site.name }}{% endblock %}
+{% block description %}A free weekly email with {{ site.municipality }} council meetings, decisions, City notices and events.{% endblock %}
 {% block main %}
 <h1>Weekly email</h1>
 <p>One free email every {{ site.newsletter.weekday|capitalize }}: upcoming council meetings, newly published

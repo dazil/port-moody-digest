@@ -73,6 +73,18 @@ access key there with the address that should receive messages, and set `contact
 is public by design; **the address itself must never appear in this repo or on the site.** Without a key
 the page is not built and contact links go to `owner.contact_url`.
 
+## Search, sharing and AI assistants
+
+Built automatically with the site (`digest/discover.py` and the templates):
+
+- `sitemap.xml`, `robots.txt`, canonical links, page descriptions, and schema.org data on the home and meeting pages.
+  Meeting pages with no agenda or decisions are marked `noindex` once past.
+- `llms.txt` and `decisions.md`, plain text for AI assistants. `robots.txt` welcomes search and AI answers but
+  declines model training, because most headlines belong to other publishers.
+- `/decisions/`, `decisions.xml` (RSS) and `council.ics` (public meetings, for calendar apps).
+- `static/share.png` is the preview image for shared links; `promo/` has a printable QR poster.
+- Visitor counts: set `analytics.cloudflare_token` to switch on Cloudflare Web Analytics.
+
 ## Weekly email
 
 [Buttondown](https://buttondown.com) holds the subscriber list, confirms signups (double opt-in) and

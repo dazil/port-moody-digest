@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 {% from "_macros.html" import meeting_list %}
-{% block title %}Council meetings · {{ site.name }}{% endblock %}
+{% block title %}{{ site.municipality }} council meetings · {{ site.name }}{% endblock %}
+{% block description %}{{ site.municipality }} council and committee meetings: upcoming dates, agendas, staff recommendations, video and decisions.{% endblock %}
 {% block main %}
 <h1>Council and committee meetings</h1>
 {% if meeting_source %}
@@ -9,6 +10,8 @@
   lists every agenda item, a plain-language summary where one could be verified, and what was decided
   once the City publishes it.</p>
 {% endif %}
+<p><a href="{{ root }}decisions/index.html">What council decided, meeting by meeting</a> ·
+  <a href="{{ root }}council.ics">Add public meetings to your calendar</a></p>
 <h2>Upcoming</h2>
 {% if upcoming %}{{ meeting_list(upcoming, root) }}{% else %}<p class="empty">No upcoming meetings are posted.</p>{% endif %}
 <h2>Past meetings</h2>
