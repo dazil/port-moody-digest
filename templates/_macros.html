@@ -20,6 +20,7 @@
     <a class="headline" href="{{ root }}meetings/{{ m.id }}/index.html">{{ m.name }}</a>
     <span class="credit">
       {% if m.entries %}{{ m.item_count }} agenda items{% else %}Agenda not posted yet{% endif %}
+      {% if m.closed %} · mostly closed to the public{% endif %}
       {% if m.decisions %} · decisions posted{% endif %}
       {% if m.video_url %} · video{% endif %}
     </span>

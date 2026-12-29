@@ -52,7 +52,7 @@ def compose(data: dict, already_decided: list[str]) -> dict | None:
     week_ago = now - timedelta(days=7)
     last_day = now.astimezone(tz).date() + timedelta(days=7)
 
-    meetings = [m for m in data["upcoming"] if m["dt"] < now + timedelta(days=8)]
+    meetings = [m for m in data["upcoming"] if m["dt"] < now + timedelta(days=8) and not m["closed"]]
     decided = [m for m in data["past"] if m["decisions"] and m["id"] not in already_decided
                and m["dt"] > now - timedelta(days=28)]
     sections = []

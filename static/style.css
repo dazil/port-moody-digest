@@ -67,21 +67,27 @@ footer { margin-top: 3rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top
 /* ---- portal layout ---- */
 .wrap { max-width: 68rem; }
 main.wrap > h1, main.wrap > p, main.wrap > ul, main.wrap > ol, main.wrap > section { max-width: 48rem; }
-main.wrap > section.cityhall, main.wrap > section.alerts { max-width: none; }
+main.wrap > section.council, main.wrap > section.alerts { max-width: none; }
 .columns { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 0 2.5rem; }
 .side-col { font-size: .94rem; }
 @media (max-width: 52rem) { .columns { grid-template-columns: 1fr; } }
 
-.cityhall > h2 { border-top: 0; margin-top: 0; padding-top: 0; font-size: 1.45rem; }
-.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.2rem; }
-.card { border: 1px solid var(--rule); border-top: 4px solid var(--accent); padding: .9rem 1.1rem 1rem;
-  background: color-mix(in srgb, var(--accent) 4%, var(--bg)); }
-.card h3 { margin: .1rem 0; font-size: 1.3rem; }
-.card h3 a { color: var(--fg); text-decoration: none; }
-.card h3 a:hover { text-decoration: underline; }
-.card ul { margin: .5rem 0; padding-left: 1.1rem; }
-.card li { margin: .3rem 0; }
-.kicker { margin: 0; font: 700 .72rem/1.4 system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+.council { background: color-mix(in srgb, var(--accent) 6%, var(--bg)); border-top: 4px solid var(--accent); padding: 1rem 1.3rem .5rem; }
+.council > h2 { border-top: 0; margin-top: 0; padding-top: 0; font-size: 1.45rem; }
+.council-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr); gap: 1rem 2.5rem; }
+@media (max-width: 44rem) { .council-grid { grid-template-columns: 1fr; } }
+.council h3, .label { font: 700 .82rem/1.4 system-ui, sans-serif; color: var(--accent); margin: .7rem 0 .3rem; }
+.council p { margin: .2rem 0 .5rem; }
+.council ul { margin: .2rem 0 .5rem; padding-left: 1.1rem; }
+.council ul.plain { list-style: none; padding: 0; }
+.council li { margin: .3rem 0; }
+.council ul.plain li { padding: 0 0 .55rem; margin: 0 0 .55rem; border-bottom: 1px dotted var(--rule); line-height: 1.45; }
+.council ul.plain .when { white-space: nowrap; margin-left: .2rem; }
+.bigdate { font-size: 1.45rem; font-weight: 700; line-height: 1.25; }
+.pairs { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 0 2.2rem; font-size: .94rem; margin-top: 1rem; }
+ul.agenda-list { list-style: none; margin: 0; padding: 0; }
+ul.agenda-list li { display: grid; grid-template-columns: 3.6rem 1fr; gap: .5rem; padding: .45rem 0; border-bottom: 1px dotted var(--rule); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .when, .meta, .crumb { font: .85rem/1.5 system-ui, sans-serif; color: var(--muted); margin: .1rem 0 .6rem; }
 
 .ai { display: inline-block; font: 600 .66rem/1.5 system-ui, sans-serif; letter-spacing: .04em; text-transform: uppercase;

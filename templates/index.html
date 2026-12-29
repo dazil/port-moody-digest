@@ -1,6 +1,16 @@
 {% extends "base.html" %}
-{% from "_macros.html" import item_list, meeting_list, event_list, signup_form %}
+{% from "_macros.html" import item_list, signup_form %}
+{% macro block(id) %}
+{% for sec in sections if sec.id == id %}
+<section>
+  <h2><a href="{{ sec.id }}/index.html">{{ sec.title }}</a></h2>
+  {% if home[id] %}{{ item_list(home[id]) }}{% else %}<p class="empty">Nothing new in the last two months.</p>{% endif %}
+  <p class="more"><a href="{{ sec.id }}/index.html" aria-label="See more: {{ sec.title }}">See more</a></p>
+</section>
+{% endfor %}
+{% endmacro %}
 {% block main %}
+<h1 class="sr">{{ site.name }}</h1>
 {% if alerts %}
 <section class="alerts" aria-label="Weather alerts">
   <h2>Weather alerts in effect</h2>
@@ -8,60 +18,67 @@
 </section>
 {% endif %}
 
-<section class="cityhall" aria-labelledby="cityhall-h">
-  <h2 id="cityhall-h"><a href="meetings/index.html">At City Hall</a></h2>
-  <div class="cards">
+<section class="council" aria-labelledby="council-h">
+  <h2 id="council-h"><a href="meetings/index.html">City Council</a></h2>
+  <div class="council-grid">
     {% if next_meeting %}
-    <article class="card">
-      <p class="kicker">Next meeting</p>
-      <h3><a href="meetings/{{ next_meeting.id }}/index.html">{{ next_meeting.name }}</a></h3>
-      <p class="when">{{ next_meeting.local|day }} · {{ next_meeting.local|time }}</p>
-      {% if next_meeting.overview %}
-      <p>{{ next_meeting.overview }} <span class="ai">AI summary</span></p>
-      {% endif %}
-      {% set shown = next_meeting.key_items or next_meeting.notable %}
+    <div class="next">
+      <h3>Next meeting</h3>
+      <p class="bigdate">{{ next_meeting.local|longday }}</p>
+      <p><a href="meetings/{{ next_meeting.id }}/index.html">{{ next_meeting.name }}</a>, {{ next_meeting.local|time }}</p>
+      {% set shown = (next_meeting.key_items or next_meeting.notable)[:4] %}
       {% if shown %}
+      <p class="label">On the agenda</p>
       <ul>
-        {% for i in shown[:6] %}
+        {% for i in shown %}
         <li><a href="meetings/{{ next_meeting.id }}/index.html#item-{{ i.key }}">{{ i.ai.headline if i.ai else i.title }}</a></li>
         {% endfor %}
       </ul>
-      {% elif not next_meeting.entries %}
-      <p class="empty">The agenda has not been posted yet.</p>
+      {% if next_meeting.key_items %}<p class="note"><span class="ai">AI summary</span> from the City's agenda</p>{% endif %}
+      {% elif next_meeting.entries %}
+      <p class="more"><a href="meetings/{{ next_meeting.id }}/index.html">See the agenda</a></p>
+      {% else %}
+      <p class="note">The agenda is usually posted the Friday before.</p>
       {% endif %}
-      <p class="more"><a href="meetings/{{ next_meeting.id }}/index.html">Full agenda, item by item</a></p>
-    </article>
+    </div>
     {% endif %}
-    {% if last_decided %}
-    <article class="card">
-      <p class="kicker">Latest decisions</p>
-      <h3><a href="meetings/{{ last_decided.id }}/index.html">{{ last_decided.name }}</a></h3>
-      <p class="when">{{ last_decided.local|day }}</p>
-      <ul>
-        {% for d in last_decided.decisions[:7] %}
-        <li><a href="meetings/{{ last_decided.id }}/index.html#item-{{ d.key }}">{{ d.title }}</a>{% if d.text %}: {{ d.text }}{% endif %}</li>
+    {% if decisions %}
+    <div class="decided">
+      <h3>Recently decided</h3>
+      <ul class="plain">
+        {% for d in decisions %}
+        <li>{{ d.text }}
+          <a class="when" href="meetings/{{ d.meeting.id }}/index.html#item-{{ d.key }}">{{ d.meeting.local|shortday }}, details</a></li>
         {% endfor %}
       </ul>
-      <p class="more"><a href="meetings/{{ last_decided.id }}/index.html">Everything from this meeting</a></p>
-    </article>
+      <p class="note"><span class="ai">AI summary</span> from the City's published decisions</p>
+    </div>
     {% endif %}
   </div>
+  <p class="more"><a href="meetings/index.html">All council and committee meetings</a>{% if last_decided %} ·
+    <a href="meetings/{{ last_decided.id }}/index.html">Everything decided {{ last_decided.local|shortday }}</a>{% endif %}</p>
 </section>
 
 <div class="columns">
   <div class="main-col">
-    {% for sec in sections if sec.id in ("news", "city") %}
-    <section>
-      <h2><a href="{{ sec.id }}/index.html">{{ sec.title }}</a></h2>
-      <p class="note">{{ sec.note }}</p>
-      {% if sec.entries %}
-      {{ item_list(sec.entries[:per_section]) }}
-      <p class="more"><a href="{{ sec.id }}/index.html">All {{ sec.title|lower }} ({{ sec.entries|length }})</a></p>
-      {% else %}<p class="empty">Nothing yet.</p>{% endif %}
-    </section>
-    {% endfor %}
+    {{ block("news") }}
+    {{ block("city") }}
   </div>
   <aside class="side-col">
+    <section>
+      <h2><a href="events/index.html">Coming up</a></h2>
+      {% if events %}
+      <ul class="agenda-list">
+        {% for e in events %}
+        <li><span class="etime">{{ e.day|shortday }}</span>
+          <span><a class="headline" href="{{ e.url }}"{% if not e.internal %} rel="noopener"{% endif %}>{{ e.title }}</a>
+          <span class="credit">{% if e.time %}{{ e.time|time }} · {% endif %}{{ e.source_name }}</span></span></li>
+        {% endfor %}
+      </ul>
+      {% else %}<p class="empty">No events listed.</p>{% endif %}
+      <p class="more"><a href="events/index.html">All events</a></p>
+    </section>
+    {{ block("government") }}
     {% if site.newsletter.username %}
     <section>
       <h2><a href="subscribe/index.html">Weekly email</a></h2>
@@ -69,30 +86,12 @@
       {{ signup_form(site) }}
     </section>
     {% endif %}
-    <section>
-      <h2><a href="events/index.html">What's on</a></h2>
-      {% if event_days %}{{ event_list(event_days, "", 6) }}{% else %}<p class="empty">No events listed.</p>{% endif %}
-      <p class="more"><a href="events/index.html">All upcoming events</a></p>
-    </section>
-    <section>
-      <h2><a href="meetings/index.html">Meeting calendar</a></h2>
-      {% if upcoming %}{{ meeting_list(upcoming, "") }}{% else %}<p class="empty">No upcoming meetings are posted.</p>{% endif %}
-      {% if recent %}
-      <p class="note">Recent</p>
-      {{ meeting_list(recent, "") }}
-      {% endif %}
-      <p class="more"><a href="meetings/index.html">All meetings</a></p>
-    </section>
-    {% for sec in sections if sec.id not in ("news", "city") %}
-    <section>
-      <h2><a href="{{ sec.id }}/index.html">{{ sec.title }}</a></h2>
-      <p class="note">{{ sec.note }}</p>
-      {% if sec.entries %}
-      {{ item_list(sec.entries[:6]) }}
-      <p class="more"><a href="{{ sec.id }}/index.html">All {{ sec.title|lower }} ({{ sec.entries|length }})</a></p>
-      {% else %}<p class="empty">Nothing yet.</p>{% endif %}
-    </section>
-    {% endfor %}
   </aside>
+</div>
+
+<div class="pairs">
+  {% for sec in sections if sec.id not in ("news", "city", "government") %}
+  {{ block(sec.id) }}
+  {% endfor %}
 </div>
 {% endblock %}

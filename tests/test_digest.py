@@ -1,9 +1,9 @@
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 import pytest
 
-from digest import config, store
+from digest import build, config, store
 from digest.adapters import escribe, rss, sd43
 
 TZ = ZoneInfo("America/Vancouver")
@@ -258,3 +258,25 @@ def test_sd43_items_keep_only_headline_date_and_link():
 def test_sd43_empty_answer_is_an_error_not_silence():
     with pytest.raises(ValueError):
         sd43.parse({"IsSuccess": True, "Result": {"Items": []}}, sd43_source(), NOW)
+
+
+def test_home_decisions_skip_ceremony_and_lead_with_importance():
+    def entry(key, importance, recs=True):
+        return {"key": key, "ai": {"importance": importance} if importance else None, "recommendations": ["r"] if recs else []}
+    meeting = {"dt": NOW, "entries": [entry("choir", None, recs=False), entry("minor", "low"), entry("mid", "medium"), entry("big", "high")],
+               "decisions": [{"key": k, "text": f"{k} decided."} for k in ("choir", "minor", "mid", "big")]}
+    assert [d["key"] for d in build.home_decisions([meeting], NOW)] == ["big", "mid"]
+
+
+def test_short_keeps_whole_sentences_and_abbreviations():
+    text = "Council closed part of St. Johns Street under Bylaw No. 12. " + "A" * 200 + "."
+    assert build._short(text) == "Council closed part of St. Johns Street under Bylaw No. 12."
+
+
+def test_home_items_drop_old_posts_and_limit_each_source():
+    def post(title, src="a", days=1):
+        return {"title": title, "source": src, "dt": NOW - timedelta(days=days)}
+    entries = [post("1"), post("2"), post("3"), post("4", "b"), post("old", "c", 90)]
+    assert [i["title"] for i in build.home_items({"id": "community", "entries": entries}, NOW)] == ["1", "2", "4"]
+    news = [post("What’s On: Dec. 22"), post("Story")]
+    assert [i["title"] for i in build.home_items({"id": "news", "entries": news}, NOW)] == ["Story"]

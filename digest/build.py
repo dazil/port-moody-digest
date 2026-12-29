@@ -1,5 +1,6 @@
 """Render data/ into a static site in dist/."""
 
+import re
 import shutil
 from datetime import datetime, timedelta, timezone
 from email.utils import format_datetime
@@ -9,7 +10,13 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 from . import DIST_DIR, STATIC_DIR, TEMPLATE_DIR, ai, config, store
 
-HOME_PER_SECTION = 12
+HOME_PER_SECTION = {"news": 6, "city": 4}      # other sections get HOME_SMALL
+HOME_SMALL = 3
+HOME_PER_SOURCE = 2         # in the small sections, so one busy source cannot fill them
+HOME_MAX_AGE = timedelta(days=60)
+HOME_EVENTS = 5
+WHATS_ON = ("what’s on", "what's on")
+HOME_DECISIONS = 4
 SECTION_PAGE_LIMIT = 250
 FEED_LIMIT = 60
 
@@ -18,6 +25,53 @@ def _prepare(item: dict, source: dict, tz: ZoneInfo) -> dict:
     published = datetime.fromisoformat(item["published"])
     return {**item, "source_name": source["name"], "source_home": source["homepage"],
             "dt": published, "local": published.astimezone(tz)}
+
+
+def _short(text: str, limit: int = 190) -> str:
+    """Whole sentences from the start of text, as many as fit in limit (at least one)."""
+    sentences = re.split(r"(?<=[.!?])(?<!\bSt\.)(?<!\bNo\.)(?<!\bDr\.)(?<!\bMr\.)(?<!\bMs\.)\s+(?=[A-Z])", text)
+    out = sentences[0]
+    for s in sentences[1:]:
+        if len(out) + len(s) + 1 > limit:
+            break
+        out += " " + s
+    return out
+
+
+def home_decisions(past: list[dict], now: datetime) -> list[dict]:
+    """Recent decisions worth leading with: newest meeting first, most important first.
+
+    Ceremonial and routine items (no staff recommendation, or rated low) stay on the meeting page.
+    """
+    rank = {"high": 0, "medium": 1, None: 2}
+    found = []
+    for m in past:
+        if m["dt"] < now - HOME_MAX_AGE:
+            break
+        entries = {e["key"]: e for e in m["entries"]}
+        picks = []
+        for d in m["decisions"]:
+            entry = entries[d["key"]]
+            importance = entry["ai"]["importance"] if entry["ai"] else None
+            if d["text"] and entry["recommendations"] and importance in rank:
+                picks.append((rank[importance], {"meeting": m, "key": d["key"], "text": _short(d["text"])}))
+        found += [p for _, p in sorted(picks, key=lambda p: p[0])]
+    return found[:HOME_DECISIONS]
+
+
+def home_items(section: dict, now: datetime) -> list[dict]:
+    """The few recent headlines a section shows on the home page."""
+    limit = HOME_PER_SECTION.get(section["id"], HOME_SMALL)
+    shown, per_source = [], {}
+    for i in section["entries"]:
+        if len(shown) == limit or i["dt"] < now - HOME_MAX_AGE:
+            break
+        if i["title"].lower().startswith(WHATS_ON):     # dated event round-ups; the events page links the latest
+            continue
+        per_source[i["source"]] = per_source.get(i["source"], 0) + 1
+        if section["id"] in HOME_PER_SECTION or per_source[i["source"]] <= HOME_PER_SOURCE:
+            shown.append(i)
+    return shown
 
 
 def _meeting_view(m: dict, tz: ZoneInfo, cutoff: datetime, video_base: str) -> dict:
@@ -92,6 +146,9 @@ def gather(now: datetime | None = None) -> dict:
     video_base = site.get("meetings", {}).get("video_base", "")
     meetings = [_meeting_view(m, tz, cutoff, video_base) for m in store.load_meetings().values()]
     meetings.sort(key=lambda m: m["dt"])
+    marker = site.get("meetings", {}).get("closed_marker")
+    for m in meetings:
+        m["closed"] = bool(marker and marker in m["name"])
     upcoming = [m for m in meetings if not m["past"]]
     past = [m for m in reversed(meetings) if m["past"]]
     meeting_source = next((s for s in sources if s["type"] == "escribe" and s["enabled"]), None)
@@ -112,6 +169,8 @@ def gather(now: datetime | None = None) -> dict:
                     events.append({**e, "day": max(day, today), "time": None if e["all_day"] else start.astimezone(tz),
                                    "source_name": s["name"], "internal": False})
     for m in upcoming:
+        if m["closed"]:
+            continue
         events.append({"title": m["name"], "url": f"meetings/{m['id']}/index.html", "day": m["local"].date(),
                        "time": m["local"], "tags": ["City Hall"], "source_name": "City of Port Moody",
                        "internal": True})
@@ -121,7 +180,7 @@ def gather(now: datetime | None = None) -> dict:
         if not event_days or event_days[-1]["day"] != e["day"]:
             event_days.append({"day": e["day"], "events": []})
         event_days[-1]["events"].append(e)
-    whats_on = next((i for i in by_section.get("news", []) if i["title"].lower().startswith(("what’s on", "what's on"))), None)
+    whats_on = next((i for i in by_section.get("news", []) if i["title"].lower().startswith(WHATS_ON)), None)
 
     return {"site": site, "sources": sources, "tz": tz, "now": now, "by_id": by_id, "status": status,
             "counts": counts, "alerts": alerts, "meetings": meetings, "upcoming": upcoming, "past": past,
@@ -141,6 +200,7 @@ def template_env() -> Environment:
                       autoescape=select_autoescape(["html", "xml"]),
                       trim_blocks=True, lstrip_blocks=True)
     env.filters["day"] = lambda d: f"{d:%a} {d:%b} {d.day}, {d.year}"
+    env.filters["shortday"] = lambda d: f"{d:%b} {d.day}"
     env.filters["longday"] = lambda d: f"{d:%A}, {d:%B} {d.day}"
     env.filters["time"] = lambda d: f"{d:%I:%M %p}".lstrip("0").lower()
     env.filters["rfc822"] = format_datetime
@@ -168,11 +228,14 @@ def build_site() -> None:
 
     render("events.html", "events/index.html", root="../", event_days=event_days, whats_on=whats_on,
            event_sources=[s for s in sources if s["type"] == "events"])
-    render("index.html", "index.html", root="", alerts=data["alerts"], upcoming=upcoming[:5],
-           event_days=event_days[:3], whats_on=whats_on,
-           recent=past[:4], per_section=HOME_PER_SECTION,
-           next_meeting=next((m for m in upcoming if m["entries"]), upcoming[0] if upcoming else None),
-           last_decided=next((m for m in past if m["decisions"]), None))
+    featured = site.get("meetings", {}).get("featured", [])
+    public = [m for m in upcoming if not m["closed"]]
+    next_meeting = next((m for m in public if m["name"] in featured), public[0] if public else None)
+    render("index.html", "index.html", root="", alerts=data["alerts"], next_meeting=next_meeting,
+           decisions=home_decisions(past, data["now"]),
+           last_decided=next((m for m in past if m["decisions"]), None),
+           events=[{**e, "day": d["day"]} for d in event_days for e in d["events"]][:HOME_EVENTS],
+           home={sec["id"]: home_items(sec, data["now"]) for sec in sections})
     for m in meetings:
         render("meeting.html", f"meetings/{m['id']}/index.html", root="../../", m=m)
     for sec in sections:

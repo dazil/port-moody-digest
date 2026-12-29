@@ -2,7 +2,7 @@
 # this file and config/sources.yml; the code in digest/ is city-agnostic.
 
 name: Port Moody Digest
-tagline: A credited digest of public records and local reporting for Port Moody, BC
+tagline: Council, local news and events in Port Moody, BC, updated every hour
 municipality: Port Moody
 region: British Columbia
 timezone: America/Vancouver
@@ -54,6 +54,10 @@ newsletter:
   mailing_address: ""   # TODO: required by Canada's anti-spam law; printed in every email
 
 meetings:
+  # The home page leads with the next of these; others are on the calendar page.
+  featured: [Regular Council]
+  # Meetings with this in the name mostly happen behind closed doors.
+  closed_marker: "(to Close)"
   # Recordings are plain MP4 files; "#t=" opens them at an agenda item.
   video_base: https://video.isilive.ca/portmoody/
 
@@ -70,17 +74,22 @@ keywords:
 
 sections:
   - id: news
-    title: Local reporting
+    title: Local news
+    nav: News
     note: Headlines link to the publisher. Nothing is rewritten or summarized.
   - id: city
-    title: From City Hall
+    title: City notices
+    nav: City notices
     note: News and notices published by the City of Port Moody.
   - id: police
     title: Police releases
+    nav: Police
     note: Links only. Releases describe allegations, not findings.
   - id: community
     title: Community
+    nav: Community
     note: Posts from local organizations.
   - id: government
     title: Schools and region
+    nav: Schools and region
     note: School District 43, neighbouring governments and First Nations, and transit or provincial news that mentions the area.

@@ -15,16 +15,18 @@
     <a class="brand" href="{{ root }}index.html">{{ site.name }}</a>
     <p class="tagline">{{ site.tagline }}</p>
     <nav aria-label="Sections">
-      <a href="{{ root }}meetings/index.html">Council meetings</a>
-      <a href="{{ root }}events/index.html">Events</a>
-      {% for sec in sections %}
-      <a href="{{ root }}{{ sec.id }}/index.html">{{ sec.title }}</a>
+      <a href="{{ root }}meetings/index.html">Council</a>
+      {% for sec in sections if sec.id in ("news", "city") %}
+      <a href="{{ root }}{{ sec.id }}/index.html">{{ sec.nav or sec.title }}</a>
       {% endfor %}
-      <a href="{{ root }}sources/index.html">Sources &amp; credits</a>
+      <a href="{{ root }}events/index.html">Events</a>
+      {% for sec in sections if sec.id not in ("news", "city") %}
+      <a href="{{ root }}{{ sec.id }}/index.html">{{ sec.nav or sec.title }}</a>
+      {% endfor %}
+      {% if site.newsletter.username %}<a href="{{ root }}subscribe/index.html">Weekly email</a>{% endif %}
+
       <a href="{{ root }}about/index.html">About</a>
       {% if contact %}<a href="{{ contact }}">Contact</a>{% endif %}
-
-      {% if site.newsletter.username %}<a href="{{ root }}subscribe/index.html">Weekly email</a>{% endif %}
 
     </nav>
   </div>
