@@ -11,6 +11,20 @@
   {% if m.video_url %} · <a href="{{ m.video_url }}" rel="noopener">Video recording</a>{% endif %}
 </p>
 
+{% if m.input_deadline %}
+<section class="say">
+  <h2>Have your say</h2>
+  {% if m.input_deadline > now %}
+  <p>Write to council by <strong>{{ m.input_deadline|time|replace('12:00 pm', 'noon') }} on {{ m.input_deadline|longday }}</strong> with the
+    <a href="{{ services.input.form }}" rel="noopener">City's form</a>, or speak at the meeting for up to two minutes.
+    <a href="{{ root }}have-your-say/index.html">How it works</a></p>
+  {% else %}
+  <p>The deadline for written input has passed. You can still speak at the meeting for up to two minutes.
+    <a href="{{ root }}have-your-say/index.html">How it works</a></p>
+  {% endif %}
+</section>
+{% endif %}
+
 {% if m.overview %}
 <section class="brief">
   <h2>In brief <span class="ai">AI summary</span></h2>

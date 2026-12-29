@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block title %}{{ site.municipality }} City services and phone numbers · {{ site.name }}{% endblock %}
+{% block description %}Report a problem, find the garbage schedule, pay taxes, get a dog licence or reach the right phone number in {{ site.municipality }}. Direct links to the City's own pages.{% endblock %}
+{% block main %}
+<h1>City services</h1>
+<p class="note">Direct links to the City of {{ site.municipality }}'s own pages. This site is not run by the City and cannot
+  take reports or payments. Details checked {{ services.checked|longday }}, {{ services.checked.year }}; the City's pages are always the current word.</p>
+<section>
+  <h2>Who to call</h2>
+  <ul class="phones">
+    {% for p in services.urgent %}
+    <li><span>{{ p.label }}</span> <a href="tel:{{ p.phone|replace('-', '') }}">{{ p.phone }}</a></li>
+    {% endfor %}
+  </ul>
+</section>
+{% for g in services.groups %}
+<section>
+  <h2>{{ g.title }}</h2>
+  <ul class="items">
+    {% for s in g.links %}
+    <li><a class="headline" href="{{ s.url }}" rel="noopener">{{ s.title }}</a><span class="credit">{{ s.note }}</span></li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}
+<section>
+  <h2>Influence a decision</h2>
+  <p><a href="{{ root }}have-your-say/index.html">How to speak or write to council</a></p>
+</section>
+{% endblock %}

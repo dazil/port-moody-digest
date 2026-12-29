@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block title %}How to speak or write to {{ site.municipality }} council · {{ site.name }}{% endblock %}
+{% block description %}How to have your say at {{ site.municipality }} council: speak for two minutes, send written input before the deadline, appear as a delegation or watch a meeting.{% endblock %}
+{% block main %}
+{% set i = services.input %}
+<h1>Have your say</h1>
+<p>You don't need to be an expert, and two minutes is enough.</p>
+{% if next_input %}
+<section class="brief">
+  <h2>Next chance: {{ next_input.local|longday }}, {{ next_input.local|time }}</h2>
+  <p><a href="{{ root }}meetings/{{ next_input.id }}/index.html">{{ next_input.name }}</a>{% if next_input.location %}, {{ next_input.location }}{% endif %}.
+    Written input is due by <strong>{{ next_input.input_deadline|time|replace('12:00 pm', 'noon') }} on {{ next_input.input_deadline|longday }}</strong>.</p>
+</section>
+{% endif %}
+<section>
+  <h2>Speak at a meeting</h2>
+  <p>Regular Council and Council Standing Committee meetings include time for public input. Each speaker gets up to two minutes,
+    and the session is limited to 30 minutes. Come to City Hall when in-person attendance is available, or register ahead to speak
+    by Zoom. You can't speak if you join by telephone.</p>
+</section>
+<section>
+  <h2>Write to council</h2>
+  <p>Use the <a href="{{ i.form }}" rel="noopener">City's written input form</a>, or email
+    <a href="mailto:{{ i.email }}?subject=Public%20Input">{{ i.email }}</a> with "Public Input" in the subject line. The limit is 750 words, and it must
+    arrive at least {{ i.hours_before }} hours before the meeting starts. The City has rules on what it will include.</p>
+</section>
+<section>
+  <h2>Make a longer presentation</h2>
+  <p>A delegation gets five minutes. Send the City's request form at least 15 days before the meeting; the City decides whether to accept it.</p>
+</section>
+<section>
+  <h2>Public hearings</h2>
+  <p>Hearings on zoning and community plan changes have their own rules. Written input is due by noon on the day.
+    See <a href="{{ i.hearings }}" rel="noopener">how public hearings work</a>.</p>
+</section>
+<section>
+  <h2>Earlier, or just watching</h2>
+  <ul>
+    <li><a href="{{ i.engage }}" rel="noopener">Engage Port Moody</a> has the City's surveys and consultations, often well before a vote.</li>
+    <li><a href="{{ i.watch }}" rel="noopener">Watch a meeting live</a>. No registration is needed.</li>
+    <li><a href="{{ root }}council.ics">Add council meetings to your calendar</a>.</li>
+  </ul>
+</section>
+<p class="note">From the <a href="{{ i.source }}" rel="noopener">City's council meetings page</a>, checked {{ services.checked|longday }}, {{ services.checked.year }}.
+  Rules can change, so confirm there before you rely on a deadline. Registration links and the delegation form are on that page.</p>
+{% endblock %}

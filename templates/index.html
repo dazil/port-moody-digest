@@ -59,8 +59,17 @@
   </div>
   <p class="more"><a href="decisions/index.html">All council decisions</a> ·
     <a href="meetings/index.html">All meetings and agendas</a> ·
+    <a href="have-your-say/index.html">Have your say</a> ·
     <a href="council.ics">Add meetings to your calendar</a></p>
 </section>
+
+<nav class="quick" aria-label="City services shortcuts">
+  <strong>City services:</strong>
+  {% for g in services.groups %}{% for s in g.links if s.home %}
+  <a href="{{ s.url }}" rel="noopener">{{ s.short }}</a>
+  {% endfor %}{% endfor %}
+  <a href="services/index.html">All services and phone numbers</a>
+</nav>
 
 <div class="columns">
   <div class="main-col">

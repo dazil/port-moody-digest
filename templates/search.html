@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}Search · {{ site.name }}{% endblock %}
+{% block description %}Search {{ site.municipality }} council decisions and agendas, City services, notices, local headlines and events.{% endblock %}
+{% block main %}
+<h1>Search</h1>
+<form id="search-form" class="search big" role="search" data-root="{{ root }}">
+  <label class="sr" for="q">Search the site</label>
+  <input id="q" name="q" type="search" autocomplete="off" placeholder="Try parking, Rocky Point or recycling">
+  <button>Search</button>
+</form>
+<p class="note">Council decisions and agendas, City services and notices, headlines and events. Council descriptions
+  are <span class="ai">AI summary</span> text from the City's records. Your search stays in your browser.</p>
+<p id="search-note" class="note" role="status"></p>
+<ul id="results" class="items"></ul>
+<noscript><p>Search needs JavaScript. You can also browse <a href="{{ root }}decisions/index.html">council decisions</a>
+  or <a href="{{ root }}services/index.html">City services</a>.</p></noscript>
+<script src="{{ root }}static/search.js"></script>
+{% endblock %}

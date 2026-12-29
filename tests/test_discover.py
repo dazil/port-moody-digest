@@ -48,3 +48,27 @@ def test_calendar_lines_are_folded_and_escaped():
     text = discover.calendar(site, [{"id": "a", "name": "Council; é" * 12, "dt": start, "location": "Hall, 1 Road"}], start)
     assert all(len(line.encode()) <= 75 for line in text.split("\r\n"))
     assert "LOCATION:Hall\\, 1 Road" in text and "DTSTART:20270113T030000Z" in text
+
+
+def test_search_index_links_resolve_and_leave_out_police(dist):
+    rows = json.loads((dist / "search.json").read_text(encoding="utf-8"))
+    assert {"City service", "Council decision", "Council agenda"} <= {r["k"] for r in rows}
+    assert "Police releases" not in {r["k"] for r in rows}
+    pages = {}
+    for r in rows:
+        if r["u"].startswith("http"):
+            continue
+        path, _, anchor = r["u"].partition("#")
+        page = pages.setdefault(path, (dist / path).read_text(encoding="utf-8"))
+        assert f'id="{anchor}"' in page
+
+
+def test_written_input_deadline_is_seven_hours_before_council(dist):
+    rules = config.load_services()["input"]
+    data = build.gather()
+    council = [m for m in data["upcoming"] if m["name"] in rules["meetings"] and not m["closed"]]
+    for m in council:
+        assert "Have your say" in (dist / "meetings" / m["id"] / "index.html").read_text(encoding="utf-8")
+    seven = [m for m in council if (m["local"].hour, m["local"].minute) == (19, 0)]
+    if seven:
+        assert "by <strong>noon on" in (dist / "have-your-say" / "index.html").read_text(encoding="utf-8")

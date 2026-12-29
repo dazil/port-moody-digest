@@ -8,7 +8,7 @@ from zoneinfo import ZoneInfo
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from . import DIST_DIR, STATIC_DIR, TEMPLATE_DIR, ai, config, discover, store
+from . import DIST_DIR, STATIC_DIR, TEMPLATE_DIR, ai, config, discover, search, store
 
 HOME_PER_SECTION = {"news": 6, "city": 4}      # other sections get HOME_SMALL
 HOME_SMALL = 3
@@ -231,7 +231,14 @@ def build_site() -> None:
     event_days, whats_on = data["event_days"], data["whats_on"]
     env = template_env()
 
-    common = {"site": site, "now": data["now"].astimezone(data["tz"]), "sections": sections}
+    services = config.load_services()
+    rules = services["input"]
+    for m in upcoming:
+        if m["name"] in rules["meetings"] and not m["closed"]:
+            m["input_deadline"] = m["local"] - timedelta(hours=rules["hours_before"])
+    next_input = next((m for m in upcoming if m.get("input_deadline") and m["input_deadline"] > data["now"]), None)
+
+    common = {"site": site, "services": services, "now": data["now"].astimezone(data["tz"]), "sections": sections}
 
     if DIST_DIR.exists():
         shutil.rmtree(DIST_DIR)
@@ -273,6 +280,9 @@ def build_site() -> None:
     if (site.get("contact_form") or {}).get("access_key"):
         render("contact.html", "contact/index.html", root="../")
         render("thanks.html", "contact/thanks/index.html", root="../../", index=False)
+    render("services.html", "services/index.html", root="../")
+    render("say.html", "have-your-say/index.html", root="../", next_input=next_input)
+    render("search.html", "search/index.html", root="../")
     decided = [m for m in past if m["decisions"]]
     render("decisions.html", "decisions/index.html", root="../", decided=decided)
     render("decisions.md", "decisions.md", root="", decided=decided)
@@ -285,7 +295,8 @@ def build_site() -> None:
     render("feed.xml", "feed.xml", root="", feed_items=feed_items, by_id=data["by_id"])
 
     render("llms.txt", "llms.txt", root="", next_meeting=next_meeting, decided=decided[:6])
-    for name, text in (("sitemap.xml", discover.sitemap(listed)), ("robots.txt", discover.robots(base)),
+    for name, text in (("search.json", search.index(meetings, sections, event_days, services)),
+                       ("sitemap.xml", discover.sitemap(listed)), ("robots.txt", discover.robots(base)),
                        ("council.ics", discover.calendar(site, public, data["now"]))):
         (DIST_DIR / name).write_text(text, encoding="utf-8", newline="")
 

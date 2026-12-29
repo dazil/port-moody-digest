@@ -1,0 +1,52 @@
+# The City services page. Facts and phone numbers are copied from the linked City pages;
+# recheck them and update this date when editing.
+checked: 2026-12-29
+
+urgent:
+  - {label: "Police, fire or medical emergency, or downed power lines", phone: "911"}
+  - {label: "Gas emergency (FortisBC)", phone: "1-800-663-9911"}
+  - {label: "Broken water main, road hazard or sewer problem (City, 24 hours)", phone: "604-469-4574"}
+  - {label: "Police, non-emergency", phone: "604-461-3456"}
+  - {label: "Fire, non-emergency", phone: "604-469-7795"}
+  - {label: "Power outage (BC Hydro)", phone: "1-800-224-9376"}
+  - {label: "Wildlife posing a safety risk (Conservation Officer Service)", phone: "1-877-952-7277"}
+  - {label: "Health advice (HealthLink BC)", phone: "811"}
+
+# home: true puts the link in the row of shortcuts on the home page, under short.
+groups:
+  - title: Report and get help
+    links:
+      - {title: Report a problem, short: Report a problem, home: true, url: "https://www.portmoody.ca/resident-services/report-a-problem/", note: "Roads, graffiti, trees, water and sewer. Online, or 604-469-4574 at any hour."}
+      - {title: Bylaw complaints, url: "https://www.portmoody.ca/city-government/bylaws-and-policies/bylaw-enforcement/", note: "Noise, parking, untidy premises and zoning. Phone 604-469-4541."}
+      - {title: Emergency alerts by phone or text, short: Emergency alerts, home: true, url: "https://www.portmoody.ca/resident-services/emergency-preparedness/alertable/", note: "The City sends urgent warnings through Alertable. You have to sign up; it's free."}
+      - {title: Contact City Hall, url: "https://www.portmoody.ca/city-government/contact-information-and-feedback/", note: "604-469-4500, Monday to Friday 8:30 am to 5 pm except statutory holidays. Includes the Mayor and councillors."}
+  - title: Home and street
+    links:
+      - {title: Garbage collection and schedules, short: Garbage schedule, home: true, url: "https://www.portmoody.ca/resident-services/garbage-and-recycling/garbage-collection/", note: "Yearly collection schedules, what goes in the cart, and cart changes. Carts go out between 5:30 and 7:30 am."}
+      - {title: Recycling and green waste, url: "https://www.portmoody.ca/resident-services/garbage-and-recycling/", note: "All waste and recycling information."}
+      - {title: Snow and ice, short: Snow and ice, home: true, url: "https://www.portmoody.ca/resident-services/roads-traffic-and-construction/snow-and-ice-removal/", note: "Which roads are cleared first, and who looks after what."}
+      - {title: Roadwork and construction, short: Roadwork, home: true, url: "https://www.portmoody.ca/resident-services/roads-traffic-and-construction/roadwork-and-construction/", note: "Road and construction work in the city."}
+      - {title: Parking, url: "https://www.portmoody.ca/resident-services/parking/", note: "Permits, pay parking and tickets."}
+      - {title: Trees, url: "https://www.portmoody.ca/home-and-property/trees/", note: "Rules and permits for trees."}
+  - title: Pay and apply
+    links:
+      - {title: Property taxes, url: "https://www.portmoody.ca/home-and-property/property-taxes-and-utility-fees/property-taxes/", note: "Due dates, payment and home owner grants."}
+      - {title: Utility bills, url: "https://www.portmoody.ca/home-and-property/property-taxes-and-utility-fees/utility-bills/", note: "Water, sewer and waste charges."}
+      - {title: Dog licences, url: "https://www.portmoody.ca/home-and-property/pets/dog-licences/", note: "Get or renew a licence."}
+      - {title: Permits and licences, url: "https://www.portmoody.ca/resident-services/applications-licences-and-permits/", note: "Every City application in one list."}
+      - {title: Grants and funding, url: "https://www.portmoody.ca/resident-services/grants-and-funding/", note: "Community, block party and youth programs."}
+  - title: Recreation and spaces
+    links:
+      - {title: Recreation programs and registration, short: Recreation, home: true, url: "https://www.portmoody.ca/parks-recreation-and-environment/recreation/recreation-guide-and-registration/", note: "Program guide and how to register."}
+      - {title: "Facilities, fields and rentals", url: "https://www.portmoody.ca/parks-recreation-and-environment/facilities-fields-and-rentals/", note: "City rooms, sports fields and other spaces."}
+
+# Rules for taking part in council meetings, from the City's Council Meetings page.
+input:
+  source: https://www.portmoody.ca/city-government/council/council-meetings/
+  form: https://eforms.portmoody.ca/Legislative-Services/Council-Written-Public-Input
+  watch: https://www.portmoody.ca/city-government/council/council-meetings/watch-council-meetings-live/
+  hearings: https://www.portmoody.ca/city-government/council/public-hearing-information/
+  engage: https://engage.portmoody.ca/
+  email: clerks@portmoody.ca
+  hours_before: 7            # written input deadline
+  meetings: [Regular Council]  # meetings whose pages show the box

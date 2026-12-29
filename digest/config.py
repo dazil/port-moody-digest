@@ -10,6 +10,10 @@ def load_site() -> dict:
     return yaml.safe_load((CONFIG_DIR / "site.yml").read_text(encoding="utf-8"))
 
 
+def load_services() -> dict:
+    return yaml.safe_load((CONFIG_DIR / "services.yml").read_text(encoding="utf-8"))
+
+
 def load_sources() -> list[dict]:
     sources = yaml.safe_load((CONFIG_DIR / "sources.yml").read_text(encoding="utf-8"))["sources"]
     seen = set()

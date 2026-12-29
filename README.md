@@ -73,6 +73,13 @@ access key there with the address that should receive messages, and set `contact
 is public by design; **the address itself must never appear in this repo or on the site.** Without a key
 the page is not built and contact links go to `owner.contact_url`.
 
+## Resident tools
+
+- **City services** and **Have your say**: edit `config/services.yml`. Phone numbers, rules and deadlines are copied from the
+  City's pages, so recheck them now and then and update `checked`.
+- **Search**: `digest/search.py` writes `search.json`; `static/search.js` searches it in the visitor's browser. Police
+  releases are left out on purpose.
+
 ## Search, sharing and AI assistants
 
 Built automatically with the site (`digest/discover.py` and the templates):

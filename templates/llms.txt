@@ -24,6 +24,11 @@ Notes for accurate use:
 - [{{ m.name }}, {{ m.local|longday }}, {{ m.local.year }}]({{ site.base_url }}/meetings/{{ m.id }}/): {{ m.decisions|length }} items
 {% endfor %}
 
+## For residents
+
+- [City services and phone numbers]({{ site.base_url }}/services/): links to the City's own pages
+- [How to speak or write to council]({{ site.base_url }}/have-your-say/): deadlines and methods
+
 ## News and events
 
 {% for sec in sections %}

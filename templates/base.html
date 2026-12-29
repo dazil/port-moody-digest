@@ -45,6 +45,7 @@
       <a href="{{ root }}{{ sec.id }}/index.html">{{ sec.nav or sec.title }}</a>
       {% endfor %}
       <a href="{{ root }}events/index.html">Events</a>
+      <a href="{{ root }}services/index.html">City services</a>
       {% for sec in sections if sec.id not in ("news", "city") %}
       <a href="{{ root }}{{ sec.id }}/index.html">{{ sec.nav or sec.title }}</a>
       {% endfor %}
@@ -54,6 +55,13 @@
       {% if contact %}<a href="{{ contact }}">Contact</a>{% endif %}
 
     </nav>
+    {% if canonical != site.base_url ~ "/search/" %}
+    <form class="search" role="search" action="{{ root }}search/index.html">
+      <label class="sr" for="site-q">Search the site</label>
+      <input id="site-q" name="q" type="search" placeholder="Search council, services, events">
+      <button>Search</button>
+    </form>
+    {% endif %}
   </div>
 </header>
 <main id="main" class="wrap">
