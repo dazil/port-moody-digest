@@ -72,3 +72,12 @@ def test_written_input_deadline_is_seven_hours_before_council(dist):
     seven = [m for m in council if (m["local"].hour, m["local"].minute) == (19, 0)]
     if seven:
         assert "by <strong>noon on" in (dist / "have-your-say" / "index.html").read_text(encoding="utf-8")
+
+
+def test_external_links_open_in_a_new_tab_and_internal_ones_do_not(dist):
+    base = config.load_site()["base_url"]
+    for page in dist.rglob("*.html"):
+        for tag in re.findall(r"<a\s[^>]*>", page.read_text(encoding="utf-8")):
+            href = re.search(r'href="([^"]*)"', tag)[1]
+            external = href.startswith("http") and not href.startswith(base)
+            assert ('target="_blank"' in tag) == external, (page, tag)

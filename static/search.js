@@ -26,7 +26,8 @@
       : "Nothing found for “" + q + "”. Try fewer or different words.";
     hits.slice(0, LIMIT).forEach(function (h) {
       var r = h[1], li = document.createElement("li"), a = make("a", "headline", r.t);
-      a.href = /^https?:/.test(r.u) ? r.u : root + r.u;
+      if (/^https?:/.test(r.u)) { a.href = r.u; a.target = "_blank"; a.rel = "noopener"; }
+      else a.href = root + r.u;
       li.appendChild(a);
       var day = r.d ? new Date(r.d + "T12:00:00").toLocaleDateString("en-CA", {year: "numeric", month: "short", day: "numeric"}) : "";
       li.appendChild(make("span", "credit", [r.k, r.b, day].filter(Boolean).join(" · ")));

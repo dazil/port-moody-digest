@@ -212,6 +212,17 @@ def contact_link(site: dict, prefix: str) -> str:
     return site["owner"].get("contact_url") or ""
 
 
+def open_in_new_tab(html: str, base: str) -> str:
+    """Make every link to another site open in a new tab. Links within the site are left alone."""
+    def fix(match: re.Match) -> str:
+        tag = match[0]
+        if "target=" in tag or re.search(rf'href="{re.escape(base)}(?:[/"#?])', tag):
+            return tag
+        rel = "" if "rel=" in tag else ' rel="noopener"'
+        return f'{tag[:-1]}{rel} target="_blank">'
+    return re.sub(r'<a\s[^>]*?href="https?://[^>]*>', fix, html)
+
+
 def template_env() -> Environment:
     env = Environment(loader=FileSystemLoader(TEMPLATE_DIR),
                       autoescape=select_autoescape(["html", "xml"], default=False),
@@ -254,7 +265,8 @@ def build_site() -> None:
             listed.append(ctx["canonical"])
         path.parent.mkdir(parents=True, exist_ok=True)
         ctx["contact"] = contact_link(site, ctx["root"])
-        path.write_text(env.get_template(template).render(**common, **ctx), encoding="utf-8")
+        text = env.get_template(template).render(**common, **ctx)
+        path.write_text(open_in_new_tab(text, base) if out.endswith(".html") else text, encoding="utf-8")
 
     render("events.html", "events/index.html", root="../", event_days=event_days, whats_on=whats_on,
            event_sources=[s for s in sources if s["type"] == "events"])
