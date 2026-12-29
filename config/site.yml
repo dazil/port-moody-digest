@@ -47,7 +47,7 @@ ai:
 #   mode: draft  each issue is left as a draft in Buttondown for a person to send
 #   mode: send   each issue is emailed to all subscribers automatically
 newsletter:
-  username: pomodigest  # Buttondown username; the signup form is hidden when empty
+  username: ""          # Buttondown username; the signup form is hidden when empty. "pomodigest" is awaiting approval
   mode: "off"
   weekday: saturday     # agendas are usually posted the Friday before a meeting
   hour: 8               # local time
