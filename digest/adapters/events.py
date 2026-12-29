@@ -140,7 +140,52 @@ def parse_ldjson(page: str, source: dict, tz: ZoneInfo, today: date) -> list[dic
     return events
 
 
-PARSERS = {"pmpl": parse_pmpl, "pomoarts": parse_pomoarts, "tribe": parse_tribe, "ldjson": parse_ldjson}
+_MDY = re.compile(r"\b([A-Z][a-z]{2})[a-z]*\.?\s+(\d{1,2})(?:st|nd|rd|th)?\b(?:,?\s+(\d{4}))?")
+
+
+def parse_cards(page: str, source: dict, tz: ZoneInfo, today: date) -> list[dict]:
+    """A plain list of cards, each with a title and a date like "January 16 @ 7:30 pm".
+
+    The source's select block gives CSS selectors for card, title and date. Cards
+    whose title contains one of exclude_titles are dropped.
+    """
+    select = source["select"]
+    skip = [t.lower() for t in source.get("exclude_titles", [])]
+    events = []
+    for card in BeautifulSoup(page, "html.parser").select(select["card"]):
+        heading = card.select_one(select["title"])
+        title = " ".join(heading.get_text().split()) if heading else ""
+        if not title or any(t in title.lower() for t in skip):
+            continue
+        when = " ".join(d.get_text(" ", strip=True) for d in card.select(select["date"]))
+        days = []
+        try:
+            for month, day, year in _MDY.findall(when):
+                if month.lower() not in _MONTHS:
+                    continue
+                number = _MONTHS[month.lower()]
+                # Upcoming listings often leave out the year; an earlier month means next year.
+                guess = today.year + (1 if number < today.month - 1 else 0)
+                found = date(int(year) if year else guess, number, int(day))
+                if days and found < days[0] and not year:
+                    found = found.replace(year=found.year + 1)
+                days.append(found)
+        except ValueError:
+            continue
+        if not days:
+            continue
+        clock = [_clock(m) for m in _TIME.finditer(when)]
+        start, end = days[0], days[-1] if days[-1] > days[0] else None
+        if clock and end is None:
+            start = datetime(start.year, start.month, start.day, *clock[0], tzinfo=tz)
+            end = start.replace(hour=clock[1][0], minute=clock[1][1]) if len(clock) > 1 else None
+        link = card if card.name == "a" else card.find("a", href=True)
+        url = _link(urljoin(source["url"], link["href"])) if link else None
+        events.append(_event(source, title, url or source["url"], start, end))
+    return events
+
+
+PARSERS = {"cards": parse_cards, "pmpl": parse_pmpl, "pomoarts": parse_pomoarts, "tribe": parse_tribe, "ldjson": parse_ldjson}
 
 
 def fetch(fetcher, source: dict, tz: ZoneInfo, now: datetime) -> list[dict]:

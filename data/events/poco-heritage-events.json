@@ -1,0 +1,52 @@
+[
+ {
+  "all_day": false,
+  "end": "2027-01-04T11:30:00-07:00",
+  "id": "845a0d561696eb5f",
+  "source": "poco-heritage-events",
+  "start": "2027-01-04T10:30:00-07:00",
+  "tags": [],
+  "title": "Rhymes of Times",
+  "url": "https://pocoheritage.org/calendar/events-and-programming/"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-06T19:30:00-07:00",
+  "id": "8b47aad90be33eb3",
+  "source": "poco-heritage-events",
+  "start": "2027-01-06T18:30:00-07:00",
+  "tags": [],
+  "title": "PoCo Geneaology Group Meeting",
+  "url": "https://pocoheritage.org/calendar/events-and-programming/"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-11T12:00:00-07:00",
+  "id": "baa9b728f1815b12",
+  "source": "poco-heritage-events",
+  "start": "2027-01-11T10:30:00-07:00",
+  "tags": [],
+  "title": "Heritage Writer's Group",
+  "url": "https://pocoheritage.org/calendar/events-and-programming/"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-12T12:00:00-07:00",
+  "id": "d90b53df3eabdf61",
+  "source": "poco-heritage-events",
+  "start": "2027-01-12T10:00:00-07:00",
+  "tags": [],
+  "title": "Heritage Detectives",
+  "url": "https://pocoheritage.org/calendar/events-and-programming/"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-18T12:00:00-07:00",
+  "id": "a454b4158b85b0ab",
+  "source": "poco-heritage-events",
+  "start": "2027-01-18T10:30:00-07:00",
+  "tags": [],
+  "title": "Heritage Writer's Group",
+  "url": "https://pocoheritage.org/calendar/events-and-programming/"
+ }
+]

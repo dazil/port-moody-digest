@@ -312,3 +312,15 @@ def test_home_events_limit_neighbouring_towns():
         return {"title": title, "nearby": nearby}
     days = [{"day": 1, "events": [e("n1", True), e("n2", True), e("n3", True), e("local", False)]}]
     assert [x["title"] for x in build.home_events(days)] == ["n1", "n2", "local"]
+
+
+def test_card_events_infer_year_times_and_ranges():
+    def card(title, when, href="/e"):
+        return f'<div class="c"><a href="{href}"><p class="t">{title}</p><p class="d">{when}</p></a></div>'
+    page = (card("Concert", "January 16 @ 7:30 pm") + card("Show", "December 20 - January 9") + card("Winter Closure", "January 2")
+            + card("Museum", "January 4, 2027 10:30 am - 11:30 am") + card("No date", "Date to come"))
+    src = source(url="https://example.ca/events", select={"card": ".c", "title": ".t", "date": ".d"}, exclude_titles=["closure"])
+    concert, show, museum = events.parse_cards(page, src, TZ, NOW.date())
+    assert concert["start"].startswith("2027-01-16T19:30") and concert["url"] == "https://example.ca/e"
+    assert (show["start"], show["end"], show["all_day"]) == ("2026-12-20", "2027-01-09", True)
+    assert museum["end"].startswith("2027-01-04T11:30")

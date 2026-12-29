@@ -1,0 +1,132 @@
+[
+ {
+  "all_day": false,
+  "end": null,
+  "id": "00f82aae60441155",
+  "source": "place-des-arts-events",
+  "start": "2027-01-16T19:30:00-07:00",
+  "tags": [],
+  "title": "A Celebration of Robbie Burns with Blackthorn",
+  "url": "https://placedesarts.ca/events/a-celebration-of-robbie-burns-with-blackthorn-2027/"
+ },
+ {
+  "all_day": false,
+  "end": null,
+  "id": "d3b150c7b7055391",
+  "source": "place-des-arts-events",
+  "start": "2027-01-22T19:00:00-07:00",
+  "tags": [],
+  "title": "January Exhibition Opening Reception",
+  "url": "https://placedesarts.ca/events/january-exhibition-opening-reception-2/"
+ },
+ {
+  "all_day": false,
+  "end": null,
+  "id": "4b0d638ad4a5af4e",
+  "source": "place-des-arts-events",
+  "start": "2027-01-30T19:00:00-07:00",
+  "tags": [],
+  "title": "Music and Mindfulness",
+  "url": "https://placedesarts.ca/events/music-and-mindfulness-2027/"
+ },
+ {
+  "all_day": false,
+  "end": null,
+  "id": "6ebffea5f2323af8",
+  "source": "place-des-arts-events",
+  "start": "2027-02-05T19:00:00-07:00",
+  "tags": [],
+  "title": "pARTy@PdA: Paint like Bob",
+  "url": "https://placedesarts.ca/events/partypda-paint-like-bob-2027/"
+ },
+ {
+  "all_day": false,
+  "end": null,
+  "id": "da8b4aed409855f7",
+  "source": "place-des-arts-events",
+  "start": "2027-02-07T13:00:00-07:00",
+  "tags": [],
+  "title": "Family Day @ PdA",
+  "url": "https://placedesarts.ca/events/family-day-pda-feb-7-2027/"
+ },
+ {
+  "all_day": false,
+  "end": null,
+  "id": "51687e432a95abbc",
+  "source": "place-des-arts-events",
+  "start": "2027-02-21T13:00:00-07:00",
+  "tags": [],
+  "title": "Kids Concerts: Instruments of Ancient Times with Boris Sichon",
+  "url": "https://placedesarts.ca/events/kids-concerts-instruments-of-ancient-times-with-boris-sichon-2027/"
+ },
+ {
+  "all_day": false,
+  "end": null,
+  "id": "a1049c56bad93921",
+  "source": "place-des-arts-events",
+  "start": "2027-03-05T19:00:00-07:00",
+  "tags": [],
+  "title": "pARTy@PdA: Self-Portrait Wire Sculpture",
+  "url": "https://placedesarts.ca/events/partypda-self-portrait-wire-sculpture-2027/"
+ },
+ {
+  "all_day": false,
+  "end": null,
+  "id": "501b45dbafc15998",
+  "source": "place-des-arts-events",
+  "start": "2027-04-02T19:00:00-07:00",
+  "tags": [],
+  "title": "April Exhibition Opening Reception",
+  "url": "https://placedesarts.ca/events/april-exhibition-opening-reception-2/"
+ },
+ {
+  "all_day": false,
+  "end": null,
+  "id": "f99a277b2e16a98b",
+  "source": "place-des-arts-events",
+  "start": "2027-04-04T13:00:00-07:00",
+  "tags": [],
+  "title": "Family Day @ PdA",
+  "url": "https://placedesarts.ca/events/family-day-pda-april-4-2027/"
+ },
+ {
+  "all_day": false,
+  "end": null,
+  "id": "1730b1f9dda335b5",
+  "source": "place-des-arts-events",
+  "start": "2027-04-17T19:30:00-07:00",
+  "tags": [],
+  "title": "Concert Series: From the Land of the Celts",
+  "url": "https://placedesarts.ca/events/concert-series-from-the-land-of-the-celts-2027/"
+ },
+ {
+  "all_day": false,
+  "end": null,
+  "id": "903528235793c4e5",
+  "source": "place-des-arts-events",
+  "start": "2027-05-14T19:00:00-07:00",
+  "tags": [],
+  "title": "pARTy@PdA: Knot Too Serious: Macramé Sampler",
+  "url": "https://placedesarts.ca/events/partypda-knot-too-serious-macrame-sampler-2027/"
+ },
+ {
+  "all_day": false,
+  "end": null,
+  "id": "f292596da3cae9b9",
+  "source": "place-des-arts-events",
+  "start": "2027-05-28T19:00:00-07:00",
+  "tags": [],
+  "title": "May Exhibition Opening Reception",
+  "url": "https://placedesarts.ca/events/may-exhibition-opening-reception/"
+ },
+ {
+  "all_day": true,
+  "end": "2027-06-03",
+  "id": "85054eaccbc45be6",
+  "source": "place-des-arts-events",
+  "start": "2027-06-02",
+  "tags": [],
+  "title": "Upcoming Theatre Ensemble Performances",
+  "url": "https://placedesarts.ca/events/upcoming-theatre-ensemble-performances/"
+ }
+]

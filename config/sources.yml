@@ -109,7 +109,7 @@ sources:
     type: events
     parser: tribe
     url: https://visitcoquitlam.ca/wp-json/tribe/events/v1/events?per_page=50
-    exclude_venues: [Evergreen Arts]      # listed by the venue itself, above
+    exclude_venues: [Evergreen Arts, Place des Arts]      # listed by the venues themselves
     nearby: true
     section: events
     enabled: true
@@ -122,6 +122,55 @@ sources:
     type: events
     parser: ldjson
     url: https://www.burkemountainnaturalists.ca/events-calendar/
+    nearby: true
+    section: events
+    enabled: true
+    permission: not-required
+    terms: Event name, time and link only.
+
+  - id: place-des-arts-events
+    name: Place des Arts, Coquitlam
+    homepage: https://placedesarts.ca/events/
+    type: events
+    parser: cards
+    url: https://placedesarts.ca/events/
+    select:
+      card: ".tile-events"
+      title: ".tile-events__content__title"
+      date: ".tile-events__content__date"
+    nearby: true
+    section: events
+    enabled: true
+    permission: not-required
+    terms: Event name, time and link only.
+
+  - id: port-coquitlam-events
+    name: City of Port Coquitlam
+    homepage: https://www.portcoquitlam.ca/explore-poco/events
+    type: events
+    parser: cards
+    url: https://www.portcoquitlam.ca/explore-poco/events
+    select:
+      card: ".paragraph--type--card"
+      title: ".card__title"
+      date: ".field--name-field-card-content"
+    nearby: true
+    section: events
+    enabled: true
+    permission: not-required
+    terms: Event name, time and link only.
+
+  - id: poco-heritage-events
+    name: PoCo Heritage Museum, Port Coquitlam
+    homepage: https://pocoheritage.org/calendar/events-and-programming/
+    type: events
+    parser: cards
+    url: https://pocoheritage.org/calendar/events-and-programming/
+    select:
+      card: "li.simcal-event"
+      title: ".simcal-event-title"
+      date: ".simcal-event-start-date, .simcal-event-start-time, .simcal-event-end-time, .simcal-event-end-date"
+    exclude_titles: [closure, closed]
     nearby: true
     section: events
     enabled: true

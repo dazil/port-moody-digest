@@ -1,0 +1,132 @@
+[
+ {
+  "all_day": true,
+  "end": null,
+  "id": "cf8cbfb7f76491a5",
+  "source": "port-coquitlam-events",
+  "start": "2027-02-15",
+  "tags": [],
+  "title": "Family Day",
+  "url": "https://www.portcoquitlam.ca/explore-poco/events/family-day"
+ },
+ {
+  "all_day": true,
+  "end": null,
+  "id": "4b80471cb20f7945",
+  "source": "port-coquitlam-events",
+  "start": "2027-02-24",
+  "tags": [],
+  "title": "Pink Shirt Day",
+  "url": "https://www.portcoquitlam.ca/explore-poco/events/pink-shirt-day"
+ },
+ {
+  "all_day": true,
+  "end": null,
+  "id": "8f163647c33cd896",
+  "source": "port-coquitlam-events",
+  "start": "2027-04-24",
+  "tags": [],
+  "title": "Earth Day Event",
+  "url": "https://www.portcoquitlam.ca/explore-poco/events/earth-day"
+ },
+ {
+  "all_day": true,
+  "end": null,
+  "id": "0ba4fed95b2576c3",
+  "source": "port-coquitlam-events",
+  "start": "2027-05-08",
+  "tags": [],
+  "title": "May Days",
+  "url": "https://www.portcoquitlam.ca/explore-poco/events/may-days"
+ },
+ {
+  "all_day": true,
+  "end": null,
+  "id": "8157384cf8beda43",
+  "source": "port-coquitlam-events",
+  "start": "2027-05-22",
+  "tags": [],
+  "title": "Public Works Open House",
+  "url": "https://www.portcoquitlam.ca/explore-poco/events/public-works-week"
+ },
+ {
+  "all_day": true,
+  "end": null,
+  "id": "12b45221f6af4935",
+  "source": "port-coquitlam-events",
+  "start": "2027-06-12",
+  "tags": [],
+  "title": "Garage Sale",
+  "url": "https://www.portcoquitlam.ca/explore-poco/events/garage-sale"
+ },
+ {
+  "all_day": true,
+  "end": null,
+  "id": "e711edcb9a0d656e",
+  "source": "port-coquitlam-events",
+  "start": "2027-07-01",
+  "tags": [],
+  "title": "Canada Day",
+  "url": "https://www.portcoquitlam.ca/explore-poco/events/canada-day"
+ },
+ {
+  "all_day": true,
+  "end": "2027-08-22",
+  "id": "0a691d55edc63b6c",
+  "source": "port-coquitlam-events",
+  "start": "2027-07-04",
+  "tags": [],
+  "title": "Music in the Square",
+  "url": "https://www.portcoquitlam.ca/explore-poco/events/music-square"
+ },
+ {
+  "all_day": true,
+  "end": "2027-09-04",
+  "id": "a228bd18c8b42027",
+  "source": "port-coquitlam-events",
+  "start": "2027-07-10",
+  "tags": [],
+  "title": "Cinema Under the Stars",
+  "url": "https://www.portcoquitlam.ca/explore-poco/events/cinema-under-stars"
+ },
+ {
+  "all_day": true,
+  "end": null,
+  "id": "752219aa0f441eb1",
+  "source": "port-coquitlam-events",
+  "start": "2027-07-18",
+  "tags": [],
+  "title": "Pride in PoCo",
+  "url": "https://www.portcoquitlam.ca/explore-poco/events/pride-poco"
+ },
+ {
+  "all_day": true,
+  "end": null,
+  "id": "1f1a9ed8f5de8e65",
+  "source": "port-coquitlam-events",
+  "start": "2027-08-28",
+  "tags": [],
+  "title": "Car Free Day",
+  "url": "https://www.portcoquitlam.ca/explore-poco/events/car-free-day"
+ },
+ {
+  "all_day": true,
+  "end": null,
+  "id": "072b411161a5dd16",
+  "source": "port-coquitlam-events",
+  "start": "2027-09-19",
+  "tags": [],
+  "title": "Terry Fox Hometown Run",
+  "url": "https://www.portcoquitlam.ca/explore-poco/events/terry-fox-hometown-run"
+ },
+ {
+  "all_day": true,
+  "end": null,
+  "id": "2170d08e3f758309",
+  "source": "port-coquitlam-events",
+  "start": "2027-11-11",
+  "tags": [],
+  "title": "Remembrance Day",
+  "url": "https://www.portcoquitlam.ca/explore-poco/events/remembrance-day"
+ }
+]
