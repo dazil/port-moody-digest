@@ -78,7 +78,7 @@ def gather(now: datetime | None = None) -> dict:
     by_section: dict[str, list[dict]] = {}
     counts: dict[str, int] = {}
     for s in sources:
-        if not s["enabled"] or s["type"] != "rss":
+        if not s["enabled"] or s["type"] not in ("rss", "sd43"):
             continue
         items = [_prepare(i, s, tz) for i in store.load_items(s["id"])]
         counts[s["id"]] = len(items)

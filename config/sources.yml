@@ -332,3 +332,95 @@ sources:
     enabled: true
     permission: not-required
     terms: Copyright Province of British Columbia. Headline and link only.
+
+  # ---- Schools, neighbours and region (added 2026-12-29) -----------------
+
+  - id: sd43
+    name: School District No. 43 (Coquitlam)
+    homepage: https://www.sd43.bc.ca/
+    type: sd43
+    url: https://brandingsearch-prod.azurewebsites.net/ps/sd43/_ci/ps
+    section: government
+    filter: all
+    site_id: 5
+    enabled: true
+    permission: not-required
+    terms: Copyright SD43; reproducing its content is not permitted. Headline and link only. Read from the list behind its public news page because it has no feed.
+
+  - id: coquitlam
+    name: City of Coquitlam
+    homepage: https://www.coquitlam.ca/
+    type: rss
+    url: https://www.coquitlam.ca/rssfeed.aspx?ModID=1&CID=All-newsflash.xml
+    section: government
+    filter: all
+    enabled: true
+    permission: not-required
+    terms: Copyright City of Coquitlam. Headline and link only.
+
+  - id: tsleil-waututh
+    name: səlilwətaɬ (Tsleil-Waututh Nation)
+    homepage: https://twnation.ca/
+    type: rss
+    url: https://twnation.ca/feed/
+    section: government
+    filter: all
+    enabled: true
+    permission: not-required
+    terms: Copyright Tsleil-Waututh Nation. Headline and link only.
+
+  - id: translink-buzzer
+    name: TransLink – The Buzzer blog
+    homepage: https://buzzer.translink.ca/
+    type: rss
+    url: https://buzzer.translink.ca/feed/
+    section: government
+    filter: keywords
+    keywords: [Evergreen Extension, Millennium Line, West Coast Express, Inlet Centre, Coquitlam Central]
+    enabled: true
+    permission: not-required
+    terms: Copyright TransLink. Headline and link only, for posts that mention the area or its transit lines.
+
+  - id: bc-gov-health
+    name: Government of British Columbia – Ministry of Health
+    homepage: https://news.gov.bc.ca/
+    type: rss
+    url: https://news.gov.bc.ca/ministries/health/feed
+    section: government
+    filter: keywords
+    enabled: true
+    permission: not-required
+    terms: Copyright Province of British Columbia. Headline and link only.
+
+  - id: bc-gov-education
+    name: Government of British Columbia – Ministry of Education and Child Care
+    homepage: https://news.gov.bc.ca/
+    type: rss
+    url: https://news.gov.bc.ca/ministries/education-and-child-care/feed
+    section: government
+    filter: keywords
+    enabled: true
+    permission: not-required
+    terms: Copyright Province of British Columbia. Headline and link only.
+
+  - id: crossroads-hospice
+    name: Crossroads Hospice Society
+    homepage: https://www.crossroadshospice.org/
+    type: rss
+    url: https://www.crossroadshospice.org/blog-feed.xml
+    section: community
+    filter: all
+    enabled: true
+    permission: not-required
+    terms: Headline and link only.
+
+  - id: anmore
+    name: Village of Anmore
+    homepage: https://anmore.com/
+    type: rss
+    url: https://anmore.com/feed/
+    section: government
+    filter: all
+    enabled: false
+    permission: pending
+    terms: Its terms prohibit any reuse without written permission. Not included.

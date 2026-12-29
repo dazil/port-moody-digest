@@ -1,4 +1,8 @@
 {
+ "https://buzzer.translink.ca/feed/": {
+  "etag": "\"c1a6029abe9ee801a9df9526a61e2cca\"",
+  "last_modified": "Tue, 22 Dec 2026 18:57:20 GMT"
+ },
  "https://globalnews.ca/bc/feed/": {
   "etag": "W/\"11d7b640538a4e6c90b73b380806f2e3\"",
   "last_modified": "Tue, 29 Dec 2026 14:55:34 GMT"
@@ -26,6 +30,9 @@
  "https://tricitiespride.ca/feed/": {
   "last_modified": "Tue, 29 Dec 2026 13:43:24 GMT"
  },
+ "https://twnation.ca/feed/": {
+  "last_modified": "Fri, 18 Dec 2026 16:23:06 GMT"
+ },
  "https://vancouver.citynews.ca/?s=port+moody&feed=rss2": {
   "etag": "\"9d37f72dd3175a82304c197396151bc1\"",
   "last_modified": "Tue, 29 Dec 2026 14:58:08 GMT"
@@ -40,6 +47,9 @@
  "https://www.burkemountainnaturalists.ca/feed/": {
   "etag": "\"bbaa5982dbc4e0279c0f6b3b74ef5ca0\"",
   "last_modified": "Tue, 29 Dec 2026 03:09:06 GMT"
+ },
+ "https://www.crossroadshospice.org/blog-feed.xml": {
+  "last_modified": "Tue, 29 Dec 2026 16:01:42 GMT"
  },
  "https://www.freshetnews.ca/?s=%22port+moody%22&feed=rss2": {
   "etag": "W/\"fd16ab5f8795cd035f1eef0468073b4e\"",

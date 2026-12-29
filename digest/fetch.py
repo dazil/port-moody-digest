@@ -96,6 +96,12 @@ class Fetcher:
         r.raise_for_status()
         return r.json()
 
+    def post_form(self, url: str, fields: dict) -> dict:
+        self._check(url)
+        r = self.client.post(url, data=fields)
+        r.raise_for_status()
+        return r.json()
+
     def close(self) -> None:
         store.save_state(self.cache_name, self.cache)
         self.client.close()

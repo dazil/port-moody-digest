@@ -112,6 +112,9 @@ Settings → Pages.
 - **Sources that are switched off on purpose:** Tri-Cities Dispatch (its terms ban aggregating and
   deep linking without written consent), Daily Hive, The Province, CTV and CBC. Do not enable the
   Dispatch or Daily Hive without written permission.
+- **School District 43 has no feed.** `digest/adapters/sd43.py` reads the undocumented JSON service behind
+  its news page. If SD43 changes it, the source shows as unreachable on the Sources page.
+- **Anmore is off:** its terms prohibit any reuse without written permission.
 - **Tri-Cities Pride is paused** (2026-12-29): its site appears hacked and its feed is full of casino
   spam. The spam headlines remain in `data/` history. Re-enable once the feed is clean.
 - **Terms still to read** (kept on at launch by the owner's decision): sources marked `permission: unreviewed` (Global, CityNews,

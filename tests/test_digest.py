@@ -1,8 +1,10 @@
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
 
+import pytest
+
 from digest import config, store
-from digest.adapters import escribe, rss
+from digest.adapters import escribe, rss, sd43
 
 TZ = ZoneInfo("America/Vancouver")
 NOW = datetime(2026, 12, 5, 12, 0, tzinfo=timezone.utc)
@@ -235,3 +237,24 @@ def test_library_and_pomoarts_events_are_parsed():
     [e] = events.parse_pomoarts(arts, {"id": "arts", "url": "https://arts/events"}, TZ, date(2026, 12, 5))
     assert (e["title"], e["start"], e["end"], e["all_day"]) == ("Sip N Shop", "2026-12-04", None, True)
     assert e["url"] == "https://arts/e/sip"
+
+
+def sd43_source():
+    return source(id="sd43", homepage="https://www.sd43.bc.ca/")
+
+
+def test_sd43_items_keep_only_headline_date_and_link():
+    payload = {"IsSuccess": True, "Result": {"Items": [
+        {"Title": " Transition  Night ", "Url": "/{s}/transition-night.1", "PromStartUtc": "2612041600",
+         "Description": "Body text"},
+        {"Title": "", "Url": "/x"}]}}
+    [item] = sd43.parse(payload, sd43_source(), NOW)
+    assert item["title"] == "Transition Night"
+    assert item["url"] == "https://www.sd43.bc.ca/transition-night.1"
+    assert item["published"] == "2026-12-04T16:00:00+00:00" and item["date_from_source"]
+    assert "Body text" not in str(item)
+
+
+def test_sd43_empty_answer_is_an_error_not_silence():
+    with pytest.raises(ValueError):
+        sd43.parse({"IsSuccess": True, "Result": {"Items": []}}, sd43_source(), NOW)

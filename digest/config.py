@@ -2,7 +2,7 @@ import yaml
 
 from . import CONFIG_DIR
 
-VALID_TYPES = {"rss", "escribe", "highlights", "events"}
+VALID_TYPES = {"rss", "escribe", "highlights", "events", "sd43"}
 VALID_PERMISSIONS = {"granted", "not-required", "pending", "unreviewed"}
 
 

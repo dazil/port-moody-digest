@@ -5,7 +5,7 @@ from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 from . import config, meetings, store
-from .adapters import escribe, events, rss
+from .adapters import escribe, events, rss, sd43
 from .fetch import Blocked, Fetcher
 
 
@@ -55,12 +55,17 @@ def fetch_all(only: str | None = None) -> int:
                     store.save_events(sid, found)
                     last_fetch[sid] = now.isoformat(timespec="seconds")
                     print(f"  {sid}: {len(found)} upcoming events")
+            elif source["type"] == "sd43":
+                fresh = sd43.fetch(fetcher, source, tz, now)
+                merged, added = store.merge_items(store.load_items(sid), fresh)
+                store.save_items(sid, merged)
+                print(f"  {sid}: {len(fresh)} matched ({added} new)")
             else:
                 content = fetcher.get(source["url"])
                 if content is None:
                     print(f"  {sid}: not modified")
                 else:
-                    fresh = rss.parse(content, source, site["keywords"], tz, now)
+                    fresh = rss.parse(content, source, site["keywords"] + source.get("keywords", []), tz, now)
                     if source["mode"] == "snapshot":
                         store.save_items(sid, fresh)
                         print(f"  {sid}: {len(fresh)} current")
