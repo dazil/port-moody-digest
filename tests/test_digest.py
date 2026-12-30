@@ -328,7 +328,7 @@ def test_card_events_infer_year_times_and_ranges():
 
 def test_market_season_becomes_weekly_events_from_today():
     page = "<a>Port Moody Farmers Market</a> <a>Community</a> <p>Port Moody Winter Market runs every Sunday from November 1, 2026 to January 10, 2027 at our NEW location.</p><p>Coquitlam Farmers Market runs every Sunday at the Lot from May 3rd, 2026 to October 25th, 2026.</p>"
-    src = source(url="https://m.example/", match="Port Moody", hours={"Sunday": ["10:00", "14:00"]})
+    src = source(url="https://m.example/", homepage="https://m.example/market", match="Port Moody", hours={"Sunday": ["10:00", "14:00"]})
     got = events.parse_market(page, src, TZ, date(2026, 12, 30))
     assert [e["start"][:16] for e in got] == ["2027-01-03T10:00", "2027-01-10T10:00"]
     assert got[0]["title"] == "Port Moody Winter Market"
