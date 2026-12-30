@@ -212,11 +212,11 @@ sources:
     url: https://tricitiesdispatch.com/category/port-moody/feed/
     section: news
     filter: all
-    enabled: false
-    permission: pending
+    enabled: false          # permission is settled; waiting for their site to let our reader in
+    permission: granted
     terms: >
-      Terms of Use prohibit aggregating or deep linking without prior written
-      consent. Not included until the Dispatch agrees.
+      Headline, byline, date and link, with the Dispatch's written permission
+      (December 2026). Not listed yet because its site blocks automated readers.
 
   - id: freshet
     name: Freshet News

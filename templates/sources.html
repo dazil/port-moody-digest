@@ -26,7 +26,7 @@ waiting on permission for, are listed too, so you can see what is missing and wh
 {% for s in sources if not s.enabled %}
   <li>
     <a class="headline" href="{{ s.homepage }}" rel="noopener">{{ s.name }}</a>
-    <span class="credit">{% if s.permission == "pending" %}awaiting permission{% else %}terms under review{% endif %}</span>
+    <span class="credit">{% if s.permission == "pending" %}awaiting permission{% elif s.permission == "granted" %}permission granted, not connected yet{% else %}terms under review{% endif %}</span>
     <span class="terms">{{ s.terms }}</span>
   </li>
 {% endfor %}

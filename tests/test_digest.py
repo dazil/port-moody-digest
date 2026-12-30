@@ -91,7 +91,7 @@ def test_escribe_meeting_is_parsed_with_absolute_links():
 def test_registry_is_valid_and_unpermitted_sources_are_off():
     sources = {s["id"]: s for s in config.load_sources()}
     # Sources whose terms forbid aggregation stay off until permission is granted.
-    assert sources["tricities-dispatch"]["enabled"] is False
+    assert not any(s["enabled"] for s in sources.values() if s["permission"] == "pending")
     assert sources["daily-hive"]["enabled"] is False
     sections = {sec["id"] for sec in config.load_site()["sections"]} | {"alerts", "meetings", "events"}
     assert all(s["section"] in sections for s in sources.values())

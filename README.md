@@ -133,9 +133,11 @@ Settings → Pages.
 
 ## Notes
 
-- **Sources that are switched off on purpose:** Tri-Cities Dispatch (its terms ban aggregating and
-  deep linking without written consent), Daily Hive, The Province, CTV and CBC. Do not enable the
-  Dispatch or Daily Hive without written permission.
+- **Sources that are switched off on purpose:** Daily Hive, The Province, CTV and CBC. Do not enable
+  Daily Hive without written permission.
+- **Tri-Cities Dispatch gave written permission** (December 2026) for headline, byline, date and link on the site
+  and in the weekly email: no article text, photos or AI summaries, and removal on request. It stays off until
+  its site lets our reader past the browser check (403). Then set `enabled: true`.
 - **School District 43 has no feed.** `digest/adapters/sd43.py` reads the undocumented JSON service behind
   its news page. If SD43 changes it, the source shows as unreachable on the Sources page.
 - **Anmore is off:** its terms prohibit any reuse without written permission.
@@ -143,7 +145,7 @@ Settings → Pages.
   spam. The spam headlines remain in `data/` history. Re-enable once the feed is clean.
 - **Terms still to read** (kept on at launch by the owner's decision): sources marked `permission: unreviewed` (Global, CityNews,
   The Tyee, BIV, Storeys, Vancouver Is Awesome).
-- **Permission requests to send:** Tri-Cities Dispatch, Freshet News (for future summaries), City of
+- **Permission requests to send:** Freshet News (for future summaries), City of
   Port Moody (summaries of web content and council documents), Community Volunteer Connections.
 - The crawler obeys robots.txt and crawl delays; a source it is not allowed to read is skipped and
   reported, never worked around.
