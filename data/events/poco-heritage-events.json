@@ -48,5 +48,15 @@
   "tags": [],
   "title": "Heritage Writer's Group",
   "url": "https://pocoheritage.org/calendar/events-and-programming/"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-26T12:00:00-07:00",
+  "id": "2e9ec32ae1a072fb",
+  "source": "poco-heritage-events",
+  "start": "2027-01-26T10:00:00-07:00",
+  "tags": [],
+  "title": "Heritage Detectives",
+  "url": "https://pocoheritage.org/calendar/events-and-programming/"
  }
 ]
