@@ -177,6 +177,46 @@ sources:
     permission: not-required
     terms: Event name, time and link only.
 
+  - id: farmers-market-events
+    name: Port Moody Farmers Market
+    homepage: https://makebakegrow.com/port-moody-market
+    type: events
+    parser: market
+    url: https://makebakegrow.com/          # states each season's dates
+    match: Port Moody
+    hours: {Sunday: ["10:00", "14:00"], Wednesday: ["15:00", "19:00"]}   # winter and summer, from the homepage above
+    every_hours: 24
+    section: events
+    enabled: true
+    permission: not-required
+    terms: Market name, dates and link only.
+
+  - id: coquitlam-city-events
+    name: City of Coquitlam
+    homepage: https://www.coquitlam.ca/calendar.aspx
+    type: events
+    parser: civicplus
+    url: https://www.coquitlam.ca/RSSFeed.aspx?ModID=58&CID=All-calendar.xml
+    exclude_titles: [council, committee, light up the lake]      # meetings, and one Visit Coquitlam lists
+    nearby: true
+    section: events
+    enabled: true
+    permission: not-required
+    terms: Event name, time and link only, from the City's public calendar feed.
+
+  - id: coquitlam-library-events
+    name: Coquitlam Public Library
+    homepage: https://coqlibrary.ca/events/
+    type: events
+    parser: libnet
+    url: "https://coquitlam.libnet.info/eeventcaldata?event_type=0&req=%7B%22private%22%3Afalse%2C%22date%22%3A%22{today}%22%2C%22days%22%3A45%2C%22locations%22%3A%5B%5D%2C%22ages%22%3A%5B%5D%2C%22types%22%3A%5B%5D%7D"
+    every_hours: 24
+    nearby: true
+    section: events
+    enabled: true
+    permission: not-required
+    terms: Event name, time, ages and link only. One-off events; weekly programs are on the library's own calendar.
+
   - id: city-calendar
     name: City of Port Moody – Events calendar
     homepage: https://ecalendar.portmoody.ca/

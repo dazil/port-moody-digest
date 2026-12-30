@@ -1,0 +1,229 @@
+[
+ {
+  "all_day": false,
+  "end": "2027-01-09T15:30:00-07:00",
+  "id": "dbc6230503c54ce1",
+  "source": "coquitlam-library-events",
+  "start": "2027-01-09T14:00:00-07:00",
+  "tags": [
+   "Adults",
+   "Kids",
+   "Teens"
+  ],
+  "title": "Chess Club",
+  "url": "https://coquitlam.libnet.info/event/17976481"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-16T15:00:00-07:00",
+  "id": "03a00fb9fd7385ed",
+  "source": "coquitlam-library-events",
+  "start": "2027-01-16T13:30:00-07:00",
+  "tags": [
+   "Adults",
+   "Kids",
+   "Teens"
+  ],
+  "title": "Let's Play Board Games",
+  "url": "https://coquitlam.libnet.info/event/18029514"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-18T20:00:00-07:00",
+  "id": "ae0f1f9d99eff613",
+  "source": "coquitlam-library-events",
+  "start": "2027-01-18T18:00:00-07:00",
+  "tags": [
+   "Adults"
+  ],
+  "title": "Dungeons & Dragons Campaign",
+  "url": "https://coquitlam.libnet.info/event/18028697"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-19T18:30:00-07:00",
+  "id": "12c24636bf7bedca",
+  "source": "coquitlam-library-events",
+  "start": "2027-01-19T17:30:00-07:00",
+  "tags": [
+   "Adults"
+  ],
+  "title": "Canadian Healthcare Literacy 101",
+  "url": "https://coquitlam.libnet.info/event/17947174"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-20T19:30:00-07:00",
+  "id": "3272a3c60b99bf56",
+  "source": "coquitlam-library-events",
+  "start": "2027-01-20T18:00:00-07:00",
+  "tags": [
+   "Adults"
+  ],
+  "title": "Understanding Stroke: Symptoms and Causes",
+  "url": "https://coquitlam.libnet.info/event/17980463"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-21T19:00:00-07:00",
+  "id": "796cc8f90e425c70",
+  "source": "coquitlam-library-events",
+  "start": "2027-01-21T18:00:00-07:00",
+  "tags": [
+   "Adults"
+  ],
+  "title": "Legal Compass: Tenancy Law",
+  "url": "https://coquitlam.libnet.info/event/18045163"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-21T20:00:00-07:00",
+  "id": "a39794c5ff572f87",
+  "source": "coquitlam-library-events",
+  "start": "2027-01-21T19:00:00-07:00",
+  "tags": [
+   "Adults",
+   "Teens"
+  ],
+  "title": "Pride & Allies Book Club",
+  "url": "https://coquitlam.libnet.info/event/18007981"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-23T12:00:00-07:00",
+  "id": "11d818881fbb5865",
+  "source": "coquitlam-library-events",
+  "start": "2027-01-23T10:30:00-07:00",
+  "tags": [
+   "Kids",
+   "Toddlers"
+  ],
+  "title": "Story Time at the Art Gallery",
+  "url": "https://coquitlam.libnet.info/event/18025718"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-23T14:30:00-07:00",
+  "id": "64b72053b64331d7",
+  "source": "coquitlam-library-events",
+  "start": "2027-01-23T13:00:00-07:00",
+  "tags": [
+   "Teens"
+  ],
+  "title": "Power Up : Build Your Own Generator",
+  "url": "https://coquitlam.libnet.info/event/18029287"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-27T12:30:00-07:00",
+  "id": "7b64aceba2a30b6e",
+  "source": "coquitlam-library-events",
+  "start": "2027-01-27T11:30:00-07:00",
+  "tags": [
+   "Adults"
+  ],
+  "title": "Smartphone Basics I : Getting Started with Android",
+  "url": "https://coquitlam.libnet.info/event/17988757"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-27T16:00:00-07:00",
+  "id": "1d28138129ba2162",
+  "source": "coquitlam-library-events",
+  "start": "2027-01-27T14:00:00-07:00",
+  "tags": [
+   "Adults"
+  ],
+  "title": "Silent Book Club",
+  "url": "https://coquitlam.libnet.info/event/17978030"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-29T16:00:00-07:00",
+  "id": "70eef780c834a05e",
+  "source": "coquitlam-library-events",
+  "start": "2027-01-29T14:00:00-07:00",
+  "tags": [
+   "Adults"
+  ],
+  "title": "Resume Clinic",
+  "url": "https://coquitlam.libnet.info/event/17969381"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-30T14:00:00-07:00",
+  "id": "6b50a43eb437b720",
+  "source": "coquitlam-library-events",
+  "start": "2027-01-30T12:00:00-07:00",
+  "tags": [
+   "Adults",
+   "Kids",
+   "Teens"
+  ],
+  "title": "Celebrate Lunar New Year",
+  "url": "https://coquitlam.libnet.info/event/18024520"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-30T15:00:00-07:00",
+  "id": "0408b603d2b29bb1",
+  "source": "coquitlam-library-events",
+  "start": "2027-01-30T13:00:00-07:00",
+  "tags": [
+   "Adults"
+  ],
+  "title": "Puzzle Exchange!",
+  "url": "https://coquitlam.libnet.info/event/17814204"
+ },
+ {
+  "all_day": false,
+  "end": "2027-02-02T20:00:00-07:00",
+  "id": "872e11ed6f2df1bb",
+  "source": "coquitlam-library-events",
+  "start": "2027-02-02T18:30:00-07:00",
+  "tags": [
+   "Adults",
+   "Teens"
+  ],
+  "title": "Naloxone Training",
+  "url": "https://coquitlam.libnet.info/event/18010863"
+ },
+ {
+  "all_day": false,
+  "end": "2027-02-04T18:30:00-07:00",
+  "id": "ee347ae0e158bc19",
+  "source": "coquitlam-library-events",
+  "start": "2027-02-04T17:30:00-07:00",
+  "tags": [
+   "Adults",
+   "Kids",
+   "Teens"
+  ],
+  "title": "Learn About the Library",
+  "url": "https://coquitlam.libnet.info/event/17927851"
+ },
+ {
+  "all_day": false,
+  "end": "2027-02-11T18:30:00-07:00",
+  "id": "db0503e82fe52698",
+  "source": "coquitlam-library-events",
+  "start": "2027-02-11T16:30:00-07:00",
+  "tags": [
+   "Adults"
+  ],
+  "title": "Computer 101",
+  "url": "https://coquitlam.libnet.info/event/17927819"
+ },
+ {
+  "all_day": false,
+  "end": "2027-02-12T13:00:00-07:00",
+  "id": "8eb2d128a8e1e125",
+  "source": "coquitlam-library-events",
+  "start": "2027-02-12T12:00:00-07:00",
+  "tags": [
+   "Adults"
+  ],
+  "title": "Hello I am an Entrepreneur",
+  "url": "https://coquitlam.libnet.info/event/18024525"
+ }
+]

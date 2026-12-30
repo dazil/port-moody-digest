@@ -8,6 +8,7 @@
 before you go. Council and committee meetings are included.
 {% if whats_on %}For a hand-picked list, see {{ whats_on.source_name }}'s column:
 <a href="{{ whats_on.url }}" rel="noopener">{{ whats_on.title }}</a>.{% endif %}</p>
+<p class="filter" id="local-filter" hidden><label><input type="checkbox"> {{ site.municipality }} only</label></p>
 {% if event_days %}{{ event_list(event_days, root) }}{% else %}<p class="empty">No events listed.</p>{% endif %}
 <h2>Where these come from</h2>
 <ul class="sources">
@@ -17,4 +18,5 @@ before you go. Council and committee meetings are included.
       <span class="terms">{{ s.terms }}</span></li>
 {% endfor %}
 </ul>
+<script src="{{ root }}static/events.js"></script>
 {% endblock %}

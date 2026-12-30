@@ -1,0 +1,42 @@
+[
+ {
+  "all_day": false,
+  "end": "2027-01-02T15:00:00-07:00",
+  "id": "287582bf55c60327",
+  "source": "coquitlam-city-events",
+  "start": "2027-01-02T09:00:00-07:00",
+  "tags": [],
+  "title": "Holiday Tree Chipping Event",
+  "url": "https://www.coquitlam.ca/Calendar.aspx?EID=3028"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-09T16:00:00-07:00",
+  "id": "7fcb417c78220147",
+  "source": "coquitlam-city-events",
+  "start": "2027-01-09T09:00:00-07:00",
+  "tags": [],
+  "title": "Holiday Tree Chipping Event",
+  "url": "https://www.coquitlam.ca/Calendar.aspx?EID=3029"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-09T14:00:00-07:00",
+  "id": "a45478ff57185fc1",
+  "source": "coquitlam-city-events",
+  "start": "2027-01-09T10:00:00-07:00",
+  "tags": [],
+  "title": "Repair Cafe",
+  "url": "https://www.coquitlam.ca/Calendar.aspx?EID=3027"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-10T16:00:00-07:00",
+  "id": "0d1ddca417873bd8",
+  "source": "coquitlam-city-events",
+  "start": "2027-01-10T09:00:00-07:00",
+  "tags": [],
+  "title": "Holiday Tree Chipping Event",
+  "url": "https://www.coquitlam.ca/Calendar.aspx?EID=3030"
+ }
+]

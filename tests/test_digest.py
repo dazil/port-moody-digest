@@ -1,5 +1,5 @@
 import json
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 import pytest
@@ -324,3 +324,30 @@ def test_card_events_infer_year_times_and_ranges():
     assert concert["start"].startswith("2027-01-16T19:30") and concert["url"] == "https://example.ca/e"
     assert (show["start"], show["end"], show["all_day"]) == ("2026-12-20", "2027-01-09", True)
     assert museum["end"].startswith("2027-01-04T11:30")
+
+
+def test_market_season_becomes_weekly_events_from_today():
+    page = "<a>Port Moody Farmers Market</a> <a>Community</a> <p>Port Moody Winter Market runs every Sunday from November 1, 2026 to January 10, 2027 at our NEW location.</p><p>Coquitlam Farmers Market runs every Sunday at the Lot from May 3rd, 2026 to October 25th, 2026.</p>"
+    src = source(url="https://m.example/", match="Port Moody", hours={"Sunday": ["10:00", "14:00"]})
+    got = events.parse_market(page, src, TZ, date(2026, 12, 30))
+    assert [e["start"][:16] for e in got] == ["2027-01-03T10:00", "2027-01-10T10:00"]
+    assert got[0]["title"] == "Port Moody Winter Market"
+
+
+def test_civicplus_feed_reads_event_dates_not_publish_dates():
+    page = """<?xml version="1.0"?><rss xmlns:calendarEvent="https://c.example"><channel>
+      <item><title>Repair Cafe</title><link>https://c.example/1</link><pubDate>Thu, 10 Dec 2026 11:34:09 -0700</pubDate>
+        <calendarEvent:EventDates> January 9, 2027 </calendarEvent:EventDates><calendarEvent:EventTimes>10:00 AM - 02:00 PM</calendarEvent:EventTimes></item>
+      <item><title>Council Meeting</title><link>https://c.example/2</link><calendarEvent:EventDates>January 11, 2027</calendarEvent:EventDates></item>
+      </channel></rss>"""
+    got, = events.parse_civicplus(page, source(exclude_titles=["council"]), TZ, date(2026, 12, 30))
+    assert got["start"].startswith("2027-01-09T10:00") and got["end"].startswith("2027-01-09T14:00")
+
+
+def test_libnet_keeps_one_off_events_only():
+    def row(title, day, **extra):
+        return {"title": title, "url": "https://l.example/" + day, "event_start": f"2027-01-{day} 10:00:00", "event_end": f"2027-01-{day} 11:00:00",
+                "library": "Branch - Main", "ages": "Kids, Teens", "private_event": "0", "changed": None, **extra}
+    page = json.dumps([row("Storytime", "05"), row("Storytime", "12"), row("Lunar New Year", "30"), row("Online Talk", "20", library="Branch - Virtual")])
+    got, = events.parse_libnet(page, source(), TZ, date(2026, 12, 30))
+    assert got["title"] == "Lunar New Year" and got["tags"] == ["Kids", "Teens"]

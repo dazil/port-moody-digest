@@ -34,7 +34,7 @@
 <h3 class="dayhead">{{ d.day|longday }}</h3>
 <ul class="events">
   {% for e in d.events[:per_day] %}
-  <li>
+  <li{% if e.nearby %} class="nearby"{% endif %}>
     <span class="etime">{% if e.time %}{{ e.time|time }}{% else %}All day{% endif %}</span>
     <span class="ebody">
       <a class="headline" href="{{ root if e.internal else '' }}{{ e.url }}"{% if not e.internal %} rel="noopener"{% endif %}>{{ e.title }}</a>

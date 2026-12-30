@@ -7,6 +7,8 @@ needs: title, when, and a link back to the organizer's page.
 import html
 import json
 import re
+import xml.etree.ElementTree as ET
+from collections import Counter
 from datetime import date, datetime, timedelta
 from urllib.parse import urljoin
 from zoneinfo import ZoneInfo
@@ -185,7 +187,69 @@ def parse_cards(page: str, source: dict, tz: ZoneInfo, today: date) -> list[dict
     return events
 
 
-PARSERS = {"cards": parse_cards, "pmpl": parse_pmpl, "pomoarts": parse_pomoarts, "tribe": parse_tribe, "ldjson": parse_ldjson}
+def parse_civicplus(page: str, source: dict, tz: ZoneInfo, today: date) -> list[dict]:
+    """CivicPlus city websites: the calendar's RSS feed, which carries event dates and times in its own tags."""
+    skip = [t.lower() for t in source.get("exclude_titles", [])]
+    events = []
+    for item in ET.fromstring(page.encode("utf-8")).iter("item"):
+        field = {child.tag.split("}")[-1]: (child.text or "").strip() for child in item}
+        title, url = " ".join(html.unescape(field.get("title", "")).split()), _link(field.get("link"))
+        if not title or not url or any(t in title.lower() for t in skip):
+            continue
+        try:
+            days = [date(int(y), _MONTHS[m.lower()], int(d)) for m, d, y in _MDY.findall(field.get("EventDates", "")) if y]
+        except (KeyError, ValueError):
+            continue
+        if not days:
+            continue
+        clock = [_clock(m) for m in _TIME.finditer(field.get("EventTimes", ""))]
+        start, end = days[0], days[-1] if days[-1] > days[0] else None
+        if clock and end is None:
+            start = datetime(start.year, start.month, start.day, *clock[0], tzinfo=tz)
+            end = start.replace(hour=clock[1][0], minute=clock[1][1]) if len(clock) > 1 else None
+        events.append(_event(source, title, url, start, end))
+    return events
+
+
+def parse_libnet(page: str, source: dict, tz: ZoneInfo, today: date) -> list[dict]:
+    """Libraries on Communico (libnet.info): JSON. Keeps only titles listed once, leaving out weekly programs."""
+    listed = [e for e in json.loads(page) if str(e.get("private_event")) != "1"]
+    times = Counter(" ".join(e["title"].split()) for e in listed)
+    events = []
+    for e in listed:
+        title, url = " ".join(html.unescape(e["title"]).split()), _link(e.get("url"))
+        if not url or times[" ".join(e["title"].split())] > 1 or e.get("changed") or "virtual" in e.get("library", "").lower():
+            continue
+        start, end = (datetime.fromisoformat(e[k]).replace(tzinfo=tz) for k in ("event_start", "event_end"))
+        events.append(_event(source, title, url, start, end, [a.strip() for a in (e.get("ages") or "").split(",") if a.strip()]))
+    return events
+
+
+_SEASON = re.compile(r"([A-Z][\w' ]+? Market) runs every (\w+day)\b.{0,120}?from (\w+ \d+\w*,? \d{4}) to (\w+ \d+\w*,? \d{4})")
+
+
+def parse_market(page: str, source: dict, tz: ZoneInfo, today: date) -> list[dict]:
+    """A farmers market that states its season in a sentence: "X Market runs every Sunday from ... to ...".
+
+    hours maps each weekday to opening and closing times; match picks which market to list.
+    """
+    text = " ".join(BeautifulSoup(page, "html.parser").get_text(" ").split())
+    events = []
+    for name, weekday, first, last in _SEASON.findall(text):
+        if source["match"] not in name or weekday not in source["hours"]:
+            continue
+        (m1, d1, y1), (m2, d2, y2) = _MDY.search(first).groups(), _MDY.search(last).groups()
+        day, stop = date(int(y1), _MONTHS[m1.lower()], int(d1)), date(int(y2), _MONTHS[m2.lower()], int(d2))
+        opens, closes = (datetime.strptime(t, "%H:%M").time() for t in source["hours"][weekday])
+        title = name[name.rindex(source["match"]):]
+        while day <= stop:
+            if day >= today and f"{day:%A}" == weekday:
+                events.append(_event(source, title, source["homepage"], datetime.combine(day, opens, tz), datetime.combine(day, closes, tz)))
+            day += timedelta(days=1)
+    return events
+
+
+PARSERS = {"civicplus": parse_civicplus, "libnet": parse_libnet, "market": parse_market, "cards": parse_cards, "pmpl": parse_pmpl, "pomoarts": parse_pomoarts, "tribe": parse_tribe, "ldjson": parse_ldjson}
 
 
 def fetch(fetcher, source: dict, tz: ZoneInfo, now: datetime) -> list[dict]:
@@ -193,7 +257,7 @@ def fetch(fetcher, source: dict, tz: ZoneInfo, now: datetime) -> list[dict]:
     today = now.astimezone(tz).date()
     events, seen = [], set()
     for n in range(source.get("pages", 1)):
-        url = source["url"] + (f"?page={n}" if n else "")
+        url = source["url"].replace("{today}", today.isoformat()) + (f"?page={n}" if n else "")
         page = fetcher.get(url, conditional=False).decode("utf-8", "replace")
         fresh = [e for e in parser(page, source, tz, today) if e["id"] not in seen]
         if not fresh:
