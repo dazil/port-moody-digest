@@ -27,6 +27,18 @@
   "type": "Parks and Environment Committee",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=011476ce-b2af-45b9-88f5-513f5391d9c1&Agenda=Agenda&lang=English"
  },
+ "012e8f37-b891-401e-bed7-6d8739425301": {
+  "documents": [],
+  "end": "2027-03-30T20:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "012e8f37-b891-401e-bed7-6d8739425301",
+  "location": "Electronic Webinar via Zoom",
+  "name": "Finance Committee",
+  "start": "2027-03-30T17:00:00-07:00",
+  "type": "Finance Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/"
+ },
  "013bab9c-d52f-409d-846c-895836f7865d": {
   "documents": [],
   "end": "2027-02-16T20:00:00-07:00",
@@ -1499,6 +1511,18 @@
   "start": "2026-12-01T17:30:00-07:00",
   "type": "Finance Committee",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=41a73cac-702d-4b01-acbc-2ff0e2b70899&Agenda=Agenda&lang=English"
+ },
+ "427b9538-b314-45b5-8b2d-f63382578797": {
+  "documents": [],
+  "end": "2027-03-30T20:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "427b9538-b314-45b5-8b2d-f63382578797",
+  "location": "Electronic Webinar via Zoom",
+  "name": "Council in Committee",
+  "start": "2027-03-30T17:00:00-07:00",
+  "type": "Council in Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/"
  },
  "42c577b3-0395-4a18-8d55-aa58a3d9a18a": {
   "documents": [
@@ -4601,6 +4625,18 @@
   "start": "2026-02-23T19:00:00-08:00",
   "type": "Climate Action Committee",
   "url": "https://pub-portmoody.escribemeetings.com/Meeting.aspx?Id=d98ce0eb-9f8e-455c-80bc-0c910daf242b&Agenda=Agenda&lang=English"
+ },
+ "db163412-933b-4f56-87af-3c2eb925e871": {
+  "documents": [],
+  "end": "2027-03-30T20:00:00-07:00",
+  "has_agenda": false,
+  "has_video": false,
+  "id": "db163412-933b-4f56-87af-3c2eb925e871",
+  "location": "Electronic Webinar via Zoom",
+  "name": "Council Standing Committee",
+  "start": "2027-03-30T17:00:00-07:00",
+  "type": "Council Standing Committee",
+  "url": "https://pub-portmoody.escribemeetings.com/"
  },
  "dcec52ea-e35c-4fce-9559-8bb3db899f56": {
   "documents": [
