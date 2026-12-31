@@ -1,20 +1,6 @@
 [
  {
   "all_day": false,
-  "end": "2026-12-30T14:30:00-07:00",
-  "id": "d6bcd6df63a9c640",
-  "source": "library-events",
-  "start": "2026-12-30T13:00:00-07:00",
-  "tags": [
-   "Families",
-   "Registration required",
-   "Waitlist"
-  ],
-  "title": "Family Holiday Trivia",
-  "url": "https://portmoodylibrary.ca/events"
- },
- {
-  "all_day": false,
   "end": "2026-12-31T12:00:00-07:00",
   "id": "bbc788fa3eded275",
   "source": "library-events",
@@ -1132,6 +1118,20 @@
    "Waitlist"
   ],
   "title": "Make a Macramé Bookmark",
+  "url": "https://portmoodylibrary.ca/events"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-27T12:00:00-07:00",
+  "id": "4671d39d38975286",
+  "source": "library-events",
+  "start": "2027-01-27T10:30:00-07:00",
+  "tags": [
+   "Adults",
+   "Seniors",
+   "Drop-in"
+  ],
+  "title": "English Practice Group: Intermediate / Advanced",
   "url": "https://portmoodylibrary.ca/events"
  }
 ]

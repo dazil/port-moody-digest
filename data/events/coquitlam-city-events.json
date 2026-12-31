@@ -38,5 +38,15 @@
   "tags": [],
   "title": "Holiday Tree Chipping Event",
   "url": "https://www.coquitlam.ca/Calendar.aspx?EID=3030"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-14T20:00:00-07:00",
+  "id": "089c85775119eeee",
+  "source": "coquitlam-city-events",
+  "start": "2027-01-14T14:00:00-07:00",
+  "tags": [],
+  "title": "Vancouver Airspace Modernization Project Coquitlam Community Feedback Session",
+  "url": "https://www.coquitlam.ca/Calendar.aspx?EID=3039"
  }
 ]
