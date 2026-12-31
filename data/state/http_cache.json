@@ -1,11 +1,11 @@
 {
  "https://buzzer.translink.ca/feed/": {
-  "etag": "\"f6846fec7e2f1b734e50d17801987918\"",
-  "last_modified": "Wed, 30 Dec 2026 22:01:01 GMT"
+  "etag": "\"9202870993bd4cb50d0be1c4011fedd5\"",
+  "last_modified": "Thu, 31 Dec 2026 17:32:51 GMT"
  },
  "https://globalnews.ca/bc/feed/": {
-  "etag": "W/\"fd11d66167363b7f8a4e544ca99d9870\"",
-  "last_modified": "Thu, 31 Dec 2026 17:04:00 GMT"
+  "etag": "W/\"827180af06f13ea12839ef2e3d3415a5\"",
+  "last_modified": "Thu, 31 Dec 2026 18:07:37 GMT"
  },
  "https://mossomcreek.org/feed/": {
   "etag": "\"193b421f931db22075d8090b4eb91938\"",
@@ -34,15 +34,15 @@
   "last_modified": "Fri, 18 Dec 2026 16:23:06 GMT"
  },
  "https://vancouver.citynews.ca/?s=port+moody&feed=rss2": {
-  "etag": "\"7f6f914831cdd29cef3079eeb9ad31f5\"",
-  "last_modified": "Thu, 31 Dec 2026 17:15:46 GMT"
+  "etag": "\"9ab81044b89ba34913a06a806613f26e\"",
+  "last_modified": "Thu, 31 Dec 2026 18:01:58 GMT"
  },
  "https://weather.gc.ca/rss/alerts/49.283_-122.829_e.xml": {
   "etag": "W/\"5e1-rwjE9E+xWCJ+I1YA3LnKxConAGc-gzip\"",
   "last_modified": "Thu, 10 Dec 2026 09:10:23 GMT"
  },
  "https://www.biv.com/rss": {
-  "last_modified": "Thu, 31 Dec 2026 17:16:24 GMT"
+  "last_modified": "Thu, 31 Dec 2026 18:16:12 GMT"
  },
  "https://www.burkemountainnaturalists.ca/feed/": {
   "etag": "\"bbaa5982dbc4e0279c0f6b3b74ef5ca0\"",
@@ -52,14 +52,14 @@
   "last_modified": "Tue, 29 Dec 2026 16:01:42 GMT"
  },
  "https://www.freshetnews.ca/?s=%22port+moody%22&feed=rss2": {
-  "etag": "W/\"e02e9d27b123d0afcf732e85063a4b06\"",
-  "last_modified": "Thu, 31 Dec 2026 16:00:46 GMT"
+  "etag": "W/\"02b16e64aa3afe0c745f575485995989\"",
+  "last_modified": "Thu, 31 Dec 2026 18:00:47 GMT"
  },
  "https://www.tricitieschamber.com/feed/": {
   "etag": "W/\"a8bf6ff38afb6addccedcc473a03c535\"",
   "last_modified": "Thu, 17 Dec 2026 16:14:09 GMT"
  },
  "https://www.vancouverisawesome.com/rss/local-news": {
-  "last_modified": "Thu, 31 Dec 2026 17:15:28 GMT"
+  "last_modified": "Thu, 31 Dec 2026 18:17:02 GMT"
  }
 }
