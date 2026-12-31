@@ -1,20 +1,6 @@
 [
  {
   "all_day": false,
-  "end": "2027-01-09T15:30:00-07:00",
-  "id": "dbc6230503c54ce1",
-  "source": "coquitlam-library-events",
-  "start": "2027-01-09T14:00:00-07:00",
-  "tags": [
-   "Adults",
-   "Kids",
-   "Teens"
-  ],
-  "title": "Chess Club",
-  "url": "https://coquitlam.libnet.info/event/17976481"
- },
- {
-  "all_day": false,
   "end": "2027-01-16T15:00:00-07:00",
   "id": "03a00fb9fd7385ed",
   "source": "coquitlam-library-events",
@@ -225,5 +211,21 @@
   ],
   "title": "Hello I am an Entrepreneur",
   "url": "https://coquitlam.libnet.info/event/18024525"
+ },
+ {
+  "all_day": false,
+  "end": "2027-02-13T12:00:00-07:00",
+  "id": "327366742dd42d04",
+  "source": "coquitlam-library-events",
+  "start": "2027-02-13T10:30:00-07:00",
+  "tags": [
+   "Adults",
+   "Babies",
+   "Kids",
+   "Teens",
+   "Toddlers"
+  ],
+  "title": "Library Guide in Korean: Getting to Know Your Library",
+  "url": "https://coquitlam.libnet.info/event/17981981"
  }
 ]
