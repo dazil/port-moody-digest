@@ -128,5 +128,15 @@
   "tags": [],
   "title": "Remembrance Day",
   "url": "https://www.portcoquitlam.ca/explore-poco/events/remembrance-day"
+ },
+ {
+  "all_day": true,
+  "end": null,
+  "id": "4c0d5b90e61d37df",
+  "source": "port-coquitlam-events",
+  "start": "2027-11-28",
+  "tags": [],
+  "title": "Christmas Market",
+  "url": "https://www.portcoquitlam.ca/explore-poco/events/winter-city/christmas-market"
  }
 ]
