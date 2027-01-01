@@ -1,19 +1,6 @@
 [
  {
   "all_day": false,
-  "end": "2026-12-31T12:00:00-07:00",
-  "id": "bbc788fa3eded275",
-  "source": "library-events",
-  "start": "2026-12-31T11:00:00-07:00",
-  "tags": [
-   "Families",
-   "Drop-in"
-  ],
-  "title": "Noon Year's Eve",
-  "url": "https://portmoodylibrary.ca/events"
- },
- {
-  "all_day": false,
   "end": "2027-01-04T12:50:00-07:00",
   "id": "55dcba27fd0f3bd5",
   "source": "library-events",
@@ -1132,6 +1119,19 @@
    "Drop-in"
   ],
   "title": "English Practice Group: Intermediate / Advanced",
+  "url": "https://portmoodylibrary.ca/events"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-27T11:00:00-07:00",
+  "id": "7fe76cad3fd758c9",
+  "source": "library-events",
+  "start": "2027-01-27T10:30:00-07:00",
+  "tags": [
+   "Families",
+   "Drop-in"
+  ],
+  "title": "Storytime",
   "url": "https://portmoodylibrary.ca/events"
  }
 ]
