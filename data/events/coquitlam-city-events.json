@@ -48,5 +48,25 @@
   "tags": [],
   "title": "Vancouver Airspace Modernization Project Coquitlam Community Feedback Session",
   "url": "https://www.coquitlam.ca/Calendar.aspx?EID=3039"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-16T20:00:00-07:00",
+  "id": "ae1efa1967de72b2",
+  "source": "coquitlam-city-events",
+  "start": "2027-01-16T17:00:00-07:00",
+  "tags": [],
+  "title": "Park Spark: Fairytale Fun Night!",
+  "url": "https://www.coquitlam.ca/Calendar.aspx?EID=3362"
+ },
+ {
+  "all_day": false,
+  "end": "2027-01-16T21:30:00-07:00",
+  "id": "21dc654ef80d8020",
+  "source": "coquitlam-city-events",
+  "start": "2027-01-16T19:30:00-07:00",
+  "tags": [],
+  "title": "A Celebration of Robbie Burns with Blackthorn",
+  "url": "https://www.coquitlam.ca/Calendar.aspx?EID=3020"
  }
 ]
