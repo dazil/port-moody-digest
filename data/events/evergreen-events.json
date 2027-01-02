@@ -1,16 +1,6 @@
 [
  {
   "all_day": false,
-  "end": "2026-12-31T22:30:00-07:00",
-  "id": "4c2f32a2f440b757",
-  "source": "evergreen-events",
-  "start": "2026-12-31T19:30:00-07:00",
-  "tags": [],
-  "title": "Music Series: QuiRing in the New Year",
-  "url": "https://evergreenarts.ca/event/music-series-quiring-in-the-new-year/"
- },
- {
-  "all_day": false,
   "end": "2027-01-02T17:00:00-07:00",
   "id": "aa46380ad09fd72c",
   "source": "evergreen-events",
